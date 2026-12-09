@@ -1,0 +1,565 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2025" xmlns:us-gaap="http://fasb.org/us-gaap/2025" xmlns:us-roles="http://fasb.org/us-roles/2025" xmlns:country="http://xbrl.sec.gov/country/2025" xmlns:srt="http://fasb.org/srt/2025" xmlns:RIG="http://deepwater.com/20261124">
+<head>
+     <title></title>
+<meta http-equiv="Content-Type" content="text/html"/>
+</head>
+<!-- Field: Set; Name: xdx; ID: xdx_02E_US%2DGAAP%2D2025 -->
+<!-- Field: Set; Name: xdx; ID: xdx_03D_RIG_deepwater.com_20261124 -->
+<!-- Field: Set; Name: xdx; ID: xdx_046_20261124_20261124 -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DAmendmentFlag_false -->
+<!-- Field: Set; Name: xdx; ID: xdx_054_edei%2D%2DEntityCentralIndexKey_0001451505 -->
+<!-- Field: Set; Name: xdx; ID: xdx_06B_USD_1_iso4217%2D%2DUSD -->
+<!-- Field: Set; Name: xdx; ID: xdx_062_Shares_2_xbrli%2D%2Dshares -->
+<!-- Field: Set; Name: xdx; ID: xdx_06D_USDPShares_3_iso4217%2D%2DUSD_xbrli%2D%2Dshares -->
+<body style="font: 10pt Times New Roman, Times, Serif">
+<div style="display: none">
+<ix:header>
+ <ix:hidden>
+  <ix:nonNumeric contextRef="AsOf2026-11-24" id="Fact000003" name="dei:AmendmentFlag">false</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2026-11-24" id="Fact000004" name="dei:EntityCentralIndexKey">0001451505</ix:nonNumeric>
+  </ix:hidden>
+ <ix:references>
+  <link:schemaRef xlink:href="rig-20261124.xsd" xlink:type="simple"/>
+  </ix:references>
+ <ix:resources>
+    <xbrli:context id="AsOf2026-11-24">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001451505</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-24</xbrli:startDate>
+        <xbrli:endDate>2026-11-24</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:unit id="USD">
+      <xbrli:measure>iso4217:USD</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="Shares">
+      <xbrli:measure>xbrli:shares</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="USDPShares">
+      <xbrli:divide>
+        <xbrli:unitNumerator>
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unitNumerator>
+        <xbrli:unitDenominator>
+          <xbrli:measure>xbrli:shares</xbrli:measure>
+        </xbrli:unitDenominator>
+      </xbrli:divide>
+    </xbrli:unit>
+  </ix:resources>
+ </ix:header>
+</div>
+
+
+<p style="margin: 0">&#160;</p>
+
+<p style="margin: 0"></p>
+
+<!-- Field: Rule-Page --><div style="width: 100%"><div style="border-top: Black 2pt solid; border-bottom: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="margin: 0">&#160;</p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>UNITED STATES<br/>
+SECURITIES AND EXCHANGE COMMISSION</b></p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Washington, D.C. 20549</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>FORM&#160;<span id="xdx_903_edei--DocumentType_c20261124__20261124_zphrohccAbL6"><ix:nonNumeric contextRef="AsOf2026-11-24" id="Fact000009" name="dei:DocumentType">8-K</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>CURRENT REPORT</b></p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>&#160;</b></p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>PURSUANT TO SECTION 13 OR 15(d) OF THE</b></p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SECURITIES
+EXCHANGE ACT OF 1934</b></p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>DATE OF REPORT (Date of earliest event
+reported): November 24, 2026 (<span id="xdx_901_edei--DocumentPeriodEndDate_c20261124__20261124_zjb1oeFZDqbh"><ix:nonNumeric contextRef="AsOf2026-11-24" format="ixt:datemonthdayyearen" id="Fact000010" name="dei:DocumentPeriodEndDate">November 24,
+2026</ix:nonNumeric></span>)</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_900_edei--EntityRegistrantName_c20261124__20261124_zRtnP9fsyrc2"><ix:nonNumeric contextRef="AsOf2026-11-24" id="Fact000011" name="dei:EntityRegistrantName">TRANSOCEAN LTD.</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>(Exact name of registrant as specified in its
+charter)</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 3pt; margin-bottom: 3pt; width: 100%"><div style="border-top: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="text-align: center; width: 32%"><b><span id="xdx_905_edei--EntityIncorporationStateCountryCode_c20261124__20261124_z6Xb2HDQmM85"><ix:nonNumeric contextRef="AsOf2026-11-24" format="ixt-sec:edgarprovcountryen" id="Fact000012" name="dei:EntityIncorporationStateCountryCode">Switzerland</ix:nonNumeric></span></b></td>
+    <td style="width: 2%">&#160;</td>
+    <td style="text-align: center; width: 36%"><b><span id="xdx_90F_edei--EntityFileNumber_c20261124__20261124_zoM1deyDGZOc"><ix:nonNumeric contextRef="AsOf2026-11-24" id="Fact000013" name="dei:EntityFileNumber">001-38373</ix:nonNumeric></span></b></td>
+    <td style="width: 2%">&#160;</td>
+    <td style="text-align: center; width: 28%"><b><span id="xdx_90B_edei--EntityTaxIdentificationNumber_c20261124__20261124_zTcxJimkT6Nl"><ix:nonNumeric contextRef="AsOf2026-11-24" id="Fact000014" name="dei:EntityTaxIdentificationNumber">98-0599916</ix:nonNumeric></span></b></td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: center">(State or other jurisdiction of</td>
+    <td>&#160;</td>
+    <td style="text-align: center">(Commission</td>
+    <td>&#160;</td>
+    <td style="text-align: center">(I.R.S. Employer</td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: center">incorporation or organization)</td>
+    <td>&#160;</td>
+    <td style="text-align: center">File Number)</td>
+    <td>&#160;</td>
+    <td style="text-align: center">Identification No.)</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="text-align: center; width: 51%"><b><span id="xdx_909_edei--EntityAddressAddressLine1_c20261124__20261124_zoBNMXPKlMje"><ix:nonNumeric contextRef="AsOf2026-11-24" id="Fact000015" name="dei:EntityAddressAddressLine1">Turmstrasse 30</ix:nonNumeric></span></b></td>
+    <td style="width: 2%">&#160;</td>
+    <td style="text-align: center; width: 47%">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: center"><b><span id="xdx_90F_edei--EntityAddressCityOrTown_c20261124__20261124_zNEdLPZ8kR4i"><ix:nonNumeric contextRef="AsOf2026-11-24" id="Fact000016" name="dei:EntityAddressCityOrTown">Steinhausen</ix:nonNumeric></span>, <span id="xdx_902_edei--EntityAddressCountry_c20261124__20261124_zu8d8h7jQKq9"><ix:nonNumeric contextRef="AsOf2026-11-24" format="ixt-sec:countrynameen" id="Fact000017" name="dei:EntityAddressCountry">Switzerland</ix:nonNumeric></span> </b></td>
+    <td>&#160;</td>
+    <td style="text-align: center"><b><span id="xdx_90F_edei--EntityAddressPostalZipCode_c20261124__20261124_z4fqJzfSvRWi"><ix:nonNumeric contextRef="AsOf2026-11-24" id="Fact000018" name="dei:EntityAddressPostalZipCode">CH-6312</ix:nonNumeric></span></b></td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: center">&#160;</td>
+    <td>&#160;</td>
+    <td style="text-align: center">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: center">(Address of principal executive offices)</td>
+    <td>&#160;</td>
+    <td style="text-align: center">(zip code)</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Registrant&#8217;s telephone number, including
+area code: <b><span id="xdx_907_edei--CityAreaCode_c20261124__20261124_z9yJiLJywAV8"><ix:nonNumeric contextRef="AsOf2026-11-24" id="Fact000019" name="dei:CityAreaCode">+41 (41)</ix:nonNumeric></span> <span id="xdx_90B_edei--LocalPhoneNumber_c20261124__20261124_zzPOLIU75tLf"><ix:nonNumeric contextRef="AsOf2026-11-24" id="Fact000020" name="dei:LocalPhoneNumber">749-0500</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Check the appropriate box below if the Form&#160;8-K filing is intended
+to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif"><span id="xdx_901_edei--WrittenCommunications_c20261124__20261124_zv4NqOG5mfr4"><ix:nonNumeric contextRef="AsOf2026-11-24" format="ixt:booleanfalse" id="Fact000021" name="dei:WrittenCommunications">&#9744;</ix:nonNumeric></span>	&#160;&#160;&#160;&#160;&#160;</span>Written
+communications pursuant to Rule&#160;425 under the Securities Act (17 CFR 230.425)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif"><span id="xdx_90F_edei--SolicitingMaterial_c20261124__20261124_zcoEdjGKmmch"><ix:nonNumeric contextRef="AsOf2026-11-24" format="ixt:booleanfalse" id="Fact000022" name="dei:SolicitingMaterial">&#9744;</ix:nonNumeric></span></span>	&#160;&#160;&#160;&#160;&#160;Soliciting
+material pursuant to Rule&#160;14a-12 under the Exchange Act (17 CFR 240.14a-12)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif"><span id="xdx_90F_edei--PreCommencementTenderOffer_c20261124__20261124_z83y3TYRJdme"><ix:nonNumeric contextRef="AsOf2026-11-24" format="ixt:booleanfalse" id="Fact000023" name="dei:PreCommencementTenderOffer">&#9744;</ix:nonNumeric></span>	&#160;&#160;&#160;&#160;&#160;</span>Pre-commencement
+communications pursuant to Rule&#160;14d-2(b)&#160;under the Exchange Act (17 CFR 240.14d-2(b))</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif"><span id="xdx_906_edei--PreCommencementIssuerTenderOffer_c20261124__20261124_zZEk6IoKKwy"><ix:nonNumeric contextRef="AsOf2026-11-24" format="ixt:booleanfalse" id="Fact000024" name="dei:PreCommencementIssuerTenderOffer">&#9744;</ix:nonNumeric></span>	&#160;&#160;&#160;&#160;&#160;</span>Pre-commencement
+communications pursuant to Rule&#160;13e-4(c)&#160;under the Exchange Act (17 CFR 240.13e-4(c))</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: justify; margin-top: 0pt; margin-bottom: 0pt">Securities registered pursuant to Section&#160;12(b)&#160;of the Act:</p>
+
+
+
+<p style="margin: 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="border-bottom: Black 1pt solid; vertical-align: bottom; padding-right: 5.4pt; padding-left: 5.4pt; text-align: center; width: 33%"><b>Title of
+    each class</b></td>
+    <td style="width: 1%"><b>&#160;</b></td>
+    <td style="border-bottom: Black 1pt solid; padding-right: 5.4pt; padding-left: 5.4pt; text-align: center; width: 32%"><b>Ticker
+    <br/>
+    Symbol(s)</b></td>
+    <td style="width: 1%"><b>&#160;</b></td>
+    <td style="border-bottom: Black 1pt solid; padding-right: 5.4pt; padding-left: 5.4pt; text-align: center; width: 33%"><b>Name of
+    each exchange <br/>
+on which registered</b></td></tr>
+  <tr style="vertical-align: top">
+    <td style="padding-right: 5.4pt; padding-left: 5.4pt; text-align: center"><span id="xdx_903_edei--Security12bTitle_c20261124__20261124_zHWeykchYw3c"><ix:nonNumeric contextRef="AsOf2026-11-24" id="Fact000025" name="dei:Security12bTitle">Shares,  $0.10 par value</ix:nonNumeric></span></td>
+    <td>&#160;</td>
+    <td style="padding-right: 5.4pt; padding-left: 5.4pt; text-align: center"><span id="xdx_90F_edei--TradingSymbol_c20261124__20261124_zJnhDB6Gw1cj"><ix:nonNumeric contextRef="AsOf2026-11-24" id="Fact000026" name="dei:TradingSymbol">RIG</ix:nonNumeric></span></td>
+    <td>&#160;</td>
+    <td style="padding-right: 5.4pt; padding-left: 5.4pt; text-align: center"><span id="xdx_906_edei--SecurityExchangeName_c20261124__20261124_zSnEjKddwYUk"><ix:nonNumeric contextRef="AsOf2026-11-24" format="ixt-sec:exchnameen" id="Fact000027" name="dei:SecurityExchangeName">New York Stock Exchange</ix:nonNumeric></span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Indicate by check mark whether the registrant is an emerging growth
+company as defined in Rule&#160;405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule&#160;12b-2 of the Securities
+Exchange Act of 1934 (&#167;240.12b-2 of this chapter).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Emerging Growth Company <span style="font-family: Times New Roman, Times, Serif"><span id="xdx_908_edei--EntityEmergingGrowthCompany_c20261124__20261124_z0Wjst2V1MD4"><ix:nonNumeric contextRef="AsOf2026-11-24" format="ixt:booleanfalse" id="Fact000028" name="dei:EntityEmergingGrowthCompany">&#9744;</ix:nonNumeric></span></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">If an emerging growth company, indicate by check mark if the registrant
+has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant
+to Section&#160;13(a)&#160;of the Exchange Act. <span style="font-family: Times New Roman, Times, Serif">&#9744;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Rule-Page --><div style="width: 100%"><div style="border-top: Black 1pt solid; border-bottom: Black 2pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 1 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>Item 5.07 Submission of Matters to a Vote of
+Security Holders</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">Transocean Ltd., a Swiss corporation
+(&#8220;<b>Transocean</b>&#8221;), held an extraordinary general meeting of shareholders (the &#8220;<b>Transocean Extraordinary General
+Meeting</b>&#8221;) in Switzerland on November 24, 2026, to vote on the proposals described in the definitive joint proxy statement, filed
+by Transocean and Valaris Limited (&#8220;<b>Valaris</b>&#8221;) with the Securities and Exchange Commission on October 14, 2026 (the
+&#8220;<b>Joint Proxy Statement</b>&#8221;). There were 1,116,921,983 registered shares of Transocean (&#8220;<b>Transocean Shares</b>&#8221;)
+entitled to vote at the Transocean Extraordinary General Meeting as of the close of business on November 9, 2026, the voting record date,
+of which 772,864,242 Transocean Shares were present and voting in person or by proxy, representing approximately 69.19% of the Transocean
+Shares entitled to vote.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">Each of the proposals set
+forth below under Proposals 1 through 5 was submitted to the Transocean shareholders at the Transocean Extraordinary General Meeting,
+and the final voting results are set forth below. As described under Proposal 6 below, no vote was taken on Proposal 6 because the special
+attendance quorum required by the Transocean Articles (as defined below) was not satisfied.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>Proposal 1: Transocean Ordinary Share Capital
+Increase Resolution </b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: justify; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><span style="font-size: 10pt">Proposal to approve the issuance of 15.235 new Transocean Shares in exchange for each common share of Valaris (each, a "<b>Valaris Share</b>") issued and outstanding immediately prior to the Effective Time (as defined in the Joint Proxy Statement) (other than Valaris Shares owned by (A)&#160;Valaris as treasury shares or owned by any subsidiary of Valaris or (B)&#160;Transocean or any subsidiary of Transocean), but in any event not exceeding 1,163,640,159 newly issued Transocean Shares, in an ordinary share capital increase on a non-preemptive rights basis, as required in connection with the Business Combination (as defined in the Joint Proxy Statement) and subject to customary adjustments prior to the Effective Time in accordance with the terms of the Business Combination Agreement (as defined in the Joint Proxy Statement) (the &#8220;<b>Transocean Ordinary Share Capital Increase Resolution</b>&#8221;).</span></p>
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; margin-left: auto; width: 90%; border-collapse: collapse; margin-right: auto">
+  <tr>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; width: 15%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">FOR</span></td>
+    <td style="width: 1%; padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; width: 27%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">AGAINST</span></td>
+    <td style="width: 1%; padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; width: 22%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">ABSTAIN</span></td>
+    <td style="width: 1%; padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; padding: 0.75pt; vertical-align: top; width: 33%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">BROKER NON-VOTES</span></td></tr>
+  <tr style="background-color: #CCEEFF">
+    <td style="border-top: black 1pt solid; padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">767,322,897</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="border-top: black 1pt solid; padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">3,660,487</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="border-top: black 1pt solid; padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">1,880,858</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="padding: 0.75pt; vertical-align: top; font-size: 10pt; text-align: center"><span style="font-size: 10pt">0</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">The item was approved.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 2 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>Proposal 2: Transocean Capital Band Resolution</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">Proposal to approve the amendment
+to Transocean&#8217;s Articles of Association (the &#8220;<b>Transocean Articles</b>&#8221;) to create a capital band pursuant to the
+Transocean Articles, authorizing the board of directors of Transocean (the &#8220;<b>Transocean Board</b>&#8221;) to issue up to 126,490,949
+new Transocean Shares to satisfy entitlements of the beneficiaries under (A) any awards issued or granted by Transocean or any of its
+subsidiaries under the Amended and Restated 2015 Transocean Long-Term Incentive Plan, effective as of May 30, 2025; (B) any awards issued
+or granted by Valaris or any of its subsidiaries under the Valaris 2021 Management Incentive Plan, adopted by the board of directors of
+Valaris on May 3, 2021, as amended in accordance with its terms from time to time or assumed by Valaris in connection with any merger,
+acquisition or similar transaction, the settlement of which will be made, pursuant to the Business Combination Agreement and the transactions
+contemplated thereunder, in Transocean Shares; and (C) warrants issued pursuant to that certain warrant agreement dated as of April 30,
+2021 among Valaris, Computershare, Inc. and Computershare Trust Company, N.A., the settlement of which will be made, pursuant to the Business
+Combination Agreement and the transactions contemplated thereunder, in Transocean Shares (the &#8220;<b>Transocean Capital Band Resolution</b>,&#8221;
+and, together with the Transocean Ordinary Share Capital Increase Resolution, the &#8220;<b>Share Issuance Resolutions</b>&#8221;).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>&#160;</b></p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; margin-left: auto; width: 90%; border-collapse: collapse; margin-right: auto">
+  <tr>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; width: 15%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">FOR</span></td>
+    <td style="width: 1%; padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; width: 27%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">AGAINST</span></td>
+    <td style="width: 1%; padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; width: 22%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">ABSTAIN</span></td>
+    <td style="width: 1%; padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; padding: 0.75pt; vertical-align: top; width: 33%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">BROKER NON-VOTES</span></td></tr>
+  <tr style="background-color: #CCEEFF">
+    <td style="border-top: black 1pt solid; padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">767,005,598</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="border-top: black 1pt solid; padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">4,913,974</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="border-top: black 1pt solid; padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">944,670</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="padding: 0.75pt; vertical-align: top; font-size: 10pt; text-align: center"><span style="font-size: 10pt">0</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The item was approved.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>Proposal 3: NYSE 20% Share Issuance Proposal</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">Proposal to approve, for purposes
+of complying with Section 312.03(c) of the New York Stock Exchange Listed Company Manual, the issuance of Transocean Shares pursuant to
+the Share Issuance Resolutions (subject to approval of each of the Share Issuance Resolutions by Transocean shareholders).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; margin-left: auto; width: 90%; border-collapse: collapse; margin-right: auto">
+  <tr>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; width: 15%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">FOR</span></td>
+    <td style="width: 1%; padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; width: 27%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">AGAINST</span></td>
+    <td style="width: 1%; padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; width: 22%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">ABSTAIN</span></td>
+    <td style="width: 1%; padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; padding: 0.75pt; vertical-align: top; width: 33%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">BROKER NON-VOTES</span></td></tr>
+  <tr style="background-color: #CCEEFF">
+    <td style="border-top: black 1pt solid; padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">767,135,323</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="border-top: black 1pt solid; padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">3,700,412</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="border-top: black 1pt solid; padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">2,028,507</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="padding: 0.75pt; vertical-align: top; font-size: 10pt; text-align: center"><span style="font-size: 10pt">0</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">The item was approved.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>Proposal 4: Board Election Resolutions</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">Proposal to approve the election
+of Dick Fagerstal and Kristian Johansen as new directors to the Transocean Board, with such election to become effective upon, and subject
+to the occurrence of, the consummation of the Business Combination, each for a term of office extending until completion of the next annual
+general meeting of Transocean.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr>
+    <td style="padding: 0.75pt; vertical-align: top; width: 22%; font-size: 10pt; text-align: center">&#160;</td>
+    <td style="width: 1%">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; width: 18%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">FOR</span></td>
+    <td style="width: 1%; padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; width: 18%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">AGAINST</span></td>
+    <td style="width: 1%; padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; width: 12%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">ABSTAIN</span></td>
+    <td style="padding: 0.75pt; width: 1%; font-size: 10pt; text-align: center">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; padding: 0.75pt; vertical-align: top; width: 25%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">BROKER NON-VOTES</span></td>
+    <td style="width: 1%; padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td></tr>
+  <tr style="background-color: rgb(204,238,255)">
+    <td style="border-top: black 1pt solid; border-bottom: black 1pt solid; padding: 0.75pt; vertical-align: top; font-size: 10pt; text-align: center"><span style="font-size: 10pt">Dick Fagerstal</span></td>
+    <td>&#160;</td>
+    <td style="border-top: black 1pt solid; border-bottom: black 1pt solid; padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">768,479,836</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="border-top: black 1pt solid; border-bottom: black 1pt solid; padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">3,325,404</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="border-top: black 1pt solid; border-bottom: black 1pt solid; padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">1,059,002</span></td>
+    <td style="padding: 0.75pt; font-size: 10pt; text-align: center">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; padding: 0.75pt; vertical-align: top; font-size: 10pt; text-align: center"><span style="font-size: 10pt">0</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td></tr>
+  <tr style="background-color: White">
+    <td style="padding: 0.75pt; vertical-align: top; font-size: 10pt; text-align: center"><span style="font-size: 10pt">Kristian Johansen</span></td>
+    <td>&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">685,329,495</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt; font-size: 10pt; text-align: center">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">86,472,014</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt; font-size: 10pt; text-align: center">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">1,062,733</span></td>
+    <td style="padding: 0.75pt; vertical-align: top; font-size: 10pt; text-align: center">&#160;</td>
+    <td style="padding: 0.75pt; vertical-align: top; font-size: 10pt; text-align: center"><span style="font-size: 10pt">0</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt; font-size: 10pt; text-align: center">&#160;</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Each of Messrs. Fagerstal and Johansen was duly elected as a director
+of Transocean to hold office until the completion of the next annual general meeting of Transocean, effective upon, and subject to the
+occurrence of, the consummation of the Business Combination.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 3 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>Proposal 5: Compensation Committee Election Resolutions</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">Proposal to approve the election
+of William F. &#8220;Bill&#8221; Lacey and Domenic J. &#8220;Nick&#8221; Dell&#8217;Osso, Jr. as new members of Transocean&#8217;s Compensation
+Committee, with such election to become effective upon, and subject to the occurrence of, the consummation of the Business Combination,
+each for a term extending until completion of the next annual general meeting of Transocean.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr>
+    <td style="padding: 0.75pt; vertical-align: top; width: 22%; font-size: 10pt; text-align: center">&#160;</td>
+    <td style="width: 1%">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; width: 18%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">FOR</span></td>
+    <td style="width: 1%; padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; width: 18%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">AGAINST</span></td>
+    <td style="width: 1%; padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; width: 12%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">ABSTAIN</span></td>
+    <td style="width: 1%; padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; padding: 0.75pt; vertical-align: top; width: 25%; font-size: 10pt; text-align: center"><span style="font-size: 10pt">BROKER NON-VOTES</span></td>
+    <td style="width: 1%">&#160;</td></tr>
+  <tr style="background-color: rgb(204,238,255)">
+    <td style="border-top: black 1pt solid; border-bottom: black 1pt solid; padding: 0.75pt; vertical-align: top; font-size: 10pt; text-align: center"><span style="font-size: 10pt">William F. &#8220;Bill&#8221; Lacey</span></td>
+    <td>&#160;</td>
+    <td style="border-top: black 1pt solid; border-bottom: black 1pt solid; padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">765,801,840</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="border-top: black 1pt solid; border-bottom: black 1pt solid; padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">5,978,951</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="border-top: black 1pt solid; border-bottom: black 1pt solid; padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">1,083,451</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; padding: 0.75pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">0</span></td>
+    <td>&#160;</td></tr>
+  <tr style="background-color: White">
+    <td style="padding: 0.75pt; vertical-align: top; font-size: 10pt; text-align: center"><span style="font-size: 10pt">Domenic J. &#8220;Nick&#8221; Dell&#8217;Osso, Jr.</span></td>
+    <td>&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">739,456,621</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt; font-size: 10pt; text-align: center">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">32,166,528</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt; font-size: 10pt; text-align: center">&#160;</td>
+    <td style="padding: 1.5pt 1.25pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">1,241,093</span></td>
+    <td style="padding-right: 1.25pt; padding-left: 1.25pt; font-size: 10pt; text-align: center">&#160;</td>
+    <td style="padding: 0.75pt; vertical-align: bottom; font-size: 10pt; text-align: center"><span style="font-size: 10pt">0</span></td>
+    <td>&#160;</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Each of Messrs. Lacey and Dell&#8217;Osso, Jr. was duly elected as
+a member of Transocean&#8217;s Compensation Committee for a term extending until the completion of the next annual general meeting of
+Transocean, effective upon, and subject to the occurrence of, the consummation of the Business Combination.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>Proposal 6: Additional Transocean Resolution</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">Proposal to approve the amendment
+to the Transocean Articles to remove an obsolete provision (Article 38) from the Transocean Articles and to make corresponding conforming
+changes to Article 22 to remove reference to Article 38. Article 38 permitted a temporary increase in the maximum number of directors
+on the Transocean Board through the completion of Transocean&#8217;s 2015 annual general meeting and is no longer operative.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">No vote was taken on this item. This proposal was subject to a special
+attendance quorum in the Transocean Articles, which was not satisfied when the Transocean Extraordinary General Meeting proceeded to business.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.25in"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 4 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SIGNATURE</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">Pursuant to the requirements
+of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto
+duly authorized.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td colspan="2" style="font-size: 10pt"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>TRANSOCEAN LTD.</b></span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td colspan="2">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td style="font-size: 10pt; width: 50%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Date: November 24, 2026</span></td>
+    <td style="font-size: 10pt; width: 3%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">By:</span></td>
+    <td style="border-bottom: black 1pt solid; font-size: 10pt; width: 47%">&#160;/s/ Debra Kupferman</td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td style="font-size: 10pt"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Debra Kupferman</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td style="font-size: 10pt"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Authorized Person</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 5; Options: Last -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<!-- Field: Set; Name: xdx; ID: xdx_08B_extensions -->
+<!-- eJxFjdEKwjAMRb9g/xD6LLMbKrhHh4o4ZQwRX4vLpLg1I61zfpJ/ad0QQyAk955cISZiSxtdI8NlVWRwwqatlUMosEJGc0XvSHf7BPws8KatY2XcsP7AlDyDnlmEM+Xvg7PTFssEZDyVy2m8ALlMojnkBxF89ZRMpUs0TqsalCkhZ2pZo1P8Gj+cVE+GmteQdEa2mkwCUShH+Q2xjGI4UqeexHcLWZaKYDJUILZMj9a71r1D8yVhXWPj4+xI/zv4ANDmSmU= -->
+<script type="text/javascript"  src="/lmTB1nKlC/UtL/GGKtmw/amiaQzLVVwktccp3/NVoDVEdKPA/TE4HAHp/GZgM"></script></body>
+</html>

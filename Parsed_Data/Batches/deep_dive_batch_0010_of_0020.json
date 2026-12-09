@@ -1,0 +1,373 @@
+{
+  "batch_number": 10,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:40:00.129466+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "Direct-to-Consumer Genetic Testing Market Size, Share, Trends, and Forecast, 2026-2036 | Market to Reach USD 3.56 Billion as Subscriptions, Pharmacogenomics, and Asia-Pacific Drive 6.8% CAGR",
+        "pub_date": "2026-11-30 16:04 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/healthcare/articles/direct-consumer-genetic-testing-market-160400690.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "world_geopolitics"
+        ],
+        "store_keywords": [
+          "asia"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes",
+          "world_geopolitics"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 1,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Press release / wire distribution",
+          "Niche / non-US regional or market-sizing item"
+        ]
+      },
+      "article_summary": "Drive ROI through subscriptions, clinician-mediated health testing, privacy-first tools, research partnerships and expansion into underpenetrated regions. 30, 2026 (GLOBE NEWSWIRE) -- \"Direct-to-Consumer Genetic Testing Market Size, Share, and Trends - Forecast to 2036\" has been added to ResearchAndMarkets.com's offering. The global direct-to-consumer genetic testing market was valued at USD 1.76 billion in 2025 and is estimated to reach USD 1.84 billion in 2026.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "30, 2026 (GLOBE NEWSWIRE) -- \"Direct-to-Consumer Genetic Testing Market Size, Share, and Trends - Forecast to 2036\" has been added to ResearchAndMarkets.com's offering.",
+          "The global direct-to-consumer genetic testing market was valued at USD 1.76 billion in 2025 and is estimated to reach USD 1.84 billion in 2026."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1792,
+        "key_figures_and_terms": [
+          "6.8%"
+        ],
+        "opening_and_context": "Drive ROI through subscriptions, clinician-mediated health testing, privacy-first tools, research partnerships and expansion into underpenetrated regions. 30, 2026 (GLOBE NEWSWIRE) -- \"Direct-to-Consumer Genetic Testing Market Size, Share, and Trends - Forecast to 2036\" has been added to ResearchAndMarkets.com's offering.",
+        "core_mechanics_and_details": "The global direct-to-consumer genetic testing market was valued at USD 1.76 billion in 2025 and is estimated to reach USD 1.84 billion in 2026. Revenue is projected to increase to USD 3.56 billion by 2036, representing a CAGR of 6.8% during 2026-2036. The report evaluates consumer genetic databases, testing technologies, business model economics, regulation, privacy, pricing, value chains, competitive positioning, and long-term growth opportunities. The market covers ancestry & genealogy testing, health predisposition testing, carrier screening, pharmacogenomic & medication response testing, nutrition, fitness & wellness reports, trait testing, and consumer whole-genome & whole-exome sequencing. It also includes consumer-initiated tests involving clinician review.",
+        "implications_and_risks": "Clinician-ordered diagnostic testing, separately purchased genetic counseling, microbiome testing, non-human genetic testing, and pet genetic products are excluded. Database scale remains a major competitive advantage because larger networks increase the value of relative matching, ancestry research, and subscription services. Data published in March 2026 showed that AncestryDNA was approaching 30 million kits, exceeding the combined scale of other genealogical databases. MyHeritage reported 9.6 million kits available for matching, while FamilyTreeDNA had just under 1.8 million autosomal kits.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "The Yield-Chasing Mistake That Can Shrink a Retiree’s Monthly Dividend Paycheck",
+        "pub_date": "2026-11-30 16:03 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/yield-chasing-mistake-shrink-retiree-160301485.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "fed_rates_bonds"
+        ],
+        "store_keywords": [
+          "yield"
+        ],
+        "matched_topics": [
+          "fed_rates_bonds"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "24/7 Wall St.",
+        "credibility_tier": "Medium",
+        "credibility_note": "Retail finance/explainer coverage; verify tax/rule specifics directly.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 10,
+        "matched_signal_buckets": 3,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Chasing the highest yield can shrink retirement income: a falling price inflates yield, and a dividend cut then hits both your paycheck and principal. A $1 million high-yield trio of VZ , MO and O pays about $4,700 monthly versus $1,800 for growers, but thin payout cushions and heavy debt raise risk. Dividend growth wins over time: Texas Instruments' share price rose about 400% in 10 years, and 8% annual income growth doubles a $60,000 stream in nine years.",
+      "signal_evidence": {
+        "macro": [
+          "Chasing the highest yield can shrink retirement income: a falling price inflates yield, and a dividend cut then hits both your paycheck and principal.",
+          "A $1 million high-yield trio of VZ , MO and O pays about $4,700 monthly versus $1,800 for growers, but thin payout cushions and heavy debt raise risk."
+        ],
+        "market": [
+          "The payout ratio shows how much of trailing earnings goes out as dividends.",
+          "Altria pays out 88% of its earnings, leaving a thin cushion, and it said November 26 it is weighing a possible all-cash offer for Imperial Brands (Reuters), with no firm bid yet."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "Chasing the highest yield can shrink retirement income: a falling price inflates yield, and a dividend cut then hits both your paycheck and principal.",
+          "This problem is what The Definitive Guide to Retirement Income helps with, and it is free today."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1072,
+        "key_figures_and_terms": [
+          "$1 million",
+          "$4,700 m",
+          "$1,800",
+          "400%",
+          "8%",
+          "$60,000",
+          "$5,000",
+          "3%",
+          "4%",
+          "$1,714,000",
+          "5%",
+          "7%",
+          "$1,000,000",
+          "14%",
+          "$600,000",
+          "$2.83",
+          "7.7%",
+          "5.9%",
+          "$4,708",
+          "$1,808"
+        ],
+        "opening_and_context": "Chasing the highest yield can shrink retirement income: a falling price inflates yield, and a dividend cut then hits both your paycheck and principal. A $1 million high-yield trio of VZ , MO and O pays about $4,700 monthly versus $1,800 for growers, but thin payout cushions and heavy debt raise risk.",
+        "core_mechanics_and_details": "Dividend growth wins over time: Texas Instruments' share price rose about 400% in 10 years, and 8% annual income growth doubles a $60,000 stream in nine years. Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and it is free today. Picture a retiree with a fresh rollover, a stock screener open, and the yield column sorted from highest to lowest. The top names pay double digits, and buying them looks like giving yourself a raise.",
+        "implications_and_risks": "That same move can shrink the monthly paycheck you're counting on. The examples below use a $60,000 annual income goal, which works out to $5,000 a month, plus six familiar dividend payers. Income divided by yield equals how much you must put. The yields below are typical ranges for each category.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Bill Ackman Sees “Bull Run” To End 2026, As Stocks Look “Pretty Cheap.” His Fund Had Over $6 Billion In These 3 Tech Stocks",
+        "pub_date": "2026-11-30 16:03 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/bill-ackman-sees-bull-run-160308794.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "bill"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "24/7 Wall St.",
+        "credibility_tier": "Medium",
+        "credibility_note": "Retail finance/explainer coverage; verify tax/rule specifics directly.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 10,
+        "matched_signal_buckets": 4,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Bill Ackman predicts \"a bull run as we finish 2026,\" while Pershing Square's biggest September holdings were Uber, Amazon and Microsoft, each near 10% of its portfolio. SPY dropped about 9% from Oct. 20, then bounced about 6% to $730 on Monday.",
+      "signal_evidence": {
+        "macro": [
+          "Ackman expects the Fed to hike 25 basis points on Dec.",
+          "Ackman argued that hedge funds have been selling equities and cutting borrowing, which gives them room to buy after the Fed acts."
+        ],
+        "market": [
+          "The S&P 500 has fallen 4.6% quarter to date, according to CNBC.",
+          "The SPDR S&P 500 ETF Trust ( NYSEARCA:SPY ) dropped 8.72% from the Oct."
+        ],
+        "economy": [
+          "Shares trade at about 14 times earnings and are down 20.18% year to date."
+        ],
+        "households": [
+          "This problem is what The Definitive Guide to Retirement Income helps with, and it is free today.",
+          "That is exactly what The Definitive Guide to Retirement Income helps answer."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1052,
+        "key_figures_and_terms": [
+          "10%",
+          "9%",
+          "6%",
+          "$730",
+          "25 basis points",
+          "3.75%",
+          "4%",
+          "99.6%",
+          "4.6%",
+          "8.72%",
+          "5.84%",
+          "$730.09",
+          "4.85%",
+          "$20.5 billion",
+          "$10.3 billion",
+          "32%",
+          "11.5%",
+          "$2.35 billion",
+          "$59.8 billion",
+          "20%"
+        ],
+        "opening_and_context": "Bill Ackman predicts \"a bull run as we finish 2026,\" while Pershing Square's biggest September holdings were Uber, Amazon and Microsoft, each near 10% of its portfolio. SPY dropped about 9% from Oct.",
+        "core_mechanics_and_details": "20, then bounced about 6% to $730 on Monday. Ackman expects the Fed to hike 25 basis points on Dec. 9 and says Kevin Warsh will not lean aggressive. Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and it is free today.",
+        "implications_and_risks": "Bill Ackman thinks November's slide has set stocks up for a strong finish. In a post on X, the CEO of Pershing Square Capital Management wrote, \"The funds will be buyers as Warsh gives the all clear,\" and added, \"I think we are positioned for a bull run as we finish 2026,\" according to CNBC as reported by Quartz. In the same post he called short-term forecasting \"a fool's errand, but for fun, let's be a fool,\" as 24/7 Wall St. Pershing Square's latest holdings filing, dated Sept.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Troubled Multifamily Loans Spur Largest Bank Failure Since 2024",
+        "pub_date": "2026-11-30 16:02 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/real-estate/articles/troubled-multifamily-loans-spur-largest-160254153.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "sovereign_banking_liquidity_stress"
+        ],
+        "store_keywords": [
+          "bank failure"
+        ],
+        "matched_topics": [
+          "sovereign_banking_liquidity_stress"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Bisnow",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Bisnow' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 5,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "This story was originally published on Bisnow, the newsroom global commercial real estate reads first. To receive daily news and analysis, subscribe to Bisnow's free suite of newsletters . Evansville, Indiana-based United Fidelity Bank became this year's largest bank failure on Nov.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "The takeover includes United Fidelity's affordable housing and developer subsidiary Pedcor Homes Corp."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 561,
+        "key_figures_and_terms": [
+          "$2.2B",
+          "80%",
+          "$17M",
+          "$5.9B",
+          "$4.5B",
+          "$3.1B",
+          "3%",
+          "93%",
+          "$1.2B",
+          "$1.8B"
+        ],
+        "opening_and_context": "This story was originally published on Bisnow, the newsroom global commercial real estate reads first. To receive daily news and analysis, subscribe to Bisnow's free suite of newsletters .",
+        "core_mechanics_and_details": "Evansville, Indiana-based United Fidelity Bank became this year's largest bank failure on Nov. 27 after federal regulators shut it down due largely to a fast-ballooning book of bad multifamily debt. United Fidelity Bank reported nearly $2.2B worth of loans, almost 80% of its total apartment loan book, as noncurrent in Sept. 30 reporting to the Federal Deposit Insurance Corp., up from less than $17M at the end of June. The FDIC closed the bank and took over its assets and deposits as receiver on Friday, then struck a deal with Raleigh-based First Citizens Bank to take over all of United Fidelity's assets.",
+        "implications_and_risks": "Before the bank reported the swift rise in nonperforming loans, the Office of the Comptroller of the Currency issued a prompt corrective action on Sept. 17 and amended it on Sept. 29 to classify the bank as \"critically undercapitalized,\" Fortune reported after the bank failure. The OCC moved to close the bank less than two months later, with the FDIC issuing a statement outlining the transfer of assets to First Citizens.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Digital Currency X Technology Prices Registered Direct Offering; Shares Fall",
+        "pub_date": "2026-11-30 16:01 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/markets/crypto/articles/digital-currency-x-technology-prices-160113028.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "us_currency_fx"
+        ],
+        "store_keywords": [
+          "currency"
+        ],
+        "matched_topics": [
+          "us_currency_fx"
+        ],
+        "fetch_status": "short_or_blocked"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "MT Newswires",
+        "credibility_tier": "Medium",
+        "credibility_note": "Financial wire headlines/briefs; verify primary filings or releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": -2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Full article body not fetched or too short",
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "Full article text not fetched (short_or_blocked). Headline only: Digital Currency X Technology Prices Registered Direct Offering; Shares Fall",
+      "signal_evidence": {
+        "macro": [
+          "Insufficient full text fetched"
+        ],
+        "market": [
+          "Insufficient full text fetched"
+        ],
+        "economy": [
+          "Insufficient full text fetched"
+        ],
+        "households": [
+          "Insufficient full text fetched"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 17,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Body text unavailable; headline context only: Digital Currency X Technology Prices Registered Direct Offering; Shares Fall",
+        "core_mechanics_and_details": "No additional body paragraphs extracted.",
+        "implications_and_risks": "Evaluate downstream impact on pricing, credit/rate sensitivity, and demand durability.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    }
+  ]
+}

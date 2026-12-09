@@ -1,0 +1,826 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2026" xmlns:us-gaap="http://fasb.org/us-gaap/2026" xmlns:us-roles="http://fasb.org/us-roles/2026" xmlns:country="http://xbrl.sec.gov/country/2026" xmlns:srt="http://fasb.org/srt/2026" xmlns:VRNS="http://varonis.com/20261015">
+<head>
+     <title></title>
+<meta http-equiv="Content-Type" content="text/html"/>
+</head>
+<!-- Field: Set; Name: xdx; ID: xdx_02F_US%2DGAAP%2D2026 -->
+<!-- Field: Set; Name: xdx; ID: xdx_03F_VRNS_varonis.com_20261015 -->
+<!-- Field: Set; Name: xdx; ID: xdx_044_20261015_20261015 -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DAmendmentFlag_false -->
+<!-- Field: Set; Name: xdx; ID: xdx_05A_edei%2D%2DEntityCentralIndexKey_0001361113 -->
+<!-- Field: Set; Name: xdx; ID: xdx_06B_USD_1_iso4217%2D%2DUSD -->
+<!-- Field: Set; Name: xdx; ID: xdx_062_Shares_2_xbrli%2D%2Dshares -->
+<!-- Field: Set; Name: xdx; ID: xdx_06D_USDPShares_3_iso4217%2D%2DUSD_xbrli%2D%2Dshares -->
+<body style="font: 10pt Times New Roman, Times, Serif">
+<div style="display: none">
+<ix:header>
+ <ix:hidden>
+  <ix:nonNumeric contextRef="AsOf2026-10-15" id="Fact000003" name="dei:AmendmentFlag">false</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2026-10-15" id="Fact000004" name="dei:EntityCentralIndexKey">0001361113</ix:nonNumeric>
+  </ix:hidden>
+ <ix:references>
+  <link:schemaRef xlink:href="vrns-20261015.xsd" xlink:type="simple"/>
+  </ix:references>
+ <ix:resources>
+    <xbrli:context id="AsOf2026-10-15">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001361113</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-10-15</xbrli:startDate>
+        <xbrli:endDate>2026-10-15</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:unit id="USD">
+      <xbrli:measure>iso4217:USD</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="Shares">
+      <xbrli:measure>xbrli:shares</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="USDPShares">
+      <xbrli:divide>
+        <xbrli:unitNumerator>
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unitNumerator>
+        <xbrli:unitDenominator>
+          <xbrli:measure>xbrli:shares</xbrli:measure>
+        </xbrli:unitDenominator>
+      </xbrli:divide>
+    </xbrli:unit>
+  </ix:resources>
+ </ix:header>
+</div>
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0pt; margin-bottom: 0pt; width: 100%"><div style="border-top: Black 2pt solid; border-bottom: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0; margin-bottom: 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0; margin-bottom: 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>UNITED
+STATES</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>SECURITIES
+AND EXCHANGE COMMISSION</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Washington,
+D.C. 20549</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<!-- Field: Rule-Page --><div style="margin: 0pt auto; width: 25%"><div style="border-top: Black 1.5pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>&#160;</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>FORM
+<span id="xdx_90D_edei--DocumentType_c20261015__20261015_zqrNlAe7X733"><ix:nonNumeric contextRef="AsOf2026-10-15" id="Fact000009" name="dei:DocumentType">8-K</ix:nonNumeric></span></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<!-- Field: Rule-Page --><div style="margin: 0pt auto; width: 25%"><div style="border-top: Black 1.5pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>&#160;</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>CURRENT
+REPORT</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>&#160;</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Pursuant
+to Section 13 or 15(d)<br/>
+of the Securities Exchange Act of 1934</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>&#160;</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Date
+of Report (Date of earliest event reported): <span id="xdx_90D_edei--DocumentPeriodEndDate_c20261015__20261015_zIIpefeMpVig"><ix:nonNumeric contextRef="AsOf2026-10-15" format="ixt:datemonthdayyearen" id="Fact000010" name="dei:DocumentPeriodEndDate">October 15, 2026</ix:nonNumeric></span></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<!-- Field: Rule-Page --><div style="margin: 0pt auto; width: 25%"><div style="border-top: Black 1.5pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt; text-transform: uppercase"><b>&#160;</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt; text-transform: uppercase"><b><span id="xdx_901_edei--EntityRegistrantName_c20261015__20261015_zUFU712aU84j"><ix:nonNumeric contextRef="AsOf2026-10-15" id="Fact000011" name="dei:EntityRegistrantName">VARONIS SYSTEMS, INC.</ix:nonNumeric></span></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(Exact
+name of registrant as specified in its charter)</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"></span></p>
+
+<!-- Field: Rule-Page --><div style="margin: 0pt auto; width: 25%"><div style="border-top: Black 1.5pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="font: 10pt Times New Roman, Times, Serif; vertical-align: top">
+    <td style="border-bottom: Black 1.5pt solid; font: 10pt Times New Roman, Times, Serif; width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_903_edei--EntityIncorporationStateCountryCode_c20261015__20261015_zmJu0RrUIRUh"><ix:nonNumeric contextRef="AsOf2026-10-15" format="ixt-sec:stateprovnameen" id="Fact000012" name="dei:EntityIncorporationStateCountryCode">Delaware</ix:nonNumeric></span></b></span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; padding-bottom: 1.5pt; width: 2%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></td>
+    <td style="border-bottom: Black 1.5pt solid; font: 10pt Times New Roman, Times, Serif; width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_904_edei--EntityFileNumber_c20261015__20261015_zbxKXr0jLpi2"><ix:nonNumeric contextRef="AsOf2026-10-15" id="Fact000013" name="dei:EntityFileNumber">001-36324</ix:nonNumeric></span></b></span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; padding-bottom: 1.5pt; width: 2%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></td>
+    <td style="border-bottom: Black 1.5pt solid; font: 10pt Times New Roman, Times, Serif; width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_903_edei--EntityTaxIdentificationNumber_c20261015__20261015_zHXDYRtBUpFd"><ix:nonNumeric contextRef="AsOf2026-10-15" id="Fact000014" name="dei:EntityTaxIdentificationNumber">57-1222280</ix:nonNumeric></span></b></span></td></tr>
+  <tr style="font: 10pt Times New Roman, Times, Serif; vertical-align: top">
+    <td style="font: 10pt Times New Roman, Times, Serif; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(State
+    or Other Jurisdiction<br/>
+ of Incorporation)</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(Commission
+    File Number)</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(I.R.S.
+    Employer<br/>
+ Identification No.)</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>&#160;</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_906_edei--EntityAddressAddressLine1_c20261015__20261015_zy8wR8zGReUi"><ix:nonNumeric contextRef="AsOf2026-10-15" id="Fact000015" name="dei:EntityAddressAddressLine1">801 Brickell Avenue</ix:nonNumeric></span></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_90D_edei--EntityAddressCityOrTown_c20261015__20261015_zHa0LYr6kiP5"><ix:nonNumeric contextRef="AsOf2026-10-15" id="Fact000016" name="dei:EntityAddressCityOrTown">Miami</ix:nonNumeric></span>,
+<span id="xdx_90F_edei--EntityAddressStateOrProvince_c20261015__20261015_zDDgfBchfKy4"><ix:nonNumeric contextRef="AsOf2026-10-15" format="ixt-sec:stateprovnameen" id="Fact000017" name="dei:EntityAddressStateOrProvince">Florida</ix:nonNumeric></span> <span id="xdx_90C_edei--EntityAddressPostalZipCode_c20261015__20261015_zNxgal48m2b3"><ix:nonNumeric contextRef="AsOf2026-10-15" id="Fact000018" name="dei:EntityAddressPostalZipCode">33131</ix:nonNumeric></span></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(Address
+of Principal Executive Offices) (Zip Code)</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>&#160;</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>(<span id="xdx_905_edei--CityAreaCode_c20261015__20261015_zfIETG4tw4ib"><ix:nonNumeric contextRef="AsOf2026-10-15" id="Fact000019" name="dei:CityAreaCode">877</ix:nonNumeric></span>)
+<span id="xdx_908_edei--LocalPhoneNumber_c20261015__20261015_z4Kc0sLriwCl"><ix:nonNumeric contextRef="AsOf2026-10-15" id="Fact000020" name="dei:LocalPhoneNumber">292-8767</ix:nonNumeric></span></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(Registrant's
+telephone number, including area code)</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>&#160;</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>N/A</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(Former
+name or former address, if changed since last report)</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"></span></p>
+
+<!-- Field: Rule-Page --><div style="margin: 0pt auto; width: 25%"><div style="border-top: Black 1.5pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Check
+the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under
+any of the following provisions:</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_905_edei--WrittenCommunications_c20261015__20261015_zJhnnIwTc7w"><ix:nonNumeric contextRef="AsOf2026-10-15" format="ixt:booleanfalse" id="Fact000021" name="dei:WrittenCommunications">&#9744;</ix:nonNumeric></span></span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Written
+communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)</span></td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_902_edei--SolicitingMaterial_c20261015__20261015_zbMHzXkoDkPa"><ix:nonNumeric contextRef="AsOf2026-10-15" format="ixt:booleantrue" id="Fact000022" name="dei:SolicitingMaterial">&#9746;</ix:nonNumeric></span></span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Soliciting
+material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)</span></td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90E_edei--PreCommencementTenderOffer_c20261015__20261015_zB3hBqcO3OS5"><ix:nonNumeric contextRef="AsOf2026-10-15" format="ixt:booleanfalse" id="Fact000023" name="dei:PreCommencementTenderOffer">&#9744;</ix:nonNumeric></span></span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Pre-commencement
+communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))</span></td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90F_edei--PreCommencementIssuerTenderOffer_c20261015__20261015_zT0kIM83vxZk"><ix:nonNumeric contextRef="AsOf2026-10-15" format="ixt:booleanfalse" id="Fact000024" name="dei:PreCommencementIssuerTenderOffer">&#9744;</ix:nonNumeric></span></span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Pre-commencement
+communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))</span></td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Securities
+registered pursuant to Section 12(b) of the Act:</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="font: 10pt Times New Roman, Times, Serif; vertical-align: top">
+    <td style="border-bottom: Black 1.5pt solid; font: 10pt Times New Roman, Times, Serif; vertical-align: bottom; padding-top: 0pt; padding-right: 0pt; padding-left: 0pt; width: 34%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Title
+    of each class</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; padding: 0pt 0pt 1.5pt; vertical-align: bottom; width: 1%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></td>
+    <td style="border-bottom: Black 1.5pt solid; font: 10pt Times New Roman, Times, Serif; vertical-align: bottom; padding-top: 0pt; padding-right: 0pt; padding-left: 0pt; width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Trading
+    Symbol(s)</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; padding: 0pt 0pt 1.5pt; vertical-align: bottom; width: 1%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></td>
+    <td style="border-bottom: Black 1.5pt solid; font: 10pt Times New Roman, Times, Serif; vertical-align: bottom; padding-top: 0pt; padding-right: 0pt; padding-left: 0pt; width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Name
+    of each exchange on which registered</span></td></tr>
+  <tr style="font: 10pt Times New Roman, Times, Serif; vertical-align: top; background-color: rgb(204,238,255)">
+    <td style="font: 10pt Times New Roman, Times, Serif; padding: 0pt; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90F_edei--Security12bTitle_c20261015__20261015_zCVUrPLrtlie"><ix:nonNumeric contextRef="AsOf2026-10-15" id="Fact000025" name="dei:Security12bTitle">Common Stock, par value $0.001 per share</ix:nonNumeric></span></span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; padding: 0pt; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; padding: 0pt; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_905_edei--TradingSymbol_c20261015__20261015_zCYoVAt0CAS8"><ix:nonNumeric contextRef="AsOf2026-10-15" id="Fact000026" name="dei:TradingSymbol">VRNS</ix:nonNumeric></span></span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; padding: 0pt; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; padding: 0pt; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">The
+    <span id="xdx_906_edei--SecurityExchangeName_c20261015__20261015_zvgHHm7u8LH9"><ix:nonNumeric contextRef="AsOf2026-10-15" format="ixt-sec:exchnameen" id="Fact000027" name="dei:SecurityExchangeName">NASDAQ</ix:nonNumeric></span> Stock Market LLC</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Indicate
+by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405
+of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (&#167;240.12b-2 of this chapter).</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Emerging
+growth company <span id="xdx_908_edei--EntityEmergingGrowthCompany_c20261015__20261015_zT70qAYGUxjk"><ix:nonNumeric contextRef="AsOf2026-10-15" format="ixt:booleanfalse" id="Fact000028" name="dei:EntityEmergingGrowthCompany">&#9744;</ix:nonNumeric></span></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">If
+an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying
+with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. &#9744;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>&#160;</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0pt; margin-bottom: 0pt; width: 100%"><div style="border-top: Black 1pt solid; border-bottom: Black 2pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<!-- Field: Page; Sequence: 1 -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Item
+1.01. Entry into a Material Definitive Agreement.</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">On October 15, 2026 (the &#8220;<span style="text-decoration: underline">Signing Date</span>&#8221;),
+Varonis Systems, Inc., a Delaware corporation (the &#8220;<span style="text-decoration: underline">Company</span>&#8221;), entered into an Agreement and Plan of Merger (the &#8220;<span style="text-decoration: underline">Merger
+Agreement</span>&#8221;) with Proofpoint, Inc., a Delaware corporation (&#8220;<span style="text-decoration: underline">Parent</span>&#8221;), and Vail Merger Sub, Inc., a Delaware
+corporation and a wholly owned subsidiary of Parent (&#8220;<span style="text-decoration: underline">Merger Sub</span>&#8221;). Pursuant to and subject to the terms and conditions
+set forth in the Merger Agreement, at the Closing, Merger Sub will merge with and into the Company, with the Company continuing as the
+surviving corporation and becoming a wholly owned subsidiary of Parent (the &#8220;<span style="text-decoration: underline">Merger</span>&#8221;). Parent and Merger Sub are affiliates
+of funds advised by Thoma Bravo, L.P. (&#8220;<span style="text-decoration: underline">Thoma Bravo</span>&#8221;). Capitalized terms used but not defined herein have the meanings
+ascribed thereto in the Merger Agreement.</p>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The Board of Directors of the Company (the &#8220;<span style="text-decoration: underline">Company
+Board</span>&#8221;) has unanimously (i) determined that the Merger Agreement, the Merger and the other transactions contemplated thereby
+are advisable, fair to and in the best interests of the Company and its stockholders, (ii) authorized and approved the execution and delivery
+of the Merger Agreement and performance by the Company of its covenants and obligations contained therein and the consummation by the
+Company of the transactions contemplated thereby, (iii) approved and declared advisable the Merger Agreement and the other transactions
+contemplated thereby, including the Merger, (iv) directed that the adoption of the Merger Agreement be submitted to a vote at a meeting
+of the Company&#8217;s stockholders, and (v) resolved to recommend that the Company&#8217;s stockholders approve the adoption of the Merger
+Agreement, including the Merger, in each case, on the terms and subject to the conditions of the Merger Agreement and in accordance with
+the General Corporation Law of the State of Delaware.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">If the Merger is consummated, the shares of common
+stock of the Company, par value $0.001 per share (the &#8220;<span style="text-decoration: underline">Shares</span>&#8221;), will be delisted from the Nasdaq Stock Market and
+deregistered under the Securities Exchange Act of 1934, as amended (the &#8220;<span style="text-decoration: underline">Exchange Act</span>&#8221;).</p>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">The
+Merger is expected to close in the first half of 2027.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i>Effect
+on Capital Stock</i></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i>&#160;</i></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i></i></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">At the effective time of the Merger (the &#8220;<span style="text-decoration: underline">Effective
+Time</span>&#8221;), each Share issued and outstanding as of immediately prior to the Effective Time (other than any Dissenting Shares, Restricted
+Shares or Shares (i) held in the treasury of the Company, (ii) owned, directly or indirectly, by Parent or Merger Sub or (iii) owned,
+directly or indirectly, by any Subsidiary of the Company) will be converted automatically into the right to receive $49.75 in cash, without
+interest (the &#8220;<span style="text-decoration: underline">Merger Consideration</span>&#8221;).</p>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i>Treatment
+of Company Equity Awards</i></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"></span></p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0.25in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Symbol">&#183;</span></td><td style="text-align: justify">Each outstanding Company Option, whether vested or unvested,
+will be canceled in exchange for a cash payment equal to the product of (i) the excess, if any, of the Merger Consideration over the
+per-Share exercise price of such Company Option and (ii) the number of Shares underlying such Company Option.</td>
+</tr></table>
+
+<p style="margin-top: 0; margin-bottom: 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0.25in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Symbol">&#183;</span></td><td style="text-align: justify">Each Company RSU that vests at the Effective Time in accordance
+with the terms of the applicable award agreement (the &#8220;<span style="text-decoration: underline">Single-Trigger RSUs</span>&#8221;) (including Company RSUs held by non-employee
+directors of the Company) will vest in full and be canceled in exchange for a cash payment equal to the product of the Merger Consideration
+and the number of Shares subject to such Single-Trigger RSU. Each outstanding Company RSU that is not a Single-Trigger RSU will, at the
+Effective Time, be canceled and converted into the right to receive a cash amount equal to the product of the Merger Consideration and
+the number of Shares subject to such Company RSU (each, a &#8220;<span style="text-decoration: underline">Converted RSU</span>&#8221;), which will vest on the same vesting schedule
+that applied to the corresponding Company RSU and, upon vesting, will be paid in cash or in equity of the surviving corporation or its
+parent, and will otherwise be subject to the same terms and conditions that applied to the corresponding Company RSU.</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0.25in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Symbol">&#183;</span></td><td style="text-align: justify">Each Company PSU that vests at the Effective Time in accordance
+with the terms of the applicable award agreement (the &#8220;<span style="text-decoration: underline">Single-Trigger PSUs</span>&#8221;) will vest and be canceled in exchange
+for a cash payment equal to the product of the Merger Consideration and the number of Shares subject to such Single-Trigger PSU, determined
+based on the applicable level of performance. Each outstanding Company PSU will, at the Effective Time, be canceled and converted into
+the right to receive a cash payment equal to the product of the Merger Consideration and the number of Shares to which the holder of
+such Company PSU would be entitled upon settlement thereof, determined assuming (x) performance in respect of the 2024 and 2025 performance
+years is achieved based on actual performance, (y) performance in respect of the 2026 performance year is achieved at target or maximum
+performance, as applicable and (z) performance in respect of the 2027 and 2028 performance years is achieved based on actual performance
+(each, a &#8220;<span style="text-decoration: underline">Converted PSU</span>&#8221;), which will vest on the same time-based vesting schedule that applied to the corresponding
+Company PSU and, upon vesting, will be paid in cash or in equity of the surviving corporation or its parent, and will otherwise be subject
+to the same terms and conditions (other than terms related to performance) that applied to the corresponding Company PSU.</td>
+</tr></table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0 0pt 48.95pt; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i></i></span></p>
+
+<!-- Field: Page; Sequence: 2; Options: NewSection; Value: 1 -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="text-align: center; margin-top: 0pt; margin-bottom: 0pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->1<!-- Field: /Sequence --></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0 0pt 48.95pt; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i>&#160;</i></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i>Conditions
+to the Merger</i></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i>&#160;</i></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Consummation
+of the Merger is subject to certain customary conditions set forth in the Merger Agreement, including, but not limited to (i) approval
+by the holders of at least a majority in voting power of the outstanding Shares entitled to vote thereon, (ii) the absence of any Governmental
+Entity issuing any order or other legal restraint that makes consummation of the Merger illegal or otherwise prohibited, (iii) (x) the
+expiration or termination of the applicable waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended,
+and (y) the clearance or approval under certain specified foreign regulatory laws and (iv) the absence of any Material Adverse Effect
+since the date of the Merger Agreement. The obligation of each party to the Merger Agreement to consummate the Merger is also conditioned
+upon certain unilateral closing conditions, including the other party&#8217;s representations and warranties being true and correct (subject
+to certain customary materiality exceptions) and the other party having performed in all material respects its obligations under the
+Merger Agreement. The obligations of Parent and Merger Sub to consummate the Merger are not subject to any financing condition.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i>Termination
+and Fees</i></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><i>&#160;</i></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><i></i></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The Merger Agreement contains certain termination
+rights for the Company, on the one hand, and Parent, on the other hand, including that, subject to certain limitations, the Company or
+Parent may terminate the Merger Agreement (i) if the Merger is not consummated by 11:59 p.m. New York Time, on July 15, 2027 (the &#8220;<span style="text-decoration: underline">Termination
+Date</span>&#8221;), subject to a three month extension to obtain required regulatory approvals, (ii) if any order prohibiting the Merger
+has become final and non-appealable, (iii) if the Company Stockholder Approval is not obtained at the Company Stockholders Meeting or
+(iv) subject to certain conditions and, in each case, prior to the receipt of the Company Stockholder Approval, (x) by Parent if the
+Company Board adversely changes its recommendation in favor of the Merger or (y) by the Company if the Company wishes to terminate the
+Merger Agreement to enter into a definitive agreement providing for a Superior Proposal. The Company and Parent may also terminate the
+Merger Agreement by mutual written consent.&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">The
+Company is required to pay Parent a termination fee of $211,700,000 in cash on termination of the Merger Agreement under specified circumstances,
+including, among others, termination by Parent in the event that the Company Board adversely changes its recommendation in favor of the
+Merger or termination by the Company to enter into an agreement providing for a Superior Proposal. The Merger Agreement also provides
+that a reverse termination fee of $423,300,000 will be payable by Parent to the Company under specified circumstances, including, among
+others, if (i) Parent fails to consummate the Merger following satisfaction or waiver of certain closing conditions and the Company&#8217;s
+irrevocable confirmation that it is ready, willing and able to consummate the closing or (ii) the Company terminates the Merger Agreement
+due to Parent&#8217;s breach of its obligations under the Merger Agreement, which breach gives rise to a failure of certain conditions
+to the Merger and Parent fails to cure such breach.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">The
+Merger Agreement also provides that, in certain circumstances, the parties are entitled to specific performance of the other party&#8217;s
+obligations under the Merger Agreement, including the Company&#8217;s right, subject to the satisfaction of certain conditions (including
+that the Debt Financing has been or will be funded at Closing), to cause Parent to enforce the Equity Commitment Letter and to consummate
+the Merger.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"></span></p>
+
+<!-- Field: Page; Sequence: 3; Value: 1 -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="text-align: center; margin-top: 0pt; margin-bottom: 0pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->2<!-- Field: /Sequence --></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i>Financing
+Commitments</i></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Parent
+has obtained equity financing and debt financing commitments for the purpose of financing the transactions contemplated by the Merger
+Agreement and paying related fees and expenses.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Funds managed by Thoma Bravo (collectively, the
+&#8220;<span style="text-decoration: underline">Equity Commitment Parties</span>&#8221;) have severally committed to aggregate equity contributions to Parent for the purpose of
+financing the Transactions on the terms and subject to the conditions set forth in the Equity Commitment Letter.</p>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Certain
+financial institutions have severally committed to provide Parent with debt financing for the purpose of financing the Transactions on
+the terms set forth in the Debt Commitment Letter.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">The
+obligations of the Equity Commitment Parties to provide equity financing under the Equity Commitment Letter and the lenders to provide
+debt financing under the Debt Commitment Letter are each subject to a number of customary conditions. The Company is a third-party beneficiary
+under certain provisions of the Equity Commitment Letter, pursuant to the terms thereof.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i>Representations,
+Warranties and Covenants&#160;</i></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">The
+Company has made customary representations, warranties and covenants in the Merger Agreement, including, among others, covenants subject
+to customary exceptions (i) to conduct its business in the ordinary course of business in all material respects during the interim period
+between the execution of the Merger Agreement and the consummation of the Merger, (ii) not to engage in certain specified actions during
+that period, (iii) providing for customary &#8220;no-shop&#8221; restrictions under which the Company and its representatives are generally
+prohibited from soliciting Acquisition Proposals from third parties or providing information to or participating in any discussions,
+communications or negotiations with third parties regarding Acquisition Proposals and (iv) using commercially reasonable efforts to take
+all actions necessary, proper or advisable to consummate the Transactions.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i>Support
+Agreement</i></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">On October 15, 2026, in connection with the execution
+of the Merger Agreement, Parent entered into a Support Agreement (the &#8220;<span style="text-decoration: underline">Support Agreement</span>&#8221;) with the Company and Yaki
+Faitelson, Chief Executive Officer and President of the Company, in his capacity as a stockholder of the Company. Under the terms of the
+Support Agreement, Mr. Faitelson has agreed, among other things, to vote all of his Shares in favor of the adoption of the Merger Agreement
+and the Transactions.</p>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">As
+of the date hereof, Mr. Faitelson beneficially owned an aggregate of approximately 0.67% of the outstanding Shares. The Support Agreement
+will terminate upon certain circumstances, including upon the valid termination of the Merger Agreement in accordance with its terms.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">The
+foregoing description of the Support Agreement is not complete and is qualified in its entirety by reference to the full text of the
+Support Agreement, which is attached hereto as Exhibit 10.1 and is incorporated herein by reference.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><i>Effect on Convertible Senior Notes</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: justify; margin: 0pt 0">The consummation of the Merger will constitute, among other things,
+a &#8220;Make-Whole Fundamental Change&#8221; and a &#8220;Corporate Event,&#8221; each as defined in the Indenture, dated as of September
+10, 2024, between the Company and U.S. Bank Trust Company, National Association, as trustee, governing the Company's outstanding 1.00%
+Convertible Senior Notes due 2029.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;<span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i>Description
+of Merger Agreement Not Complete</i></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The Merger Agreement and the above description
+of the Merger Agreement have been included to provide investors with information regarding the terms of the Merger Agreement. They are
+not intended to provide any other factual information about the Company, Parent or their respective subsidiaries or affiliates. The representations,
+warranties and covenants contained in the Merger Agreement were made only for purposes of the Merger Agreement and as of specific dates
+therein, were solely for the benefit of the parties to the Merger Agreement and may be subject to limitations agreed upon by the parties
+thereto in connection with negotiating the terms of the Merger Agreement, including being qualified by confidential disclosures made by
+each party for the purposes of allocating contractual risk between the parties. In addition, certain representations and warranties may
+be subject to a contractual standard of materiality different from those generally applicable to investors and may have been used for
+the purpose of allocating risk between the parties rather than establishing matters as facts. Information concerning the subject matter
+of the representations, warranties and covenants may change after the date of the Merger Agreement, which subsequent information may or
+may not be fully reflected in public disclosures by the Company. The Merger Agreement should not be read alone, but should instead be
+read in conjunction with the other information regarding the parties thereto that is or will be contained in, or incorporated by reference
+into, the Proxy Statement, the Company&#8217;s Annual Reports on Form 10-K, Quarterly Reports on Form 10-Q and Current Reports on Form
+8-K and other documents that the parties will file with the Securities and Exchange Commission (the &#8220;<span style="text-decoration: underline">SEC</span>&#8221;). Investors
+should not rely on the representations, warranties and covenants or any description thereof as characterizations of the actual state of
+facts or condition of the Company, Parent or any of their respective subsidiaries, affiliates or businesses. The foregoing description
+of the Merger Agreement and the transactions contemplated thereby does not purport to be complete and is subject to, and qualified in
+its entirety by, the full text of the Merger Agreement, a copy of which is attached hereto as Exhibit 2.1 and incorporated herein by reference.</p>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<!-- Field: Page; Sequence: 4; Value: 1 -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="text-align: center; margin-top: 0pt; margin-bottom: 0pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->3<!-- Field: /Sequence --></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Item
+5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of
+Certain Officers.</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>&#160;</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">On
+October 15, 2026, Mr. Faitelson entered into a term sheet with Parent, pursuant to which Mr. Faitelson will provide services as a non-executive
+officer for an 18-month period following the Closing.<b>&#160;</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>&#160;</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Item
+7.01. Regulation FD Disclosure.</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>&#160;</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">On
+October 15, 2026, the Company and Parent issued a joint press release announcing that they had entered into the Merger Agreement. A copy
+of the press release is furnished as Exhibit 99.1 to this Current Report on Form 8-K.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">The
+information included in this Item 7.01 of this Current Report on Form 8-K, including Exhibit 99.1 attached hereto, is being furnished
+and shall not be deemed &#8220;filed&#8221; for purposes of Section 18 of the Exchange Act, or otherwise subject to the liabilities of
+that Section, nor shall it be deemed incorporated by reference into any other filing under the Securities Act of 1933, as amended, or
+the Exchange Act, except as otherwise expressly set forth by specific reference in such filing.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Cautionary
+Statement Regarding Forward-Looking Statements</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">This
+Current Report on Form 8-K&#160;contains not only historical information, but also forward-looking statements made pursuant to the safe-harbor
+provisions of the Private Securities Litigation Reform Act of 1995. These forward-looking statements represent the Company&#8217;s expectations
+or beliefs concerning future events, including the timing of the Transactions contemplated by the Merger Agreement and other information
+relating to the Transactions. Forward-looking statements include information concerning possible or assumed future results of operations
+of the Company, the expected completion and timing of the Transactions and other information relating to the Transactions. Without limiting
+the foregoing, the words &#8220;believes,&#8221; &#8220;anticipates,&#8221; &#8220;plans,&#8221; &#8220;expects,&#8221; &#8220;intends,&#8221;
+&#8220;forecasts,&#8221; &#8220;estimates,&#8221; &#8220;contemplate,&#8221; &#8220;future,&#8221; &#8220;goal,&#8221; &#8220;potential,&#8221;
+&#8220;predict,&#8221; &#8220;project,&#8221; &#8220;projection,&#8221; &#8220;may,&#8221; &#8220;will,&#8221; &#8220;could,&#8221; &#8220;should,&#8221;
+&#8220;would,&#8221; &#8220;assuming&#8221; and similar expressions are intended to identify forward-looking statements. However, the
+absence of these words does not mean that the statements are not forward-looking. Where, in any forward-looking statement, the Company
+expresses an expectation or belief as to future results, such expectation or belief is expressed in good faith and believed to be reasonable
+at the time such forward-looking statement is made. However, these statements are not guarantees of future performance and involve certain
+risks, uncertainties and other factors beyond the Company&#8217;s control. Therefore, actual outcomes and results may differ materially
+from what is expressed or forecast in the forward-looking statements.&#160;Those following important factors and uncertainties, among
+others, could cause actual results to differ materially from those described in the forward-looking statements: (i)&#160;the risk that
+the Transactions may not be completed in a timely manner or at all, which may adversely affect the Company&#8217;s business and the price
+of the common stock of the Company, (ii)&#160;the failure to satisfy the conditions to the consummation of the Transactions, including
+the adoption of the Merger Agreement by the stockholders of the Company and the receipt of regulatory approvals from various governmental
+entities (including any conditions, limitations or restrictions placed on these approvals) and the risk that one or more governmental
+entities may deny approval, (iii)&#160;the occurrence of any event, change or other circumstance that could give rise to the termination
+of the Merger Agreement, (iv)&#160;the risk that the Merger Agreement may be terminated in circumstances that require the Company to
+pay a termination fee, (v)&#160;the effect of the announcement or pendency of the Transactions on the Company&#8217;s business relationships,
+operating results and business generally, including the Company&#8217;s ability to attract, integrate, develop, manage, retain and motivate
+qualified employees and senior leaders as a result of such effects, (vi)&#160;risks that the Transactions disrupt current plans and operations,
+(vii)&#160;risks related to diverting management&#8217;s attention from the Company&#8217;s ongoing business operations, (viii)&#160;the
+outcome of any legal proceedings that may be instituted against the Company related to the Merger Agreement or the Transactions, (ix)&#160;unexpected
+costs, charges or expenses resulting from the Transactions, (x)&#160;the ability to obtain the necessary financing arrangements set forth
+in the commitment letters received in connection with the Transactions, (xi)&#160;the impact of adverse macroeconomic or labor market
+conditions, including the impacts of inflation and effects of geopolitical instability, (xii)&#160;risks caused by delays in upturns
+or downturns being reflected in the Company&#8217;s financial position and results of operations, (xiii)&#160;uncertainty as to timing
+of completion of the Transactions, and (xiv)&#160;other factors described under the heading &#8220;Risk Factors&#8221; in the Company&#8217;s
+Annual&#160;Report&#160;on&#160;Form&#160;10-K&#160;for&#160;the&#160;year&#160;ended December&#160;31, 2025, the Company&#8217;s subsequent
+Quarterly&#160;Reports&#160;on&#160;Form&#160;10-Q,&#160;and&#160;in&#160;other&#160;reports and filings with the SEC. Forward-looking
+statements speak only as of the date of this Current Report on Form 8-K or the date of any document incorporated by reference in this
+document. The Company cautions you that the important factors referenced above may not contain all of the factors that are important
+to you. In addition, the Company cannot assure you that the Company will realize the results or developments expected or anticipated
+or, even if substantially realized, that they will result in the consequences or affect the Company or the Company&#8217;s operations
+in the way the Company expects. The forward-looking statements included in this Current Report on Form 8-K&#160;are&#160;made only as
+of the date hereof. Except as required by applicable law or regulation, the Company does not undertake to update or revise any forward-looking
+statements, whether as a result of new information, future events or otherwise.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<!-- Field: Page; Sequence: 5; Value: 1 -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="text-align: center; margin-top: 0pt; margin-bottom: 0pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->4<!-- Field: /Sequence --></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Additional
+Information About the Transactions and Where to Find It</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">This Current Report on Form 8-K is being made in respect of the Transactions
+involving the Company, Parent, and Merger Sub. The Company expects to seek and intends to file with the SEC a proxy statement and other
+relevant documents in connection with a special meeting of the Company&#8217;s stockholders for purposes of obtaining stockholder approval
+of the Transactions. The Company may also file other relevant documents with the SEC regarding the Transactions. This Current Report on
+Form 8-K is not a substitute for the proxy statement or any other document that the Company may file with the SEC. The definitive proxy
+statement (when available) will be sent or given to the stockholders of the Company and will contain important information about the Transactions
+and related matters. INVESTORS AND STOCKHOLDERS OF THE COMPANY ARE URGED TO READ THE DEFINITIVE PROXY STATEMENT AND ANY OTHER RELEVANT
+DOCUMENTS THAT MAY BE FILED WITH THE SEC BY THE COMPANY, AS WELL AS ANY AMENDMENTS OR SUPPLEMENTS TO THESE DOCUMENTS, CAREFULLY AND IN
+THEIR ENTIRETY WHEN THEY BECOME AVAILABLE BECAUSE THEY WILL CONTAIN IMPORTANT INFORMATION ABOUT THE COMPANY AND THE PROPOSED TRANSACTIONS.
+Investors will be able to obtain a free copy of the proxy statement and other documents containing important information about the Company
+and the Transactions, once such documents are filed by the Company with the SEC at the SEC&#8217;s website at www.sec.gov or from the
+Company at its website at https://ir.varonis.com.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Participants
+in the Solicitation</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">The Company, and certain of its directors and executive officers, may
+be deemed to be participants in the solicitation of proxies in connection with the Transactions. Information about the Company&#8217;s
+directors and executive officers is set forth in (i)&#160;the Company&#8217;s Annual Report on Form&#160;10-K&#160;for the fiscal year
+ended December&#160;31, 2025, including under the headings &#8220;Item 10. Directors, Executive Officers and Corporate Governance&#8221;,
+&#8220;Item 11. Executive Compensation&#8221;, &#8220;Item 12. Security Ownership of Certain Beneficial Owners and Management and Related
+Stockholder Matters&#8221; and &#8220;Item 13. Certain Relationships and Related Transactions, and Director Independence&#8221;, which
+was filed with the SEC on February 4, 2026, (ii) the Company&#8217;s Definitive Proxy Statement for its 2026 annual meeting of stockholders,
+which was filed with the SEC on April&#160;17, 2026, under the headings &#8220;Information Regarding the Board of Directors and Corporate
+Governance&#8221;,&#160;&#8220;Director Compensation&#8221;, &#8220;Executive Officers&#8221;, &#8220;Compensation Discussion and Analysis&#8221;,
+&#8220;Executive Compensation&#8221;, &#8220;Security Ownership of Certain Beneficial Owners and Management&#8221;, and &#8220;Transactions
+with Related Persons&#8221;, (iii) in the supplemental information regarding the participants&#8217; holdings of Company securities that
+can be found in SEC filings on Statements of Change in Ownership on Form 4 filed with the SEC on June 2, 2026 (<a href="http://www.sec.gov/Archives/edgar/data/1361113/000162828026039875/xslF345X06/wk-form4_1780434742.xml">available here</a>) for Dov Gottlieb; on May 22, 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1361113/000162828026037883/xslF345X06/wk-form4_1779490937.xml">available here</a>) for Guy Melamed; on May 1, 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1361113/000162828026029493/xslF345X06/wk-form4_1777676561.xml">available here</a>) for Carlos Aued; on May 1, 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1361113/000162828026029491/xslF345X06/wk-form4_1777676480.xml">available here</a>) for Kevin Comolli; on May 1, 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1361113/000162828026029487/xslF345X06/wk-form4_1777676314.xml">available here</a>) for John J. Gavin, Jr.; on May 1, 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1361113/000162828026029486/xslF345X06/wk-form4_1777676136.xml">available here</a>) for Gili Iohan; on May 1, 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1361113/000162828026029485/xslF345X06/wk-form4_1777676077.xml">available here</a>) for Avrohom J. Kess; on May 1, 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1361113/000162828026029484/xslF345X06/wk-form4_1777676003.xml">available here</a>) for Ohad Korkus; on May 1, 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1361113/000162828026029483/xslF345X06/wk-form4_1777675958.xml">available here</a>) for Thomas Mendoza; on May 1, 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1361113/000162828026029482/xslF345X06/wk-form4_1777675919.xml">available here</a>) for Rachel Prishkolnik; on May 1, 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1361113/000162828026029481/xslF345X06/wk-form4_1777675882.xml">available here</a>) for Ofer Segev; and on May 1, 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1361113/000162828026029480/xslF345X06/wk-form4_1777675840.xml">available here</a>) for Fred van den Bosch, (iv)&#160;the Company&#8217;s Current Reports on Form&#160;8-K,&#160;which were filed on April 28, 2026,
+June 2, 2026 and July 28, 2026, (v) the Company&#8217;s Quarterly Reports on Form 10-Q which were filed on April 29, 2026 and July 29,
+2026, and (vi)&#160;in subsequently filed Statements of Change in Ownership on Form 4, Current Reports on Form&#160;8-K&#160;and Quarterly
+Reports on Form&#160;10-Q.&#160;Other information regarding the participants in the solicitation and a description of their direct and
+indirect interests, by security holdings or otherwise, will be set forth in the Company&#8217;s definitive proxy statement and other relevant
+materials to be filed with the SEC regarding the Transactions when such materials become available. Investors should read the proxy statement
+carefully when it becomes available. Copies of the documents filed with the SEC by the Company will be available free of charge through
+the website maintained by the SEC at sec.gov and the Company&#8217;s website at&#160;https://ir.varonis.com.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"></span></p>
+
+<!-- Field: Page; Sequence: 6; Value: 1 -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="text-align: center; margin-top: 0pt; margin-bottom: 0pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->5<!-- Field: /Sequence --></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>No
+Offer</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">No
+person has commenced soliciting proxies in connection with the Transactions referenced in this Current Report on Form 8-K, and this Current
+Report on Form 8-K is neither an offer to purchase nor a solicitation of an offer to sell securities.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Item
+9.01. Financial Statements and Exhibits.</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(d)
+Exhibits</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="font: 10pt Times New Roman, Times, Serif; vertical-align: top">
+    <td style="border-bottom: Black 1.5pt solid; font: 10pt Times New Roman, Times, Serif; text-align: left; width: 9%; vertical-align: bottom"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Exhibit
+    Number</b></span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; padding-bottom: 1.5pt; text-align: center; width: 1%; vertical-align: bottom"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></td>
+    <td style="border-bottom: Black 1.5pt solid; font: 10pt Times New Roman, Times, Serif; text-align: center; width: 90%; vertical-align: bottom"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Description</b></span></td></tr>
+  <tr style="font: 10pt Times New Roman, Times, Serif; vertical-align: top; background-color: rgb(204,238,255)">
+    <td style="font: 10pt Times New Roman, Times, Serif"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">2.1*</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; text-align: justify"><a href="ea030861001ex2-1.htm"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Agreement and Plan of Merger, dated as of October 15, 2026, by and among Varonis Systems, Inc., Proofpoint, Inc. and Vail Merger Sub, Inc. </span></a></td></tr>
+  <tr style="font: 10pt Times New Roman, Times, Serif; vertical-align: top; background-color: White">
+    <td style="font: 10pt Times New Roman, Times, Serif"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">10.1*</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; text-align: justify"><a href="ea030861001ex10-1.htm"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Support
+    Agreement, dated as of October 15, 2026, by and among the Company, Proofpoint, Inc. and Yakov Faitelson</span></a></td></tr>
+  <tr style="font: 10pt Times New Roman, Times, Serif; vertical-align: top; background-color: rgb(204,238,255)">
+    <td style="font: 10pt Times New Roman, Times, Serif"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">99.1</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><a href="ea030861001ex99-1.htm">Press Release issued by Proofpoint, Inc. and Varonis Systems, Inc., dated October 15, 2026</a></span></td></tr>
+  <tr style="font: 10pt Times New Roman, Times, Serif; vertical-align: top; background-color: White">
+    <td style="font: 10pt Times New Roman, Times, Serif"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">104</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Cover
+    Page Interactive Data File (embedded within the Inline XBRL document)</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">*</span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Schedules
+or exhibits omitted pursuant to Item 601(a)(5) of Regulation S-K, as may be applicable. The Company agrees to furnish supplementally
+a copy of any omitted schedule or exhibit to the SEC upon request; provided, however, that the Company may request confidential treatment
+pursuant to Rule 24b-2 under the Exchange Act, as amended, for any schedule or exhibit so furnished.</span></td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+
+<!-- Field: Page; Sequence: 7; Value: 1 -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="text-align: center; margin-top: 0pt; margin-bottom: 0pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->6<!-- Field: /Sequence --></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>SIGNATURE</b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Pursuant
+to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by
+the undersigned hereunto duly authorized.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"></span></p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td colspan="2"><b>VARONIS SYSTEMS, INC.</b></td></tr>
+  <tr style="vertical-align: top">
+    <td style="width: 60%">&#160;</td>
+    <td style="width: 6%">&#160;</td>
+    <td style="width: 34%">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td>Date: <span style="text-decoration: underline">October 15, 2026</span></td>
+    <td>By:</td>
+    <td style="border-bottom: Black 1.5pt solid">/s/ Guy Melamed </td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>Name: </td>
+    <td>Guy Melamed</td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>Title: </td>
+    <td>Chief Financial Officer and <br/>
+Chief Operating Officer</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"></span></p>
+
+<!-- Field: Page; Sequence: 8; Options: Last -->
+    <div style="border-bottom: Black 1.5pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="text-align: center; margin-top: 0pt; margin-bottom: 0pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->7<!-- Field: /Sequence --></p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">&#160;</span></p>
+
+<!-- Field: Set; Name: xdx; ID: xdx_08B_extensions -->
+<!-- eJxFjdEKgkAQRb/Afxj2OVKX8MHHxCKyEJHodckplnRHZjerT+ovW5VoGBhm7j13hFiILW10iwzndVVAjV3fKodQ4RUZzQW9I9vtU/Czwpu2jpVx0/oDM/IMeiZZJsrfJ+egLTYpxFEYr0KZQBSnUkJ5EMGoZ2SuukHjtGpBmQZKpp41OsXvOaFWLzLUvadPJ2Sryfi4ZTTLH5BRLOFIg3oS3y0URSaCxVSB2DI9eu/KXw7NSELeYuff2Zn+d/AFyVlKWA== -->
+<script type="text/javascript"  src="/lmTB1nKlC/UtL/GGKtmw/amiaQzLVVwktccp3/NVoDVEdKPA/TE4HAHp/GZgM"></script></body>
+</html>

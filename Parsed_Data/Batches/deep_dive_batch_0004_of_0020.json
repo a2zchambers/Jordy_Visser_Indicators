@@ -1,0 +1,334 @@
+{
+  "batch_number": 4,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:39:36.619761+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "Data Center Lithium-ion Batteries Market Size, Share, Trends, and Forecast to 2036 | AI Infrastructure and 800-Volt DC Adoption Drive 15.8% CAGR and a USD 11.45 Billion Opportunity",
+        "pub_date": "2026-11-30 16:24 UTC",
+        "live_age_days": 0.14,
+        "url": "https://finance.yahoo.com/technology/articles/data-center-lithium-ion-batteries-162400966.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "lithium"
+        ],
+        "matched_topics": [
+          "logistics_shipping_transport",
+          "oil_mines_commodities_copper",
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": 0,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Press release / wire distribution",
+          "Niche / non-US regional or market-sizing item"
+        ]
+      },
+      "article_summary": "Target VRLA replacement, rack-level BBUs and 800V DC qualification; compete on lifetime cost, fire safety, backward compatibility and secure cell sourcing. 30, 2026 (GLOBE NEWSWIRE) -- \"Data Center Lithium-ion Batteries Market Size, Share, and Trends - Forecast to 2036\" has been added to ResearchAndMarkets.com's offering. The global data center lithium-ion batteries market was valued at USD 2.18 billion in 2025 and is projected to increase from USD 2.64 billion in 2026 to USD 11.45 billion by 2036.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "Growth is supported by thermal stability, long cycle life, extensive stationary storage manufacturing capacity, and reduced exposure to cobalt and nickel supply chains.",
+          "Expansion in China, India, Japan, Malaysia, Singapore, and Australia is reinforced by regional lithium cell manufacturing and established suppliers across battery, UPS, and data center power systems."
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1751,
+        "key_figures_and_terms": [
+          "15.8%",
+          "85%",
+          "45%",
+          "29.2%",
+          "1.7%"
+        ],
+        "opening_and_context": "Target VRLA replacement, rack-level BBUs and 800V DC qualification; compete on lifetime cost, fire safety, backward compatibility and secure cell sourcing. 30, 2026 (GLOBE NEWSWIRE) -- \"Data Center Lithium-ion Batteries Market Size, Share, and Trends - Forecast to 2036\" has been added to ResearchAndMarkets.com's offering.",
+        "core_mechanics_and_details": "The global data center lithium-ion batteries market was valued at USD 2.18 billion in 2025 and is projected to increase from USD 2.64 billion in 2026 to USD 11.45 billion by 2036. This represents a CAGR of 15.8% from 2026 to 2036, supported by lead acid battery replacement, rapid AI data center construction, higher rack power density, and growing adoption of advanced DC power architectures. The report covers lithium-ion battery cabinets and racks integrated with uninterruptible power supply (UPS) systems, modular battery modules, rack-level battery backup units (BBUs), and containerized or outdoor battery enclosures. It evaluates lithium iron phosphate (LFP), nickel manganese cobalt (NMC), lithium titanate (LTO), and other chemistries, alongside battery management, monitoring, fire protection, installation, and replacement services. Market Growth Drivers and Emerging Opportunities",
+        "implications_and_risks": "Replacement of valve-regulated lead acid (VRLA) batteries remains a primary market driver. Data center operators are increasingly selecting lithium-ion systems based on total cost of ownership, longer replacement cycles, reduced floor space, lower structural loading, and greater discharge cycle capability. The first major generation of lithium-ion UPS batteries is also approaching replacement age, creating recurring battery-only demand for suppliers offering backward-compatible modules. AI and high-performance computing (HPC) facilities are accelerating demand for protected power capacity.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Lumber and Wood Products Industry Database: 17,046 Companies and 37,867 Executives | Drive Sales Growth and Supply Chain Opportunities with Actionable Market Intelligence",
+        "pub_date": "2026-11-30 16:21 UTC",
+        "live_age_days": 0.14,
+        "url": "https://finance.yahoo.com/small-business/articles/lumber-wood-products-industry-database-162100742.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "logistics_shipping_transport"
+        ],
+        "store_keywords": [
+          "supply chain"
+        ],
+        "matched_topics": [
+          "logistics_shipping_transport"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 2,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "Drive ROI with firsthand-verified company intelligence for targeted prospecting, sales, marketing, recruiting, market research, and CRM or email campaigns. 30, 2026 (GLOBE NEWSWIRE) -- \"Lumber & Wood Products Industry Database\" has been added to ResearchAndMarkets.com's offering. This database delivers comprehensive business intelligence on 17,046 companies operating across the lumber and wood products industry under SIC Code 24.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "Coverage includes manufacturers, wholesalers & distributors, transportation & logistics companies, engineering & construction companies, and other industrial suppliers & service providers.",
+          "The Standard Version includes tools to search the database, build & save customized lists, view individual company profiles, print reports, and export selected data."
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 560,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Drive ROI with firsthand-verified company intelligence for targeted prospecting, sales, marketing, recruiting, market research, and CRM or email campaigns. 30, 2026 (GLOBE NEWSWIRE) -- \"Lumber & Wood Products Industry Database\" has been added to ResearchAndMarkets.com's offering.",
+        "core_mechanics_and_details": "This database delivers comprehensive business intelligence on 17,046 companies operating across the lumber and wood products industry under SIC Code 24. Coverage includes manufacturers, wholesalers & distributors, transportation & logistics companies, engineering & construction companies, and other industrial suppliers & service providers. The database also identifies 37,867 executive decision makers, providing names and titles to support targeted outreach and strategic planning. Designed for sales, marketing, business development, executive recruiting, and market research professionals, the report provides detailed company and executive data for organizations serving the lumber and wood products market. Users can identify prospective customers, evaluate industry participants, develop segmented contact lists, research competitors, and connect with relevant executives across a broad range",
+        "implications_and_risks": "Each company profile contains up to 40 data points. Available information may include key contact details, employee counts, annual sales, facility square footage, products manufactured, detailed corporate hierarchy, family tree data, and direct competitors. This depth of coverage enables users to assess company size, operational capabilities, market position, corporate relationships, and potential business opportunities before initiating contact. Company profiles are researched firsthand by the data research team to support a high level of accuracy and completeness.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Direct Energy Regulated Services Announces Natural Gas Rates for December 2026",
+        "pub_date": "2026-11-30 16:20 UTC",
+        "live_age_days": 0.14,
+        "url": "https://finance.yahoo.com/energy/articles/direct-energy-regulated-services-announces-162000688.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "natural gas"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 2,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "30, 2026 (GLOBE NEWSWIRE) -- Direct Energy Regulated Services has announced default natural gas rates for December 2026. These rates will apply to customers who have not chosen a competitive supplier within the ATCO Gas North and South service territories. The method DERS uses to calculate the rates has been verified by the Alberta Utilities Commission.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "30, 2026 (GLOBE NEWSWIRE) -- Direct Energy Regulated Services has announced default natural gas rates for December 2026."
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 237,
+        "key_figures_and_terms": [
+          "$1.823",
+          "$1.893",
+          "$1.888",
+          "$160",
+          "$146"
+        ],
+        "opening_and_context": "30, 2026 (GLOBE NEWSWIRE) -- Direct Energy Regulated Services has announced default natural gas rates for December 2026. These rates will apply to customers who have not chosen a competitive supplier within the ATCO Gas North and South service territories.",
+        "core_mechanics_and_details": "The method DERS uses to calculate the rates has been verified by the Alberta Utilities Commission. The December regulated natural gas rate is $1.823 per GJ. This is a decrease from the November rate of $1.893 per GJ. The rate reflects a market price for December supplies of approximately $1.888 per GJ as reported by the NGX and incorporates an adjustment of $-0.065 per GJ for November and prior months. The North territory includes customers living in and north of the City of Red Deer.",
+        "implications_and_risks": "The typical residential gas bill for December based on an average 19 GJ of consumption would be approximately $160 in the North. The South territory includes customers living south of the City of Red Deer. The typical residential gas bill for December based on an average 19 GJ of consumption would be approximately $146 in the South. Typical bill amounts between ATCO North and South regions may differ due to variances in transmission and distribution service provider (TDSP) charges levied by ATCO Gas.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "The RSI Epidemic Is Costing Employers Billions, and One Danish Specialist Saw It Coming 30 Years Ago",
+        "pub_date": "2026-11-30 16:20 UTC",
+        "live_age_days": 0.14,
+        "url": "https://finance.yahoo.com/healthcare/articles/rsi-epidemic-costing-employers-billions-162000452.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "health_bio_outbreaks"
+        ],
+        "store_keywords": [
+          "epidemic"
+        ],
+        "matched_topics": [
+          "health_bio_outbreaks",
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "ACCESS Newswire",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'ACCESS Newswire' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 7,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "COPENHAGEN, DK / ACCESS Newswire / November 30, 2026 / The conventional computer mouse has barely changed since it entered offices in the early 1980s. Asymmetric, arm-extending, and clicked millions of times over a career, it became so ordinary that nobody thought to question it, and that lack of questioning has cost employers, healthcare systems, and workers a staggering amount. Contour , a Danish company founded over 30 years ago, built its entire business on the premise that the mouse was a health liability long before the rest of the industry bothered to look.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "Contour had been manufacturing that exact configuration since before the study's authors began their research."
+        ],
+        "households": [
+          "Occupational therapists, ergonomic assessors, and workplace health consultants have been recommending the RollerMouse as an ergonomic professional-grade solution for years, building Contour's reputation through professional referral rather than consumer advertising, a growth model that is unusual in",
+          "Those companies treat ergonomics as one segment within a broad consumer electronics portfolio."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1036,
+        "key_figures_and_terms": [
+          "$50 billion",
+          "$15,000",
+          "$85,000",
+          "$7,800",
+          "$35,000"
+        ],
+        "opening_and_context": "COPENHAGEN, DK / ACCESS Newswire / November 30, 2026 / The conventional computer mouse has barely changed since it entered offices in the early 1980s. Asymmetric, arm-extending, and clicked millions of times over a career, it became so ordinary that nobody thought to question it, and that lack of questioning has cost employers, healthcare systems, and workers a staggering amount.",
+        "core_mechanics_and_details": "Contour , a Danish company founded over 30 years ago, built its entire business on the premise that the mouse was a health liability long before the rest of the industry bothered to look. What makes that founding premise remarkable is its timing. When Contour's engineers were designing an alternative computer mouse in the early 1990s, the standing desk was not yet a corporate wellness staple, ergonomic chairs were still considered a luxury, and \"workplace health\" largely meant fire exits and hard hats. The idea that a peripheral device, something sitting quietly beside every keyboard, could be generating billions of dollars in medical costs and lost productivity was, at the time, a fringe concern. \"The financial toll has since been quantified.",
+        "implications_and_risks": "The CDC estimates US companies spend $50 billion a year on direct MSD costs alone. OSHA puts indirect costs, including lost productivity, retraining, and replacement labor, at up to five times that figure. According to the Bureau of Labor Statistics, MSDs account for roughly 30 percent of all workers' compensation costs. A single MSD case runs an employer between $15,000 and $85,000 in direct costs, and indirect costs can double or triple that number.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Empower Probate Lawyers Launches Beneficiary Liaison Service for Sydney Executors Managing Family Conflict",
+        "pub_date": "2026-11-30 16:19 UTC",
+        "live_age_days": 0.14,
+        "url": "https://finance.yahoo.com/small-business/articles/empower-probate-lawyers-launches-beneficiary-161900425.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "world_geopolitics"
+        ],
+        "store_keywords": [
+          "conflict"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes",
+          "world_geopolitics"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "TMX Newsfile",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'TMX Newsfile' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Empower Probate Lawyers has launched a new service that supports executors who are managing communication and family disagreements with beneficiaries during estate administration. Surry Hills, New South Wales--(Newsfile Corp. - November 30, 2026) - Empower Probate Lawyers has launched a Beneficiary Liaison Service to introduce a dedicated offering for executors in charge of managing beneficiary communications during estate administration.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 515,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Empower Probate Lawyers has launched a new service that supports executors who are managing communication and family disagreements with beneficiaries during estate administration. Surry Hills, New South Wales--(Newsfile Corp.",
+        "core_mechanics_and_details": "- November 30, 2026) - Empower Probate Lawyers has launched a Beneficiary Liaison Service to introduce a dedicated offering for executors in charge of managing beneficiary communications during estate administration. This service is designed to act as a go-between for executors and beneficiaries, particularly in circumstances where there's family conflict, differing expectations or difficult conversations that can complicate the legal process. Introducing a new service has come at a time when Empower Probate Lawyers is developing its existing probate and estate administration operations. This is in response to the responsibilities executors face beyond the administration of assets and documenting estates, including communicating decisions, providing information, and responding to questions. Where family relationships are strained, these interactions are often additional stressors, and th",
+        "implications_and_risks": "The Beneficiary Liaison Service was developed to address the majority of communication aspects during estate administration. Its main role is to ensure executors and beneficiaries agree on terms and remove the vagueness often associated with the estate administration process. As such, executors receive an additional point of support when dealing with beneficiary enquiries and family-related communication challenges. This service is set to benefit family members uncertain about the administration process and finding it difficult to communicate their decisions to other family members.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    }
+  ]
+}

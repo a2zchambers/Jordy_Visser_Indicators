@@ -1,0 +1,115 @@
+{
+  "computed_at": "2026-12-09T01:57:42.260147+00:00",
+  "date": "2026-12-08",
+  "primary_ticker": "SPY",
+  "params": {
+    "min_dte": 14,
+    "max_dte": 45
+  },
+  "spy": {
+    "ticker": "SPY",
+    "status": "OK",
+    "as_of_date": "2026-12-08",
+    "spot_price": 724.36,
+    "expiration": "2026-12-31",
+    "dte": 22,
+    "atm_strike": 724.0,
+    "atm_call": {
+      "contract_symbol": "SPY261231C00724000",
+      "strike": 724.0,
+      "bid": 12.76,
+      "ask": 12.91,
+      "mid": 12.835,
+      "last_price": 12.81,
+      "spread_dollar": 0.15,
+      "spread_pct": 1.17,
+      "iv_pct": 17.55,
+      "volume": 665,
+      "open_interest": 621
+    },
+    "atm_put": {
+      "contract_symbol": "SPY261231P00724000",
+      "strike": 724.0,
+      "bid": 13.37,
+      "ask": 13.49,
+      "mid": 13.43,
+      "last_price": 13.21,
+      "spread_dollar": 0.12,
+      "spread_pct": 0.89,
+      "iv_pct": 18.85,
+      "volume": 530,
+      "open_interest": 1463
+    },
+    "summary": {
+      "avg_atm_spread_pct": 1.03,
+      "avg_atm_iv_pct": 18.2,
+      "hv_20d_pct": 26.39,
+      "iv_hv_spread_pts": -8.19,
+      "atm_straddle_mid": 26.27,
+      "expected_move_pct": 3.63,
+      "atm_total_oi": 2084,
+      "near_atm_call_vol": 37916,
+      "near_atm_put_vol": 39282,
+      "near_atm_call_oi": 108002,
+      "near_atm_put_oi": 248926,
+      "put_call_oi_ratio": 2.305,
+      "put_call_skew_pts": 7.06
+    },
+    "verdict": "PASS",
+    "flags": []
+  },
+  "by_ticker": {
+    "SPY": {
+      "ticker": "SPY",
+      "status": "OK",
+      "as_of_date": "2026-12-08",
+      "spot_price": 724.36,
+      "expiration": "2026-12-31",
+      "dte": 22,
+      "atm_strike": 724.0,
+      "atm_call": {
+        "contract_symbol": "SPY261231C00724000",
+        "strike": 724.0,
+        "bid": 12.76,
+        "ask": 12.91,
+        "mid": 12.835,
+        "last_price": 12.81,
+        "spread_dollar": 0.15,
+        "spread_pct": 1.17,
+        "iv_pct": 17.55,
+        "volume": 665,
+        "open_interest": 621
+      },
+      "atm_put": {
+        "contract_symbol": "SPY261231P00724000",
+        "strike": 724.0,
+        "bid": 13.37,
+        "ask": 13.49,
+        "mid": 13.43,
+        "last_price": 13.21,
+        "spread_dollar": 0.12,
+        "spread_pct": 0.89,
+        "iv_pct": 18.85,
+        "volume": 530,
+        "open_interest": 1463
+      },
+      "summary": {
+        "avg_atm_spread_pct": 1.03,
+        "avg_atm_iv_pct": 18.2,
+        "hv_20d_pct": 26.39,
+        "iv_hv_spread_pts": -8.19,
+        "atm_straddle_mid": 26.27,
+        "expected_move_pct": 3.63,
+        "atm_total_oi": 2084,
+        "near_atm_call_vol": 37916,
+        "near_atm_put_vol": 39282,
+        "near_atm_call_oi": 108002,
+        "near_atm_put_oi": 248926,
+        "put_call_oi_ratio": 2.305,
+        "put_call_skew_pts": 7.06
+      },
+      "verdict": "PASS",
+      "flags": []
+    }
+  }
+}

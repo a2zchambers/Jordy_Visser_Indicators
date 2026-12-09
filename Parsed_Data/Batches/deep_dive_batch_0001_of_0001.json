@@ -1,0 +1,377 @@
+{
+  "batch_number": 1,
+  "total_batches": 1,
+  "generated_at_utc": "2026-11-30T19:30:03.918871+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "PharmaCielo Fiscal Second-Quarter Loss Narrows",
+        "pub_date": "2026-11-30 16:40 UTC",
+        "live_age_days": 0.12,
+        "url": "https://finance.yahoo.com/healthcare/articles/pharmacielo-fiscal-second-quarter-loss-164010729.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "fiscal"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "short_or_blocked"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "MT Newswires",
+        "credibility_tier": "Medium",
+        "credibility_note": "Financial wire headlines/briefs; verify primary filings or releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": -2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Full article body not fetched or too short",
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "Full article text not fetched (short_or_blocked). Headline only: PharmaCielo Fiscal Second-Quarter Loss Narrows",
+      "signal_evidence": {
+        "macro": [
+          "Insufficient full text fetched"
+        ],
+        "market": [
+          "Insufficient full text fetched"
+        ],
+        "economy": [
+          "Insufficient full text fetched"
+        ],
+        "households": [
+          "Insufficient full text fetched"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 14,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Body text unavailable; headline context only: PharmaCielo Fiscal Second-Quarter Loss Narrows",
+        "core_mechanics_and_details": "No additional body paragraphs extracted.",
+        "implications_and_risks": "Evaluate downstream impact on pricing, credit/rate sensitivity, and demand durability.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Sitting on a $1.2 Million IRA at 63? How Roth Conversions Could Turn Future RMDs Into Tax-Free Monthly Dividends",
+        "pub_date": "2026-11-30 16:38 UTC",
+        "live_age_days": 0.12,
+        "url": "https://finance.yahoo.com/markets/options/articles/sitting-1-2-million-ira-163818922.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "tax"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "24/7 Wall St.",
+        "credibility_tier": "Medium",
+        "credibility_note": "Retail finance/explainer coverage; verify tax/rule specifics directly.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 10,
+        "matched_signal_buckets": 3,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Roth conversions shield a $1.2 million IRA from required minimum distributions, which would start near $49,000 at age 75 and stack on Social Security income. Inside a Roth, six dividend stocks including O could pay roughly $3,500 monthly tax-free, while chasing 8% yields risks payout cuts and principal erosion. A married couple converting about $244,000 yearly fills the 22% bracket for roughly $36,000 in tax, but must watch Medicare surcharges two years later.",
+      "signal_evidence": {
+        "macro": [
+          "That feels great until you remember the IRS takes a piece of every dollar.",
+          "That's about $42,592 a year, or roughly $3,549 a month, at a combined 3.5% yield."
+        ],
+        "market": [
+          "You're past 59½, so the early-withdrawal penalty generally doesn't apply, but earnings become fully tax-free only after your first Roth has been open five years."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "Roth conversions shield a $1.2 million IRA from required minimum distributions, which would start near $49,000 at age 75 and stack on Social Security income.",
+          "Inside a Roth, six dividend stocks including O could pay roughly $3,500 monthly tax-free, while chasing 8% yields risks payout cuts and principal erosion."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 887,
+        "key_figures_and_terms": [
+          "$1.2 million",
+          "$49,000",
+          "$3,500 m",
+          "8%",
+          "$244,000",
+          "22%",
+          "$36,000",
+          "$48,780",
+          "$42,592",
+          "$3,549",
+          "3.5%",
+          "$1.46 million",
+          "$1.65",
+          "$1.50",
+          "5%",
+          "$5,000",
+          "$8,000",
+          "$0.90",
+          "$1.34",
+          "49%"
+        ],
+        "opening_and_context": "Roth conversions shield a $1.2 million IRA from required minimum distributions, which would start near $49,000 at age 75 and stack on Social Security income. Inside a Roth, six dividend stocks including O could pay roughly $3,500 monthly tax-free, while chasing 8% yields risks payout cuts and principal erosion.",
+        "core_mechanics_and_details": "A married couple converting about $244,000 yearly fills the 22% bracket for roughly $36,000 in tax, but must watch Medicare surcharges two years later. Americans who work with a financial advisor have saved more than twice as much for retirement, on average. Find out what one could change for you: SmartAsset's free quiz matches you with up to three vetted fiduciary advisors in about five minutes. Your IRA statement says $1.2 million, and it keeps climbing. That feels great until you remember the IRS takes a piece of every dollar.",
+        "implications_and_risks": "At 63, the government also decides when that piece comes due. For anyone born in 1963, required minimum distributions start at 75, in 2038. Based on today's balance, the first would be about $48,780, using the IRS factor of 24.6. Growth raises that higher, and it lands on top of Social Security whether you need the cash or not.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "KBRA Upgrades Hillsborough County Aviation Authority, FL Tampa International Airport Revenue Bonds to AA+ and Tampa International Airport Subordinated Revenue Bonds to AA; Assigns Ratings to 2027 Series Bonds",
+        "pub_date": "2026-11-30 16:37 UTC",
+        "live_age_days": 0.12,
+        "url": "https://finance.yahoo.com/real-estate/articles/kbra-upgrades-hillsborough-county-aviation-163700417.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "fed_rates_bonds"
+        ],
+        "store_keywords": [
+          "bonds"
+        ],
+        "matched_topics": [
+          "fed_rates_bonds",
+          "logistics_shipping_transport"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Business Wire",
+        "credibility_tier": "Medium-Low (Wire)",
+        "credibility_note": "Press release distributor; check underlying issuer or rating agency.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 5,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "NEW YORK, November 30, 2026 --( BUSINESS WIRE )--KBRA upgrades the Hillsborough County Aviation Authority, FL Tampa International Airport Revenue Bonds to AA+, from AA. KBRA additionally upgrades the Authority's Tampa International Airport Subordinated Revenue Bonds to AA, from AA-. KBRA additionally assigns a long-term rating of AA+ to the Authority's Tampa International Airport Revenue Bonds, 2027 Series A (AMT) and Tampa International Airport Revenue Bonds, 2027 Series B (Non-AMT), as well as a long-term rating of AA to the Authority's Tampa International Airport Subordinated Revenue Bonds, 2027 Series A (Non-AMT).",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "The rating upgrade reflects Tampa International Airport's growing and increasingly dynamic service area economy, highly diversified carrier mix, and competitive airline costs, which collectively enhance the Airport's resilience to industry volatility and its capacity to execute a substantial, multi-",
+          "The Stable Outlook reflects the expectation that the Authority will retain its very strong operating and financial flexibility, including competitive airline costs and healthy liquidity, as it continues to fund and implement its multi-phase CIP."
+        ],
+        "economy": [
+          "Broad and growing air trade area economy and healthy population growth support increasing demand for air travel, while the O&D nature of airport activity (~95%) confers stability.",
+          "Diverse carrier mix with existing airlines continuing to strategically add new domestic and international routes, which is supportive of continued enplanement growth."
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 848,
+        "key_figures_and_terms": [
+          "AA",
+          "95%"
+        ],
+        "opening_and_context": "NEW YORK, November 30, 2026 --( BUSINESS WIRE )--KBRA upgrades the Hillsborough County Aviation Authority, FL Tampa International Airport Revenue Bonds to AA+, from AA. KBRA additionally upgrades the Authority's Tampa International Airport Subordinated Revenue Bonds to AA, from AA-.",
+        "core_mechanics_and_details": "KBRA additionally assigns a long-term rating of AA+ to the Authority's Tampa International Airport Revenue Bonds, 2027 Series A (AMT) and Tampa International Airport Revenue Bonds, 2027 Series B (Non-AMT), as well as a long-term rating of AA to the Authority's Tampa International Airport Subordinated Revenue Bonds, 2027 Series A (Non-AMT). The rating upgrade reflects Tampa International Airport's growing and increasingly dynamic service area economy, highly diversified carrier mix, and competitive airline costs, which collectively enhance the Airport's resilience to industry volatility and its capacity to execute a substantial, multi-year capital improvement program. The Tampa metropolitan area has experienced significant population and economic growth over the past decade, expanding the Airport's underlying base of locally generated passenger demand. This growth has coincided with a bro",
+        "implications_and_risks": "Senior Lien Airport Revenue Bonds are secured by a pledge of airport system net revenues, while Subordinate Lien Airport Revenue Bonds are secured by a pledge of airport system net revenues following payment of debt service on the senior lien bonds and available passenger facility charge revenues. KBRA makes a rating distinction between the senior and subordinate liens given the priority of payment from net revenues afforded to senior lien bondholders. Proceeds of the currently offered bonds will finance a portion of the Airport's CIP which includes the construction of an Airside D concourse facility with 16 international and domestic gates, a new centralized baggage system, a ticket level expansion and modernization, and a Northwest Remain",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Sidi Kerir delays tighten prompt oil supply but broader impact hinges on pattern",
+        "pub_date": "2026-11-30 16:36 UTC",
+        "live_age_days": 0.12,
+        "url": "https://finance.yahoo.com/energy/articles/sidi-kerir-delays-tighten-prompt-163611586.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "crude oil",
+          "oil"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Investing.com",
+        "credibility_tier": "Medium",
+        "credibility_note": "Market news & commentary; cross-check primary data/filings.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 11,
+        "matched_signal_buckets": 3,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Investing.com -- One- to two-week delays at Sidi Kerir are bringing a small bid back to oil prices, but whether they tighten supply or amount to a timing hiccup depends on how the pattern at export terminals develops. Brent Oil (LCO): Trading at $91.90 (+1.17%) , as of Nov 30, 11:04 AM EST || Nov 25 settle $94.61 || Nov 27 morning near $96–97 || Nov Monthly: down nearly 20% Crude Oil WTI (CL): Trading at $84.04 (+1.16%) , as of Nov 30, 11:04 AM EST",
+      "signal_evidence": {
+        "macro": [
+          "Energy is feeding inflation concerns across central banks, as Lagarde noted this morning."
+        ],
+        "market": [
+          "Brent Oil (LCO): Trading at $91.90 (+1.17%) , as of Nov 30, 11:04 AM EST || Nov 25 settle $94.61 || Nov 27 morning near $96–97 || Nov Monthly: down nearly 20%",
+          "Crude Oil WTI (CL): Trading at $84.04 (+1.16%) , as of Nov 30, 11:04 AM EST"
+        ],
+        "economy": [
+          "Investing.com -- One- to two-week delays at Sidi Kerir are bringing a small bid back to oil prices, but whether they tighten supply or amount to a timing hiccup depends on how the pattern at export terminals develops.",
+          "Crude Oil WTI (CL): Trading at $84.04 (+1.16%) , as of Nov 30, 11:04 AM EST"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 468,
+        "key_figures_and_terms": [
+          "$91.90",
+          "1.17%",
+          "$94.61",
+          "20%",
+          "$84.04",
+          "1.16%",
+          "$7.86",
+          "$11.46",
+          "$100",
+          "4.983%",
+          "0.99%"
+        ],
+        "opening_and_context": "Investing.com -- One- to two-week delays at Sidi Kerir are bringing a small bid back to oil prices, but whether they tighten supply or amount to a timing hiccup depends on how the pattern at export terminals develops. Brent Oil (LCO): Trading at $91.90 (+1.17%) , as of Nov 30, 11:04 AM EST || Nov 25 settle $94.61 || Nov 27 morning near $96–97 || Nov Monthly: down nearly 20%",
+        "core_mechanics_and_details": "Crude Oil WTI (CL): Trading at $84.04 (+1.16%) , as of Nov 30, 11:04 AM EST The Brent-WTI spread is now about $7.86 (my calculation). A Nov 27 analysis put it at $11.46 during the peak of the Saudi attack headlines Read more (Nov 27, 3:44 PM EST). So the risk premium has already faded since then. Today's delays are bringing a small bid back.",
+        "implications_and_risks": "The route: The delays mean Saudi barrels are taking longer to reach the Mediterranean, the Europe-bound route. The Nov 27 analysis flagged Houthi control around Bab el-Mandeb as the threat to that Red Sea-to-Europe path. Why not bigger: Saudi Arabia has been rerouting loadings toward Yanbu, and Hormuz tanker traffic rose in November, per the Nov 27 analysis Read more (Nov 27, 2:52 PM EST). Pattern: Earlier attacks (Ras Tanura, Jazan) lifted prices, and restarts eased them.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Bosnia's industrial turnover rises 8.3% y/y in October, led by exports",
+        "pub_date": "2026-11-30 16:36 UTC",
+        "live_age_days": 0.12,
+        "url": "https://finance.yahoo.com/economy/articles/bosnias-industrial-turnover-rises-8-163633034.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "international_national_trade"
+        ],
+        "store_keywords": [
+          "exports"
+        ],
+        "matched_topics": [
+          "international_national_trade",
+          "logistics_shipping_transport"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "IntelliNews",
+        "credibility_tier": "Medium",
+        "credibility_note": "Regional market & economic reporting; verify broader US relevance.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 6,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "Niche / non-US regional or market-sizing item"
+        ]
+      },
+      "article_summary": "Bosnia and Herzegovina's industrial turnover rose 8.3% y/y in October, driven by an 11.5% jump in sales abroad, the Agency for Statistics (BHAS) said in its industrial turnover release on November 30. Domestic turnover grew 5.2% y/y. Foreign sales make up 53.7% of the index weight.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "Bosnia and Herzegovina's industrial turnover rose 8.3% y/y in October, driven by an 11.5% jump in sales abroad, the Agency for Statistics (BHAS) said in its industrial turnover release on November 30.",
+          "Domestic turnover grew 5.2% y/y."
+        ],
+        "households": [
+          "By main industrial grouping, turnover of consumer non-durables rose 24.0% y/y in October and intermediate goods 3.9%.",
+          "Energy turnover fell 21.5%, consumer durables 6.9% and capital goods 1.0%."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 357,
+        "key_figures_and_terms": [
+          "8.3%",
+          "11.5%",
+          "5.2%",
+          "53.7%",
+          "1.5%",
+          "2.8%",
+          "0.1%",
+          "1.0%",
+          "5.0%",
+          "6.1%",
+          "3.8%",
+          "7.6%",
+          "24.0%",
+          "3.9%",
+          "21.5%",
+          "6.9%",
+          "31.9%",
+          "11.7%",
+          "7.5%",
+          "3.2%"
+        ],
+        "opening_and_context": "Bosnia and Herzegovina's industrial turnover rose 8.3% y/y in October, driven by an 11.5% jump in sales abroad, the Agency for Statistics (BHAS) said in its industrial turnover release on November 30. Domestic turnover grew 5.2% y/y.",
+        "core_mechanics_and_details": "Foreign sales make up 53.7% of the index weight. Adjusted for seasonal effects, total turnover was 1.5% higher than in September, with sales abroad up 2.8% and at home up 0.1%. Turnover has grown y/y in every month since June, after a 1.0% fall in May. Over the first ten months of the year it was 5.0% higher than a year earlier, with foreign sales up 6.1% and domestic sales 3.8%. Because the index measures sales in value, it captures price rises too: industrial producer prices were 6.1% higher than a year earlier in October, and prices of goods sold abroad 7.6%, according to BHAS' producer price release .",
+        "implications_and_risks": "Measured by volume, industrial output fell 1.5% y/y in October, according to a separate BHAS release on November 26, as coal and metal ore mining slumped . The two series do not cover quite the same ground: the production index includes electricity and gas supply, while the turnover index covers only mining and manufacturing. By main industrial grouping, turnover of consumer non-durables rose 24.0% y/y in October and intermediate goods 3.9%. Energy turnover fell 21.5%, consumer durables 6.9% and capital goods 1.0%.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    }
+  ]
+}

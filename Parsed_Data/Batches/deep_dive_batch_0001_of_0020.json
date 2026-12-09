@@ -1,0 +1,378 @@
+{
+  "batch_number": 1,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:39:25.123862+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "PharmaCielo Fiscal Second-Quarter Loss Narrows",
+        "pub_date": "2026-11-30 16:40 UTC",
+        "live_age_days": 0.12,
+        "url": "https://finance.yahoo.com/healthcare/articles/pharmacielo-fiscal-second-quarter-loss-164010729.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "fiscal"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "short_or_blocked"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "MT Newswires",
+        "credibility_tier": "Medium",
+        "credibility_note": "Financial wire headlines/briefs; verify primary filings or releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": -2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Full article body not fetched or too short",
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "Full article text not fetched (short_or_blocked). Headline only: PharmaCielo Fiscal Second-Quarter Loss Narrows",
+      "signal_evidence": {
+        "macro": [
+          "Insufficient full text fetched"
+        ],
+        "market": [
+          "Insufficient full text fetched"
+        ],
+        "economy": [
+          "Insufficient full text fetched"
+        ],
+        "households": [
+          "Insufficient full text fetched"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 14,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Body text unavailable; headline context only: PharmaCielo Fiscal Second-Quarter Loss Narrows",
+        "core_mechanics_and_details": "No additional body paragraphs extracted.",
+        "implications_and_risks": "Evaluate downstream impact on pricing, credit/rate sensitivity, and demand durability.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Sitting on a $1.2 Million IRA at 63? How Roth Conversions Could Turn Future RMDs Into Tax-Free Monthly Dividends",
+        "pub_date": "2026-11-30 16:38 UTC",
+        "live_age_days": 0.13,
+        "url": "https://finance.yahoo.com/markets/options/articles/sitting-1-2-million-ira-163818922.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "tax"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "24/7 Wall St.",
+        "credibility_tier": "Medium",
+        "credibility_note": "Retail finance/explainer coverage; verify tax/rule specifics directly.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 10,
+        "matched_signal_buckets": 3,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Roth conversions shield a $1.2 million IRA from required minimum distributions, which would start near $49,000 at age 75 and stack on Social Security income. Inside a Roth, six dividend stocks including O could pay roughly $3,500 monthly tax-free, while chasing 8% yields risks payout cuts and principal erosion. A married couple converting about $244,000 yearly fills the 22% bracket for roughly $36,000 in tax, but must watch Medicare surcharges two years later.",
+      "signal_evidence": {
+        "macro": [
+          "That feels great until you remember the IRS takes a piece of every dollar.",
+          "That's about $42,592 a year, or roughly $3,549 a month, at a combined 3.5% yield."
+        ],
+        "market": [
+          "You're past 59½, so the early-withdrawal penalty generally doesn't apply, but earnings become fully tax-free only after your first Roth has been open five years."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "Roth conversions shield a $1.2 million IRA from required minimum distributions, which would start near $49,000 at age 75 and stack on Social Security income.",
+          "Inside a Roth, six dividend stocks including O could pay roughly $3,500 monthly tax-free, while chasing 8% yields risks payout cuts and principal erosion."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 887,
+        "key_figures_and_terms": [
+          "$1.2 million",
+          "$49,000",
+          "$3,500 m",
+          "8%",
+          "$244,000",
+          "22%",
+          "$36,000",
+          "$48,780",
+          "$42,592",
+          "$3,549",
+          "3.5%",
+          "$1.46 million",
+          "$1.65",
+          "$1.50",
+          "5%",
+          "$5,000",
+          "$8,000",
+          "$0.90",
+          "$1.34",
+          "49%"
+        ],
+        "opening_and_context": "Roth conversions shield a $1.2 million IRA from required minimum distributions, which would start near $49,000 at age 75 and stack on Social Security income. Inside a Roth, six dividend stocks including O could pay roughly $3,500 monthly tax-free, while chasing 8% yields risks payout cuts and principal erosion.",
+        "core_mechanics_and_details": "A married couple converting about $244,000 yearly fills the 22% bracket for roughly $36,000 in tax, but must watch Medicare surcharges two years later. Americans who work with a financial advisor have saved more than twice as much for retirement, on average. Find out what one could change for you: SmartAsset's free quiz matches you with up to three vetted fiduciary advisors in about five minutes. Your IRA statement says $1.2 million, and it keeps climbing. That feels great until you remember the IRS takes a piece of every dollar.",
+        "implications_and_risks": "At 63, the government also decides when that piece comes due. For anyone born in 1963, required minimum distributions start at 75, in 2038. Based on today's balance, the first would be about $48,780, using the IRS factor of 24.6. Growth raises that higher, and it lands on top of Social Security whether you need the cash or not.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "KBRA Upgrades Hillsborough County Aviation Authority, FL Tampa International Airport Revenue Bonds to AA+ and Tampa International Airport Subordinated Revenue Bonds to AA; Assigns Ratings to 2027 Series Bonds",
+        "pub_date": "2026-11-30 16:37 UTC",
+        "live_age_days": 0.13,
+        "url": "https://finance.yahoo.com/real-estate/articles/kbra-upgrades-hillsborough-county-aviation-163700417.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "fed_rates_bonds"
+        ],
+        "store_keywords": [
+          "bonds"
+        ],
+        "matched_topics": [
+          "fed_rates_bonds",
+          "logistics_shipping_transport"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Business Wire",
+        "credibility_tier": "Medium-Low (Wire)",
+        "credibility_note": "Press release distributor; check underlying issuer or rating agency.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 5,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "NEW YORK, November 30, 2026 --( BUSINESS WIRE )--KBRA upgrades the Hillsborough County Aviation Authority, FL Tampa International Airport Revenue Bonds to AA+, from AA. KBRA additionally upgrades the Authority's Tampa International Airport Subordinated Revenue Bonds to AA, from AA-. KBRA additionally assigns a long-term rating of AA+ to the Authority's Tampa International Airport Revenue Bonds, 2027 Series A (AMT) and Tampa International Airport Revenue Bonds, 2027 Series B (Non-AMT), as well as a long-term rating of AA to the Authority's Tampa International Airport Subordinated Revenue Bonds, 2027 Series A (Non-AMT).",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "The rating upgrade reflects Tampa International Airport's growing and increasingly dynamic service area economy, highly diversified carrier mix, and competitive airline costs, which collectively enhance the Airport's resilience to industry volatility and its capacity to execute a substantial, multi-",
+          "The Stable Outlook reflects the expectation that the Authority will retain its very strong operating and financial flexibility, including competitive airline costs and healthy liquidity, as it continues to fund and implement its multi-phase CIP."
+        ],
+        "economy": [
+          "Broad and growing air trade area economy and healthy population growth support increasing demand for air travel, while the O&D nature of airport activity (~95%) confers stability.",
+          "Diverse carrier mix with existing airlines continuing to strategically add new domestic and international routes, which is supportive of continued enplanement growth."
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 848,
+        "key_figures_and_terms": [
+          "AA",
+          "95%"
+        ],
+        "opening_and_context": "NEW YORK, November 30, 2026 --( BUSINESS WIRE )--KBRA upgrades the Hillsborough County Aviation Authority, FL Tampa International Airport Revenue Bonds to AA+, from AA. KBRA additionally upgrades the Authority's Tampa International Airport Subordinated Revenue Bonds to AA, from AA-.",
+        "core_mechanics_and_details": "KBRA additionally assigns a long-term rating of AA+ to the Authority's Tampa International Airport Revenue Bonds, 2027 Series A (AMT) and Tampa International Airport Revenue Bonds, 2027 Series B (Non-AMT), as well as a long-term rating of AA to the Authority's Tampa International Airport Subordinated Revenue Bonds, 2027 Series A (Non-AMT). The rating upgrade reflects Tampa International Airport's growing and increasingly dynamic service area economy, highly diversified carrier mix, and competitive airline costs, which collectively enhance the Airport's resilience to industry volatility and its capacity to execute a substantial, multi-year capital improvement program. The Tampa metropolitan area has experienced significant population and economic growth over the past decade, expanding the Airport's underlying base of locally generated passenger demand. This growth has coincided with a bro",
+        "implications_and_risks": "Senior Lien Airport Revenue Bonds are secured by a pledge of airport system net revenues, while Subordinate Lien Airport Revenue Bonds are secured by a pledge of airport system net revenues following payment of debt service on the senior lien bonds and available passenger facility charge revenues. KBRA makes a rating distinction between the senior and subordinate liens given the priority of payment from net revenues afforded to senior lien bondholders. Proceeds of the currently offered bonds will finance a portion of the Airport's CIP which includes the construction of an Airside D concourse facility with 16 international and domestic gates, a new centralized baggage system, a ticket level expansion and modernization, and a Northwest Remain",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Bosnia's industrial turnover rises 8.3% y/y in October, led by exports",
+        "pub_date": "2026-11-30 16:36 UTC",
+        "live_age_days": 0.13,
+        "url": "https://finance.yahoo.com/economy/articles/bosnias-industrial-turnover-rises-8-163633034.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "international_national_trade"
+        ],
+        "store_keywords": [
+          "exports"
+        ],
+        "matched_topics": [
+          "international_national_trade",
+          "logistics_shipping_transport"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "IntelliNews",
+        "credibility_tier": "Medium",
+        "credibility_note": "Regional market & economic reporting; verify broader US relevance.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 6,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "Niche / non-US regional or market-sizing item"
+        ]
+      },
+      "article_summary": "Bosnia and Herzegovina's industrial turnover rose 8.3% y/y in October, driven by an 11.5% jump in sales abroad, the Agency for Statistics (BHAS) said in its industrial turnover release on November 30. Domestic turnover grew 5.2% y/y. Foreign sales make up 53.7% of the index weight.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "Bosnia and Herzegovina's industrial turnover rose 8.3% y/y in October, driven by an 11.5% jump in sales abroad, the Agency for Statistics (BHAS) said in its industrial turnover release on November 30.",
+          "Domestic turnover grew 5.2% y/y."
+        ],
+        "households": [
+          "By main industrial grouping, turnover of consumer non-durables rose 24.0% y/y in October and intermediate goods 3.9%.",
+          "Energy turnover fell 21.5%, consumer durables 6.9% and capital goods 1.0%."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 357,
+        "key_figures_and_terms": [
+          "8.3%",
+          "11.5%",
+          "5.2%",
+          "53.7%",
+          "1.5%",
+          "2.8%",
+          "0.1%",
+          "1.0%",
+          "5.0%",
+          "6.1%",
+          "3.8%",
+          "7.6%",
+          "24.0%",
+          "3.9%",
+          "21.5%",
+          "6.9%",
+          "31.9%",
+          "11.7%",
+          "7.5%",
+          "3.2%"
+        ],
+        "opening_and_context": "Bosnia and Herzegovina's industrial turnover rose 8.3% y/y in October, driven by an 11.5% jump in sales abroad, the Agency for Statistics (BHAS) said in its industrial turnover release on November 30. Domestic turnover grew 5.2% y/y.",
+        "core_mechanics_and_details": "Foreign sales make up 53.7% of the index weight. Adjusted for seasonal effects, total turnover was 1.5% higher than in September, with sales abroad up 2.8% and at home up 0.1%. Turnover has grown y/y in every month since June, after a 1.0% fall in May. Over the first ten months of the year it was 5.0% higher than a year earlier, with foreign sales up 6.1% and domestic sales 3.8%. Because the index measures sales in value, it captures price rises too: industrial producer prices were 6.1% higher than a year earlier in October, and prices of goods sold abroad 7.6%, according to BHAS' producer price release .",
+        "implications_and_risks": "Measured by volume, industrial output fell 1.5% y/y in October, according to a separate BHAS release on November 26, as coal and metal ore mining slumped . The two series do not cover quite the same ground: the production index includes electricity and gas supply, while the turnover index covers only mining and manufacturing. By main industrial grouping, turnover of consumer non-durables rose 24.0% y/y in October and intermediate goods 3.9%. Energy turnover fell 21.5%, consumer durables 6.9% and capital goods 1.0%.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "CoreWeave launches $4.3B leveraged loan to finance GPUs",
+        "pub_date": "2026-11-30 16:36 UTC",
+        "live_age_days": 0.13,
+        "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-launches-4-3b-leveraged-163646088.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "high_yield_credit"
+        ],
+        "store_keywords": [
+          "leveraged loan"
+        ],
+        "matched_topics": [
+          "high_yield_credit"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Pitchbook",
+        "credibility_tier": "High",
+        "credibility_note": "Specialized private markets, leveraged loan, and deal coverage.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 10,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "CoreWeave has launched a $4.3 billion term loan B through a Morgan Stanley–led arranger group to finance the acquisition and installation of GPUs, according to sources. Commitments to the deal are due by 5 p.m. Price talk for the six-year TLB is S+325, with a 0% floor and an OID of 98.5-99.",
+      "signal_evidence": {
+        "macro": [
+          "That works out to a yield to maturity of 7.91%-8.03%."
+        ],
+        "market": [
+          "CoreWeave has launched a $4.3 billion term loan B through a Morgan Stanley–led arranger group to finance the acquisition and installation of GPUs, according to sources.",
+          "Price talk for the six-year TLB is S+325, with a 0% floor and an OID of 98.5-99."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 419,
+        "key_figures_and_terms": [
+          "$4.3 billion",
+          "S+325",
+          "0%",
+          "7.91%",
+          "8.03%",
+          "90%",
+          "DSCR",
+          "100%",
+          "$3.1 billion",
+          "S+450",
+          "$2.6 billion",
+          "S+550",
+          "$2.75 billion",
+          "$1.555 billion"
+        ],
+        "opening_and_context": "CoreWeave has launched a $4.3 billion term loan B through a Morgan Stanley–led arranger group to finance the acquisition and installation of GPUs, according to sources. Commitments to the deal are due by 5 p.m.",
+        "core_mechanics_and_details": "Price talk for the six-year TLB is S+325, with a 0% floor and an OID of 98.5-99. That works out to a yield to maturity of 7.91%-8.03%. The loan will be non-callable for two years, followed by 103 in year three and a 101 hard call protection thereafter. The amortization profile is sculpted to fully repay the facility by maturity. The TLB 4.5 will be fully funded at closing, with escrowed proceeds available until Sept.",
+        "implications_and_risks": "Withdrawals are subject to a 90% loan-to-cost test, and the final withdrawal is subject to a 1.20x debt service coverage ratio. The loan includes a 1.15x minimum DSCR covenant and a minimum liquidity requirement. There is also a liquidity reserve covering three months of debt service, hedge settlement payments and operating expenses. Proceeds will partially finance the acquisition and installation of GPUs and ancillary infrastructure associated with the take-or-pay compute contract with Meta.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    }
+  ]
+}

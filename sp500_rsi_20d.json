@@ -1,0 +1,3037 @@
+{
+  "date": "2026-12-08",
+  "rsi_period": 20,
+  "spy_rsi": 40.6,
+  "tickers_expected": 503,
+  "tickers_used": 503,
+  "coverage_pct": 100.0,
+  "missing": [],
+  "summary": {
+    "oversold_rel": 7,
+    "below": 52,
+    "in_line": 155,
+    "above": 190,
+    "outperforming": 99
+  },
+  "rows": [
+    {
+      "Ticker": "SKYD",
+      "RSI 20d": 15.3,
+      "vs SPY": -25.3,
+      "Signal": "Oversold rel."
+    },
+    {
+      "Ticker": "WSM",
+      "RSI 20d": 17.2,
+      "vs SPY": -23.4,
+      "Signal": "Oversold rel."
+    },
+    {
+      "Ticker": "COF",
+      "RSI 20d": 23.0,
+      "vs SPY": -17.7,
+      "Signal": "Oversold rel."
+    },
+    {
+      "Ticker": "HBAN",
+      "RSI 20d": 23.0,
+      "vs SPY": -17.6,
+      "Signal": "Oversold rel."
+    },
+    {
+      "Ticker": "FSLR",
+      "RSI 20d": 24.0,
+      "vs SPY": -16.6,
+      "Signal": "Oversold rel."
+    },
+    {
+      "Ticker": "SYF",
+      "RSI 20d": 24.1,
+      "vs SPY": -16.5,
+      "Signal": "Oversold rel."
+    },
+    {
+      "Ticker": "ALB",
+      "RSI 20d": 24.3,
+      "vs SPY": -16.3,
+      "Signal": "Oversold rel."
+    },
+    {
+      "Ticker": "LEN",
+      "RSI 20d": 25.7,
+      "vs SPY": -14.9,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "INTU",
+      "RSI 20d": 25.8,
+      "vs SPY": -14.8,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "PNC",
+      "RSI 20d": 26.2,
+      "vs SPY": -14.4,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "UBER",
+      "RSI 20d": 26.3,
+      "vs SPY": -14.4,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "MSFT",
+      "RSI 20d": 26.6,
+      "vs SPY": -14.0,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "ROST",
+      "RSI 20d": 26.8,
+      "vs SPY": -13.8,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "KEY",
+      "RSI 20d": 26.9,
+      "vs SPY": -13.8,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "WST",
+      "RSI 20d": 27.1,
+      "vs SPY": -13.6,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "JPM",
+      "RSI 20d": 27.1,
+      "vs SPY": -13.5,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "MTB",
+      "RSI 20d": 27.6,
+      "vs SPY": -13.0,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "NOW",
+      "RSI 20d": 27.7,
+      "vs SPY": -13.0,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "TFC",
+      "RSI 20d": 27.9,
+      "vs SPY": -12.8,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "BAC",
+      "RSI 20d": 28.2,
+      "vs SPY": -12.5,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "MDT",
+      "RSI 20d": 28.3,
+      "vs SPY": -12.3,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "RF",
+      "RSI 20d": 28.5,
+      "vs SPY": -12.2,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "CFG",
+      "RSI 20d": 28.5,
+      "vs SPY": -12.1,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "FITB",
+      "RSI 20d": 28.7,
+      "vs SPY": -12.0,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "NVR",
+      "RSI 20d": 29.2,
+      "vs SPY": -11.5,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "DAL",
+      "RSI 20d": 29.2,
+      "vs SPY": -11.4,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "WFC",
+      "RSI 20d": 29.3,
+      "vs SPY": -11.3,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "ALGN",
+      "RSI 20d": 29.4,
+      "vs SPY": -11.2,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "COIN",
+      "RSI 20d": 29.6,
+      "vs SPY": -11.0,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "ARE",
+      "RSI 20d": 30.0,
+      "vs SPY": -10.7,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "USB",
+      "RSI 20d": 30.0,
+      "vs SPY": -10.6,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "CRM",
+      "RSI 20d": 30.3,
+      "vs SPY": -10.3,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "FISV",
+      "RSI 20d": 30.3,
+      "vs SPY": -10.3,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "DVA",
+      "RSI 20d": 30.5,
+      "vs SPY": -10.1,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "FICO",
+      "RSI 20d": 31.1,
+      "vs SPY": -9.5,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "UAL",
+      "RSI 20d": 31.3,
+      "vs SPY": -9.3,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "DECK",
+      "RSI 20d": 32.0,
+      "vs SPY": -8.6,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "MS",
+      "RSI 20d": 32.8,
+      "vs SPY": -7.8,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "BLK",
+      "RSI 20d": 32.9,
+      "vs SPY": -7.8,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "BKNG",
+      "RSI 20d": 32.9,
+      "vs SPY": -7.7,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "CI",
+      "RSI 20d": 33.1,
+      "vs SPY": -7.6,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "GS",
+      "RSI 20d": 33.5,
+      "vs SPY": -7.2,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "LULU",
+      "RSI 20d": 33.5,
+      "vs SPY": -7.1,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "EBAY",
+      "RSI 20d": 33.8,
+      "vs SPY": -6.9,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "HRL",
+      "RSI 20d": 33.9,
+      "vs SPY": -6.8,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "TROW",
+      "RSI 20d": 34.0,
+      "vs SPY": -6.7,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "NVDA",
+      "RSI 20d": 34.1,
+      "vs SPY": -6.5,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "VEEV",
+      "RSI 20d": 34.2,
+      "vs SPY": -6.5,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "PHM",
+      "RSI 20d": 34.3,
+      "vs SPY": -6.3,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "NKE",
+      "RSI 20d": 34.4,
+      "vs SPY": -6.2,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "SWK",
+      "RSI 20d": 34.7,
+      "vs SPY": -5.9,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "AXP",
+      "RSI 20d": 34.8,
+      "vs SPY": -5.8,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "BG",
+      "RSI 20d": 34.9,
+      "vs SPY": -5.7,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "FCX",
+      "RSI 20d": 35.0,
+      "vs SPY": -5.6,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "C",
+      "RSI 20d": 35.3,
+      "vs SPY": -5.3,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "ORCL",
+      "RSI 20d": 35.5,
+      "vs SPY": -5.1,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "XYZ",
+      "RSI 20d": 35.5,
+      "vs SPY": -5.1,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "HOOD",
+      "RSI 20d": 35.5,
+      "vs SPY": -5.1,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "PFG",
+      "RSI 20d": 35.6,
+      "vs SPY": -5.0,
+      "Signal": "Below"
+    },
+    {
+      "Ticker": "ISRG",
+      "RSI 20d": 35.8,
+      "vs SPY": -4.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "TPR",
+      "RSI 20d": 35.8,
+      "vs SPY": -4.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "RJF",
+      "RSI 20d": 35.8,
+      "vs SPY": -4.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "GDDY",
+      "RSI 20d": 35.8,
+      "vs SPY": -4.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "UHS",
+      "RSI 20d": 36.0,
+      "vs SPY": -4.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "AMP",
+      "RSI 20d": 36.1,
+      "vs SPY": -4.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "SNPS",
+      "RSI 20d": 36.2,
+      "vs SPY": -4.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "DLR",
+      "RSI 20d": 36.6,
+      "vs SPY": -4.0,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "VICI",
+      "RSI 20d": 36.7,
+      "vs SPY": -3.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "SMCI",
+      "RSI 20d": 36.7,
+      "vs SPY": -3.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "APTV",
+      "RSI 20d": 37.2,
+      "vs SPY": -3.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "LYB",
+      "RSI 20d": 37.2,
+      "vs SPY": -3.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ADM",
+      "RSI 20d": 37.3,
+      "vs SPY": -3.3,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "IP",
+      "RSI 20d": 37.4,
+      "vs SPY": -3.2,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "CNC",
+      "RSI 20d": 37.5,
+      "vs SPY": -3.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "LVS",
+      "RSI 20d": 37.5,
+      "vs SPY": -3.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "WDAY",
+      "RSI 20d": 37.7,
+      "vs SPY": -3.0,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "BEN",
+      "RSI 20d": 37.8,
+      "vs SPY": -2.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "PODD",
+      "RSI 20d": 37.9,
+      "vs SPY": -2.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "NFLX",
+      "RSI 20d": 37.9,
+      "vs SPY": -2.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "CEG",
+      "RSI 20d": 37.9,
+      "vs SPY": -2.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ETR",
+      "RSI 20d": 38.1,
+      "vs SPY": -2.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ADSK",
+      "RSI 20d": 38.1,
+      "vs SPY": -2.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "SNA",
+      "RSI 20d": 38.2,
+      "vs SPY": -2.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "DOW",
+      "RSI 20d": 38.2,
+      "vs SPY": -2.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "CPRT",
+      "RSI 20d": 38.3,
+      "vs SPY": -2.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "GL",
+      "RSI 20d": 38.3,
+      "vs SPY": -2.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "BXP",
+      "RSI 20d": 38.4,
+      "vs SPY": -2.2,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "MOS",
+      "RSI 20d": 38.5,
+      "vs SPY": -2.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "SYK",
+      "RSI 20d": 38.6,
+      "vs SPY": -2.0,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "FIS",
+      "RSI 20d": 38.7,
+      "vs SPY": -2.0,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ACGL",
+      "RSI 20d": 38.7,
+      "vs SPY": -1.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "CDNS",
+      "RSI 20d": 38.7,
+      "vs SPY": -1.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "HCA",
+      "RSI 20d": 38.8,
+      "vs SPY": -1.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ELV",
+      "RSI 20d": 38.8,
+      "vs SPY": -1.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ADBE",
+      "RSI 20d": 39.0,
+      "vs SPY": -1.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "DHI",
+      "RSI 20d": 39.1,
+      "vs SPY": -1.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "OTIS",
+      "RSI 20d": 39.1,
+      "vs SPY": -1.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "UNH",
+      "RSI 20d": 39.1,
+      "vs SPY": -1.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "NEM",
+      "RSI 20d": 39.1,
+      "vs SPY": -1.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "PLD",
+      "RSI 20d": 39.2,
+      "vs SPY": -1.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "GM",
+      "RSI 20d": 39.3,
+      "vs SPY": -1.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "AZO",
+      "RSI 20d": 39.5,
+      "vs SPY": -1.2,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "NTRS",
+      "RSI 20d": 39.6,
+      "vs SPY": -1.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "SW",
+      "RSI 20d": 39.6,
+      "vs SPY": -1.0,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "HAS",
+      "RSI 20d": 39.8,
+      "vs SPY": -0.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "CPT",
+      "RSI 20d": 39.9,
+      "vs SPY": -0.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "KDP",
+      "RSI 20d": 40.1,
+      "vs SPY": -0.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "EQIX",
+      "RSI 20d": 40.1,
+      "vs SPY": -0.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ETN",
+      "RSI 20d": 40.2,
+      "vs SPY": -0.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "COO",
+      "RSI 20d": 40.2,
+      "vs SPY": -0.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "GIS",
+      "RSI 20d": 40.3,
+      "vs SPY": -0.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "GEV",
+      "RSI 20d": 40.4,
+      "vs SPY": -0.3,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "TWLO",
+      "RSI 20d": 40.4,
+      "vs SPY": -0.2,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "JNJ",
+      "RSI 20d": 40.5,
+      "vs SPY": -0.2,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "PRU",
+      "RSI 20d": 40.5,
+      "vs SPY": -0.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "PKG",
+      "RSI 20d": 40.5,
+      "vs SPY": -0.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "AMAT",
+      "RSI 20d": 40.6,
+      "vs SPY": -0.0,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "TXT",
+      "RSI 20d": 40.6,
+      "vs SPY": -0.0,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "IRM",
+      "RSI 20d": 40.6,
+      "vs SPY": -0.0,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ADI",
+      "RSI 20d": 40.7,
+      "vs SPY": 0.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "LRCX",
+      "RSI 20d": 40.8,
+      "vs SPY": 0.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "BA",
+      "RSI 20d": 41.0,
+      "vs SPY": 0.3,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "IQV",
+      "RSI 20d": 41.0,
+      "vs SPY": 0.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "JKHY",
+      "RSI 20d": 41.0,
+      "vs SPY": 0.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "Q",
+      "RSI 20d": 41.0,
+      "vs SPY": 0.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "CMI",
+      "RSI 20d": 41.0,
+      "vs SPY": 0.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "CCL",
+      "RSI 20d": 41.0,
+      "vs SPY": 0.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "KKR",
+      "RSI 20d": 41.1,
+      "vs SPY": 0.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "MAA",
+      "RSI 20d": 41.3,
+      "vs SPY": 0.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "MET",
+      "RSI 20d": 41.3,
+      "vs SPY": 0.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "SNDK",
+      "RSI 20d": 41.4,
+      "vs SPY": 0.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "DE",
+      "RSI 20d": 41.4,
+      "vs SPY": 0.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "MPC",
+      "RSI 20d": 41.5,
+      "vs SPY": 0.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ARES",
+      "RSI 20d": 41.5,
+      "vs SPY": 0.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "AEE",
+      "RSI 20d": 41.7,
+      "vs SPY": 1.0,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "AMD",
+      "RSI 20d": 41.8,
+      "vs SPY": 1.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "STT",
+      "RSI 20d": 41.8,
+      "vs SPY": 1.2,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "SBAC",
+      "RSI 20d": 41.8,
+      "vs SPY": 1.2,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "FDX",
+      "RSI 20d": 42.0,
+      "vs SPY": 1.3,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "FRT",
+      "RSI 20d": 42.1,
+      "vs SPY": 1.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "PNW",
+      "RSI 20d": 42.2,
+      "vs SPY": 1.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "EMR",
+      "RSI 20d": 42.3,
+      "vs SPY": 1.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "BNY",
+      "RSI 20d": 42.4,
+      "vs SPY": 1.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "CRH",
+      "RSI 20d": 42.4,
+      "vs SPY": 1.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "VMC",
+      "RSI 20d": 42.4,
+      "vs SPY": 1.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "VRT",
+      "RSI 20d": 42.5,
+      "vs SPY": 1.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "MTD",
+      "RSI 20d": 42.7,
+      "vs SPY": 2.0,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "CAT",
+      "RSI 20d": 42.7,
+      "vs SPY": 2.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "FAST",
+      "RSI 20d": 42.7,
+      "vs SPY": 2.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "SLB",
+      "RSI 20d": 42.8,
+      "vs SPY": 2.2,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "QCOM",
+      "RSI 20d": 42.8,
+      "vs SPY": 2.2,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "FLEX",
+      "RSI 20d": 42.8,
+      "vs SPY": 2.2,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "PYPL",
+      "RSI 20d": 43.0,
+      "vs SPY": 2.3,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "VYLR",
+      "RSI 20d": 43.1,
+      "vs SPY": 2.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "DOV",
+      "RSI 20d": 43.1,
+      "vs SPY": 2.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "KIM",
+      "RSI 20d": 43.1,
+      "vs SPY": 2.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "WY",
+      "RSI 20d": 43.1,
+      "vs SPY": 2.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "BBY",
+      "RSI 20d": 43.2,
+      "vs SPY": 2.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "MRK",
+      "RSI 20d": 43.3,
+      "vs SPY": 2.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "RDDT",
+      "RSI 20d": 43.3,
+      "vs SPY": 2.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "F",
+      "RSI 20d": 43.3,
+      "vs SPY": 2.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "EFX",
+      "RSI 20d": 43.3,
+      "vs SPY": 2.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "EXPE",
+      "RSI 20d": 43.3,
+      "vs SPY": 2.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "PEP",
+      "RSI 20d": 43.3,
+      "vs SPY": 2.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ECHO",
+      "RSI 20d": 43.4,
+      "vs SPY": 2.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "RVTY",
+      "RSI 20d": 43.5,
+      "vs SPY": 2.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "SPG",
+      "RSI 20d": 43.6,
+      "vs SPY": 3.0,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "LUV",
+      "RSI 20d": 43.7,
+      "vs SPY": 3.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "JBL",
+      "RSI 20d": 43.7,
+      "vs SPY": 3.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ON",
+      "RSI 20d": 43.7,
+      "vs SPY": 3.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "CCI",
+      "RSI 20d": 43.9,
+      "vs SPY": 3.2,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "DTE",
+      "RSI 20d": 43.9,
+      "vs SPY": 3.3,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "TSCO",
+      "RSI 20d": 44.0,
+      "vs SPY": 3.3,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "TPL",
+      "RSI 20d": 44.2,
+      "vs SPY": 3.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "FDXF",
+      "RSI 20d": 44.3,
+      "vs SPY": 3.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "MNST",
+      "RSI 20d": 44.3,
+      "vs SPY": 3.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "HSIC",
+      "RSI 20d": 44.3,
+      "vs SPY": 3.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "NI",
+      "RSI 20d": 44.3,
+      "vs SPY": 3.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "EVRG",
+      "RSI 20d": 44.5,
+      "vs SPY": 3.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "SOLV",
+      "RSI 20d": 44.5,
+      "vs SPY": 3.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "TER",
+      "RSI 20d": 44.5,
+      "vs SPY": 3.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "DASH",
+      "RSI 20d": 44.5,
+      "vs SPY": 3.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "RL",
+      "RSI 20d": 44.6,
+      "vs SPY": 4.0,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "PPL",
+      "RSI 20d": 44.6,
+      "vs SPY": 4.0,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "MRNA",
+      "RSI 20d": 44.6,
+      "vs SPY": 4.0,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "BX",
+      "RSI 20d": 44.7,
+      "vs SPY": 4.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "LHX",
+      "RSI 20d": 44.7,
+      "vs SPY": 4.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ITW",
+      "RSI 20d": 44.8,
+      "vs SPY": 4.1,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "TT",
+      "RSI 20d": 44.8,
+      "vs SPY": 4.2,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "JCI",
+      "RSI 20d": 44.8,
+      "vs SPY": 4.2,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "OXY",
+      "RSI 20d": 44.9,
+      "vs SPY": 4.3,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "DXCM",
+      "RSI 20d": 45.0,
+      "vs SPY": 4.3,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "APO",
+      "RSI 20d": 45.0,
+      "vs SPY": 4.3,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "WYNN",
+      "RSI 20d": 45.0,
+      "vs SPY": 4.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "KLAC",
+      "RSI 20d": 45.1,
+      "vs SPY": 4.4,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "CRL",
+      "RSI 20d": 45.1,
+      "vs SPY": 4.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "MCO",
+      "RSI 20d": 45.1,
+      "vs SPY": 4.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "LNT",
+      "RSI 20d": 45.1,
+      "vs SPY": 4.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "TEL",
+      "RSI 20d": 45.1,
+      "vs SPY": 4.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "GPN",
+      "RSI 20d": 45.2,
+      "vs SPY": 4.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "GLW",
+      "RSI 20d": 45.2,
+      "vs SPY": 4.5,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "APH",
+      "RSI 20d": 45.2,
+      "vs SPY": 4.6,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "AVY",
+      "RSI 20d": 45.3,
+      "vs SPY": 4.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "PM",
+      "RSI 20d": 45.3,
+      "vs SPY": 4.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "SWKS",
+      "RSI 20d": 45.4,
+      "vs SPY": 4.7,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "TSLA",
+      "RSI 20d": 45.4,
+      "vs SPY": 4.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "TXN",
+      "RSI 20d": 45.4,
+      "vs SPY": 4.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "PPG",
+      "RSI 20d": 45.4,
+      "vs SPY": 4.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "REG",
+      "RSI 20d": 45.4,
+      "vs SPY": 4.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "INTC",
+      "RSI 20d": 45.5,
+      "vs SPY": 4.8,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ABT",
+      "RSI 20d": 45.5,
+      "vs SPY": 4.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ALLE",
+      "RSI 20d": 45.5,
+      "vs SPY": 4.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ROL",
+      "RSI 20d": 45.6,
+      "vs SPY": 4.9,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "ESS",
+      "RSI 20d": 45.6,
+      "vs SPY": 5.0,
+      "Signal": "In line"
+    },
+    {
+      "Ticker": "MAS",
+      "RSI 20d": 45.7,
+      "vs SPY": 5.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "ABNB",
+      "RSI 20d": 45.7,
+      "vs SPY": 5.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "DOC",
+      "RSI 20d": 45.8,
+      "vs SPY": 5.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "MU",
+      "RSI 20d": 45.8,
+      "vs SPY": 5.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "INCY",
+      "RSI 20d": 45.9,
+      "vs SPY": 5.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "BF-B",
+      "RSI 20d": 45.9,
+      "vs SPY": 5.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "ATO",
+      "RSI 20d": 46.0,
+      "vs SPY": 5.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "FERG",
+      "RSI 20d": 46.0,
+      "vs SPY": 5.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "AIZ",
+      "RSI 20d": 46.2,
+      "vs SPY": 5.5,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "TDG",
+      "RSI 20d": 46.2,
+      "vs SPY": 5.5,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "VST",
+      "RSI 20d": 46.2,
+      "vs SPY": 5.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "VLO",
+      "RSI 20d": 46.3,
+      "vs SPY": 5.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "VMRK",
+      "RSI 20d": 46.3,
+      "vs SPY": 5.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "RCL",
+      "RSI 20d": 46.5,
+      "vs SPY": 5.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "AMZN",
+      "RSI 20d": 46.5,
+      "vs SPY": 5.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "AME",
+      "RSI 20d": 46.5,
+      "vs SPY": 5.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "PNR",
+      "RSI 20d": 46.5,
+      "vs SPY": 5.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "AEP",
+      "RSI 20d": 46.5,
+      "vs SPY": 5.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "AMT",
+      "RSI 20d": 46.5,
+      "vs SPY": 5.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "PSX",
+      "RSI 20d": 46.6,
+      "vs SPY": 6.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "J",
+      "RSI 20d": 46.7,
+      "vs SPY": 6.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CVS",
+      "RSI 20d": 46.7,
+      "vs SPY": 6.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "WAB",
+      "RSI 20d": 46.7,
+      "vs SPY": 6.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "SHW",
+      "RSI 20d": 46.7,
+      "vs SPY": 6.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CAH",
+      "RSI 20d": 46.8,
+      "vs SPY": 6.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "KMB",
+      "RSI 20d": 46.8,
+      "vs SPY": 6.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "ABBV",
+      "RSI 20d": 46.8,
+      "vs SPY": 6.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "L",
+      "RSI 20d": 46.8,
+      "vs SPY": 6.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "STLD",
+      "RSI 20d": 46.8,
+      "vs SPY": 6.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "BALL",
+      "RSI 20d": 46.9,
+      "vs SPY": 6.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "GE",
+      "RSI 20d": 46.9,
+      "vs SPY": 6.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CF",
+      "RSI 20d": 47.0,
+      "vs SPY": 6.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "AMCR",
+      "RSI 20d": 47.0,
+      "vs SPY": 6.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "LITE",
+      "RSI 20d": 47.0,
+      "vs SPY": 6.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "VRTX",
+      "RSI 20d": 47.2,
+      "vs SPY": 6.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "MPWR",
+      "RSI 20d": 47.2,
+      "vs SPY": 6.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CTAS",
+      "RSI 20d": 47.2,
+      "vs SPY": 6.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "TMO",
+      "RSI 20d": 47.2,
+      "vs SPY": 6.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "HUBB",
+      "RSI 20d": 47.3,
+      "vs SPY": 6.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "MRVL",
+      "RSI 20d": 47.3,
+      "vs SPY": 6.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "PFE",
+      "RSI 20d": 47.3,
+      "vs SPY": 6.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "TMUS",
+      "RSI 20d": 47.4,
+      "vs SPY": 6.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "GRMN",
+      "RSI 20d": 47.5,
+      "vs SPY": 6.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "AVGO",
+      "RSI 20d": 47.6,
+      "vs SPY": 6.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "IFF",
+      "RSI 20d": 47.6,
+      "vs SPY": 6.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "LOW",
+      "RSI 20d": 47.6,
+      "vs SPY": 7.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "HIG",
+      "RSI 20d": 47.8,
+      "vs SPY": 7.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "PH",
+      "RSI 20d": 47.9,
+      "vs SPY": 7.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "XEL",
+      "RSI 20d": 47.9,
+      "vs SPY": 7.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "AIG",
+      "RSI 20d": 47.9,
+      "vs SPY": 7.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "IEX",
+      "RSI 20d": 47.9,
+      "vs SPY": 7.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "PSA",
+      "RSI 20d": 47.9,
+      "vs SPY": 7.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "GEHC",
+      "RSI 20d": 47.9,
+      "vs SPY": 7.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "NCLH",
+      "RSI 20d": 48.0,
+      "vs SPY": 7.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "MCHP",
+      "RSI 20d": 48.1,
+      "vs SPY": 7.5,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "BE",
+      "RSI 20d": 48.3,
+      "vs SPY": 7.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "NEE",
+      "RSI 20d": 48.3,
+      "vs SPY": 7.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "HD",
+      "RSI 20d": 48.3,
+      "vs SPY": 7.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "EME",
+      "RSI 20d": 48.4,
+      "vs SPY": 7.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CBRE",
+      "RSI 20d": 48.4,
+      "vs SPY": 7.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "IVZ",
+      "RSI 20d": 48.4,
+      "vs SPY": 7.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "SBUX",
+      "RSI 20d": 48.4,
+      "vs SPY": 7.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "RKT",
+      "RSI 20d": 48.5,
+      "vs SPY": 7.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "BKR",
+      "RSI 20d": 48.6,
+      "vs SPY": 8.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "EXE",
+      "RSI 20d": 48.7,
+      "vs SPY": 8.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "GOOG",
+      "RSI 20d": 48.7,
+      "vs SPY": 8.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "XOM",
+      "RSI 20d": 48.8,
+      "vs SPY": 8.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "DHR",
+      "RSI 20d": 48.8,
+      "vs SPY": 8.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "UNP",
+      "RSI 20d": 48.8,
+      "vs SPY": 8.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "IBKR",
+      "RSI 20d": 48.8,
+      "vs SPY": 8.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "ILMN",
+      "RSI 20d": 48.8,
+      "vs SPY": 8.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CIEN",
+      "RSI 20d": 48.9,
+      "vs SPY": 8.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "GPC",
+      "RSI 20d": 48.9,
+      "vs SPY": 8.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "HAL",
+      "RSI 20d": 48.9,
+      "vs SPY": 8.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "BSX",
+      "RSI 20d": 48.9,
+      "vs SPY": 8.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "APD",
+      "RSI 20d": 49.0,
+      "vs SPY": 8.4,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "LIN",
+      "RSI 20d": 49.1,
+      "vs SPY": 8.4,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "APA",
+      "RSI 20d": 49.1,
+      "vs SPY": 8.4,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "ZBH",
+      "RSI 20d": 49.1,
+      "vs SPY": 8.5,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "HPE",
+      "RSI 20d": 49.2,
+      "vs SPY": 8.5,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "HUM",
+      "RSI 20d": 49.2,
+      "vs SPY": 8.5,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "APP",
+      "RSI 20d": 49.2,
+      "vs SPY": 8.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "TJX",
+      "RSI 20d": 49.3,
+      "vs SPY": 8.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "AON",
+      "RSI 20d": 49.3,
+      "vs SPY": 8.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "BRK-B",
+      "RSI 20d": 49.3,
+      "vs SPY": 8.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "URI",
+      "RSI 20d": 49.4,
+      "vs SPY": 8.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "HONA",
+      "RSI 20d": 49.4,
+      "vs SPY": 8.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CINF",
+      "RSI 20d": 49.5,
+      "vs SPY": 8.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "GOOGL",
+      "RSI 20d": 49.5,
+      "vs SPY": 8.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "DELL",
+      "RSI 20d": 49.5,
+      "vs SPY": 8.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "ULTA",
+      "RSI 20d": 49.6,
+      "vs SPY": 8.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "FTV",
+      "RSI 20d": 49.6,
+      "vs SPY": 8.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "DG",
+      "RSI 20d": 49.6,
+      "vs SPY": 9.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "IT",
+      "RSI 20d": 49.6,
+      "vs SPY": 9.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "ACN",
+      "RSI 20d": 49.6,
+      "vs SPY": 9.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "ZBRA",
+      "RSI 20d": 49.7,
+      "vs SPY": 9.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "VLTO",
+      "RSI 20d": 49.7,
+      "vs SPY": 9.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "AOS",
+      "RSI 20d": 49.7,
+      "vs SPY": 9.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "FE",
+      "RSI 20d": 49.8,
+      "vs SPY": 9.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "STX",
+      "RSI 20d": 49.9,
+      "vs SPY": 9.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "AFL",
+      "RSI 20d": 50.0,
+      "vs SPY": 9.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CARR",
+      "RSI 20d": 50.0,
+      "vs SPY": 9.4,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "ECL",
+      "RSI 20d": 50.0,
+      "vs SPY": 9.4,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CSX",
+      "RSI 20d": 50.1,
+      "vs SPY": 9.5,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "NXPI",
+      "RSI 20d": 50.2,
+      "vs SPY": 9.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "NTAP",
+      "RSI 20d": 50.2,
+      "vs SPY": 9.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "XYL",
+      "RSI 20d": 50.3,
+      "vs SPY": 9.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "NRG",
+      "RSI 20d": 50.3,
+      "vs SPY": 9.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CVNA",
+      "RSI 20d": 50.4,
+      "vs SPY": 9.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "O",
+      "RSI 20d": 50.4,
+      "vs SPY": 9.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "UDR",
+      "RSI 20d": 50.4,
+      "vs SPY": 9.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "EXR",
+      "RSI 20d": 50.4,
+      "vs SPY": 9.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "WAT",
+      "RSI 20d": 50.5,
+      "vs SPY": 9.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "EOG",
+      "RSI 20d": 50.5,
+      "vs SPY": 9.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "SCHW",
+      "RSI 20d": 50.6,
+      "vs SPY": 9.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "INVH",
+      "RSI 20d": 50.6,
+      "vs SPY": 10.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "PGR",
+      "RSI 20d": 50.6,
+      "vs SPY": 10.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "IR",
+      "RSI 20d": 50.6,
+      "vs SPY": 10.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "MLM",
+      "RSI 20d": 50.7,
+      "vs SPY": 10.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "KEYS",
+      "RSI 20d": 50.8,
+      "vs SPY": 10.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "GWW",
+      "RSI 20d": 50.8,
+      "vs SPY": 10.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "WDC",
+      "RSI 20d": 50.8,
+      "vs SPY": 10.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "VTRS",
+      "RSI 20d": 50.8,
+      "vs SPY": 10.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "MGM",
+      "RSI 20d": 50.8,
+      "vs SPY": 10.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "ROK",
+      "RSI 20d": 50.9,
+      "vs SPY": 10.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "HON",
+      "RSI 20d": 50.9,
+      "vs SPY": 10.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "TRMB",
+      "RSI 20d": 51.0,
+      "vs SPY": 10.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "WMT",
+      "RSI 20d": 51.0,
+      "vs SPY": 10.4,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "FIX",
+      "RSI 20d": 51.1,
+      "vs SPY": 10.4,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "HLT",
+      "RSI 20d": 51.2,
+      "vs SPY": 10.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "AAPL",
+      "RSI 20d": 51.3,
+      "vs SPY": 10.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "BAX",
+      "RSI 20d": 51.4,
+      "vs SPY": 10.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "EG",
+      "RSI 20d": 51.4,
+      "vs SPY": 10.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "COHR",
+      "RSI 20d": 51.4,
+      "vs SPY": 10.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "STZ",
+      "RSI 20d": 51.5,
+      "vs SPY": 10.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "BDX",
+      "RSI 20d": 51.5,
+      "vs SPY": 10.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "BR",
+      "RSI 20d": 51.6,
+      "vs SPY": 10.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "MDLZ",
+      "RSI 20d": 51.6,
+      "vs SPY": 11.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "SPGI",
+      "RSI 20d": 51.7,
+      "vs SPY": 11.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "ORLY",
+      "RSI 20d": 51.8,
+      "vs SPY": 11.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "EXC",
+      "RSI 20d": 51.8,
+      "vs SPY": 11.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CPAY",
+      "RSI 20d": 51.9,
+      "vs SPY": 11.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "VTR",
+      "RSI 20d": 51.9,
+      "vs SPY": 11.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "DD",
+      "RSI 20d": 52.0,
+      "vs SPY": 11.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "EQT",
+      "RSI 20d": 52.0,
+      "vs SPY": 11.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "MCD",
+      "RSI 20d": 52.0,
+      "vs SPY": 11.4,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CL",
+      "RSI 20d": 52.1,
+      "vs SPY": 11.5,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "STE",
+      "RSI 20d": 52.2,
+      "vs SPY": 11.5,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "MKC",
+      "RSI 20d": 52.2,
+      "vs SPY": 11.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "EL",
+      "RSI 20d": 52.2,
+      "vs SPY": 11.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "KO",
+      "RSI 20d": 52.3,
+      "vs SPY": 11.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "NDSN",
+      "RSI 20d": 52.4,
+      "vs SPY": 11.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "HII",
+      "RSI 20d": 52.4,
+      "vs SPY": 11.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "WRB",
+      "RSI 20d": 52.5,
+      "vs SPY": 11.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "TDY",
+      "RSI 20d": 52.6,
+      "vs SPY": 11.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "NSC",
+      "RSI 20d": 52.6,
+      "vs SPY": 12.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "ERIE",
+      "RSI 20d": 52.6,
+      "vs SPY": 12.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "PAYX",
+      "RSI 20d": 52.8,
+      "vs SPY": 12.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "ZTS",
+      "RSI 20d": 52.9,
+      "vs SPY": 12.2,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "DVN",
+      "RSI 20d": 52.9,
+      "vs SPY": 12.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "ANET",
+      "RSI 20d": 53.0,
+      "vs SPY": 12.4,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "LLY",
+      "RSI 20d": 53.1,
+      "vs SPY": 12.5,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "NWSA",
+      "RSI 20d": 53.2,
+      "vs SPY": 12.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "GILD",
+      "RSI 20d": 53.2,
+      "vs SPY": 12.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "D",
+      "RSI 20d": 53.3,
+      "vs SPY": 12.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "MMM",
+      "RSI 20d": 53.4,
+      "vs SPY": 12.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "ODFL",
+      "RSI 20d": 53.4,
+      "vs SPY": 12.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "LII",
+      "RSI 20d": 53.5,
+      "vs SPY": 12.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "PEG",
+      "RSI 20d": 53.6,
+      "vs SPY": 13.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "RSG",
+      "RSI 20d": 53.6,
+      "vs SPY": 13.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CTSH",
+      "RSI 20d": 53.7,
+      "vs SPY": 13.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "PWR",
+      "RSI 20d": 53.7,
+      "vs SPY": 13.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "A",
+      "RSI 20d": 53.9,
+      "vs SPY": 13.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "IDXX",
+      "RSI 20d": 54.0,
+      "vs SPY": 13.4,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CVX",
+      "RSI 20d": 54.0,
+      "vs SPY": 13.4,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "SJM",
+      "RSI 20d": 54.0,
+      "vs SPY": 13.4,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "FANG",
+      "RSI 20d": 54.0,
+      "vs SPY": 13.4,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "META",
+      "RSI 20d": 54.1,
+      "vs SPY": 13.5,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "P",
+      "RSI 20d": 54.1,
+      "vs SPY": 13.5,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CHD",
+      "RSI 20d": 54.3,
+      "vs SPY": 13.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "COP",
+      "RSI 20d": 54.4,
+      "vs SPY": 13.8,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "TYL",
+      "RSI 20d": 54.8,
+      "vs SPY": 14.1,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "RMD",
+      "RSI 20d": 54.9,
+      "vs SPY": 14.3,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "MCK",
+      "RSI 20d": 55.2,
+      "vs SPY": 14.6,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CMS",
+      "RSI 20d": 55.3,
+      "vs SPY": 14.7,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "FDS",
+      "RSI 20d": 55.5,
+      "vs SPY": 14.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "JBHT",
+      "RSI 20d": 55.5,
+      "vs SPY": 14.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "MSCI",
+      "RSI 20d": 55.5,
+      "vs SPY": 14.9,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "DDOG",
+      "RSI 20d": 55.6,
+      "vs SPY": 15.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "KR",
+      "RSI 20d": 55.6,
+      "vs SPY": 15.0,
+      "Signal": "Above"
+    },
+    {
+      "Ticker": "CNP",
+      "RSI 20d": 55.8,
+      "vs SPY": 15.2,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "HST",
+      "RSI 20d": 55.9,
+      "vs SPY": 15.3,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "EW",
+      "RSI 20d": 56.2,
+      "vs SPY": 15.5,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "CASY",
+      "RSI 20d": 56.2,
+      "vs SPY": 15.6,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "VRSK",
+      "RSI 20d": 56.2,
+      "vs SPY": 15.6,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "NUE",
+      "RSI 20d": 56.3,
+      "vs SPY": 15.7,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "HWM",
+      "RSI 20d": 56.6,
+      "vs SPY": 16.0,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "ED",
+      "RSI 20d": 56.7,
+      "vs SPY": 16.1,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "NWS",
+      "RSI 20d": 56.7,
+      "vs SPY": 16.1,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "BMY",
+      "RSI 20d": 56.9,
+      "vs SPY": 16.3,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "AJG",
+      "RSI 20d": 56.9,
+      "vs SPY": 16.3,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "WEC",
+      "RSI 20d": 57.0,
+      "vs SPY": 16.3,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "LDOS",
+      "RSI 20d": 57.1,
+      "vs SPY": 16.4,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "MA",
+      "RSI 20d": 57.1,
+      "vs SPY": 16.5,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "TRV",
+      "RSI 20d": 57.2,
+      "vs SPY": 16.6,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "UPS",
+      "RSI 20d": 57.3,
+      "vs SPY": 16.6,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "PCAR",
+      "RSI 20d": 57.3,
+      "vs SPY": 16.7,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "PTC",
+      "RSI 20d": 57.4,
+      "vs SPY": 16.8,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "V",
+      "RSI 20d": 57.5,
+      "vs SPY": 16.9,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "MAR",
+      "RSI 20d": 58.0,
+      "vs SPY": 17.3,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "AMGN",
+      "RSI 20d": 58.1,
+      "vs SPY": 17.4,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "SRE",
+      "RSI 20d": 58.1,
+      "vs SPY": 17.5,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "PLTR",
+      "RSI 20d": 58.2,
+      "vs SPY": 17.6,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "ES",
+      "RSI 20d": 58.3,
+      "vs SPY": 17.6,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "SO",
+      "RSI 20d": 58.3,
+      "vs SPY": 17.7,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "GNRC",
+      "RSI 20d": 58.4,
+      "vs SPY": 17.8,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "RTX",
+      "RSI 20d": 58.6,
+      "vs SPY": 18.0,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "ICE",
+      "RSI 20d": 58.6,
+      "vs SPY": 18.0,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "WELL",
+      "RSI 20d": 58.6,
+      "vs SPY": 18.0,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "DRI",
+      "RSI 20d": 58.7,
+      "vs SPY": 18.0,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "KHC",
+      "RSI 20d": 58.7,
+      "vs SPY": 18.1,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "FOXA",
+      "RSI 20d": 58.8,
+      "vs SPY": 18.2,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "T",
+      "RSI 20d": 59.1,
+      "vs SPY": 18.4,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "CRWD",
+      "RSI 20d": 59.1,
+      "vs SPY": 18.4,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "FOX",
+      "RSI 20d": 59.1,
+      "vs SPY": 18.5,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "MO",
+      "RSI 20d": 59.1,
+      "vs SPY": 18.5,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "CSGP",
+      "RSI 20d": 59.2,
+      "vs SPY": 18.6,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "HSY",
+      "RSI 20d": 59.3,
+      "vs SPY": 18.7,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "DLTR",
+      "RSI 20d": 59.6,
+      "vs SPY": 19.0,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "BRO",
+      "RSI 20d": 59.7,
+      "vs SPY": 19.1,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "GD",
+      "RSI 20d": 59.8,
+      "vs SPY": 19.2,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "ALL",
+      "RSI 20d": 60.2,
+      "vs SPY": 19.5,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "CB",
+      "RSI 20d": 60.2,
+      "vs SPY": 19.6,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "LH",
+      "RSI 20d": 60.2,
+      "vs SPY": 19.6,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "WM",
+      "RSI 20d": 60.4,
+      "vs SPY": 19.7,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "LMT",
+      "RSI 20d": 60.6,
+      "vs SPY": 20.0,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "CMG",
+      "RSI 20d": 60.7,
+      "vs SPY": 20.0,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "TKO",
+      "RSI 20d": 60.7,
+      "vs SPY": 20.1,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "COR",
+      "RSI 20d": 60.9,
+      "vs SPY": 20.2,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "SYY",
+      "RSI 20d": 61.0,
+      "vs SPY": 20.4,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "TTWO",
+      "RSI 20d": 61.2,
+      "vs SPY": 20.6,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "HPQ",
+      "RSI 20d": 61.9,
+      "vs SPY": 21.3,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "DUK",
+      "RSI 20d": 62.0,
+      "vs SPY": 21.3,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "ROP",
+      "RSI 20d": 62.4,
+      "vs SPY": 21.8,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "CDW",
+      "RSI 20d": 62.5,
+      "vs SPY": 21.8,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "CME",
+      "RSI 20d": 62.7,
+      "vs SPY": 22.1,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "CLX",
+      "RSI 20d": 62.8,
+      "vs SPY": 22.1,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "DGX",
+      "RSI 20d": 62.9,
+      "vs SPY": 22.2,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "COST",
+      "RSI 20d": 63.0,
+      "vs SPY": 22.4,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "AWK",
+      "RSI 20d": 63.1,
+      "vs SPY": 22.5,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "NDAQ",
+      "RSI 20d": 63.3,
+      "vs SPY": 22.7,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "YUM",
+      "RSI 20d": 63.5,
+      "vs SPY": 22.8,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "GEN",
+      "RSI 20d": 63.5,
+      "vs SPY": 22.9,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "TSN",
+      "RSI 20d": 63.6,
+      "vs SPY": 22.9,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "SN",
+      "RSI 20d": 63.7,
+      "vs SPY": 23.1,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "MRSH",
+      "RSI 20d": 64.1,
+      "vs SPY": 23.4,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "OMC",
+      "RSI 20d": 64.3,
+      "vs SPY": 23.6,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "OKTA",
+      "RSI 20d": 64.4,
+      "vs SPY": 23.8,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "TGT",
+      "RSI 20d": 64.5,
+      "vs SPY": 23.8,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "NOC",
+      "RSI 20d": 64.9,
+      "vs SPY": 24.3,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "CMCSA",
+      "RSI 20d": 64.9,
+      "vs SPY": 24.3,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "MSI",
+      "RSI 20d": 65.0,
+      "vs SPY": 24.4,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "OKE",
+      "RSI 20d": 65.1,
+      "vs SPY": 24.4,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "CBOE",
+      "RSI 20d": 65.4,
+      "vs SPY": 24.8,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "VRSN",
+      "RSI 20d": 65.7,
+      "vs SPY": 25.1,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "ADP",
+      "RSI 20d": 66.1,
+      "vs SPY": 25.5,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "KMI",
+      "RSI 20d": 66.8,
+      "vs SPY": 26.2,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "IBM",
+      "RSI 20d": 67.9,
+      "vs SPY": 27.2,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "WMB",
+      "RSI 20d": 67.9,
+      "vs SPY": 27.3,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "PG",
+      "RSI 20d": 68.0,
+      "vs SPY": 27.4,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "CSCO",
+      "RSI 20d": 68.2,
+      "vs SPY": 27.6,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "DPZ",
+      "RSI 20d": 68.2,
+      "vs SPY": 27.6,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "BIIB",
+      "RSI 20d": 68.6,
+      "vs SPY": 28.0,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "TRGP",
+      "RSI 20d": 68.8,
+      "vs SPY": 28.1,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "PCG",
+      "RSI 20d": 68.8,
+      "vs SPY": 28.1,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "WTW",
+      "RSI 20d": 68.8,
+      "vs SPY": 28.2,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "LYV",
+      "RSI 20d": 69.0,
+      "vs SPY": 28.4,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "VZ",
+      "RSI 20d": 69.1,
+      "vs SPY": 28.5,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "EIX",
+      "RSI 20d": 69.1,
+      "vs SPY": 28.5,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "AXON",
+      "RSI 20d": 71.2,
+      "vs SPY": 30.5,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "DIS",
+      "RSI 20d": 71.7,
+      "vs SPY": 31.1,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "CHRW",
+      "RSI 20d": 71.9,
+      "vs SPY": 31.3,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "REGN",
+      "RSI 20d": 72.8,
+      "vs SPY": 32.2,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "EXPD",
+      "RSI 20d": 74.9,
+      "vs SPY": 34.3,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "PANW",
+      "RSI 20d": 76.4,
+      "vs SPY": 35.8,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "CHTR",
+      "RSI 20d": 77.6,
+      "vs SPY": 36.9,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "AKAM",
+      "RSI 20d": 77.8,
+      "vs SPY": 37.2,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "FTNT",
+      "RSI 20d": 78.6,
+      "vs SPY": 38.0,
+      "Signal": "Outperforming"
+    },
+    {
+      "Ticker": "FFIV",
+      "RSI 20d": 78.9,
+      "vs SPY": 38.2,
+      "Signal": "Outperforming"
+    }
+  ],
+  "computed_at": "2026-12-08T12:38:10.787311"
+}

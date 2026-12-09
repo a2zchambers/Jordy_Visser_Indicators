@@ -1,0 +1,392 @@
+{
+  "batch_number": 2,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:39:28.917716+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "Sidi Kerir delays tighten prompt oil supply but broader impact hinges on pattern",
+        "pub_date": "2026-11-30 16:36 UTC",
+        "live_age_days": 0.13,
+        "url": "https://finance.yahoo.com/energy/articles/sidi-kerir-delays-tighten-prompt-163611586.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "crude oil",
+          "oil"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Investing.com",
+        "credibility_tier": "Medium",
+        "credibility_note": "Market news & commentary; cross-check primary data/filings.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 11,
+        "matched_signal_buckets": 3,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Investing.com -- One- to two-week delays at Sidi Kerir are bringing a small bid back to oil prices, but whether they tighten supply or amount to a timing hiccup depends on how the pattern at export terminals develops. Brent Oil (LCO): Trading at $91.90 (+1.17%) , as of Nov 30, 11:04 AM EST || Nov 25 settle $94.61 || Nov 27 morning near $96–97 || Nov Monthly: down nearly 20% Crude Oil WTI (CL): Trading at $84.04 (+1.16%) , as of Nov 30, 11:04 AM EST",
+      "signal_evidence": {
+        "macro": [
+          "Energy is feeding inflation concerns across central banks, as Lagarde noted this morning."
+        ],
+        "market": [
+          "Brent Oil (LCO): Trading at $91.90 (+1.17%) , as of Nov 30, 11:04 AM EST || Nov 25 settle $94.61 || Nov 27 morning near $96–97 || Nov Monthly: down nearly 20%",
+          "Crude Oil WTI (CL): Trading at $84.04 (+1.16%) , as of Nov 30, 11:04 AM EST"
+        ],
+        "economy": [
+          "Investing.com -- One- to two-week delays at Sidi Kerir are bringing a small bid back to oil prices, but whether they tighten supply or amount to a timing hiccup depends on how the pattern at export terminals develops.",
+          "Crude Oil WTI (CL): Trading at $84.04 (+1.16%) , as of Nov 30, 11:04 AM EST"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 468,
+        "key_figures_and_terms": [
+          "$91.90",
+          "1.17%",
+          "$94.61",
+          "20%",
+          "$84.04",
+          "1.16%",
+          "$7.86",
+          "$11.46",
+          "$100",
+          "4.983%",
+          "0.99%"
+        ],
+        "opening_and_context": "Investing.com -- One- to two-week delays at Sidi Kerir are bringing a small bid back to oil prices, but whether they tighten supply or amount to a timing hiccup depends on how the pattern at export terminals develops. Brent Oil (LCO): Trading at $91.90 (+1.17%) , as of Nov 30, 11:04 AM EST || Nov 25 settle $94.61 || Nov 27 morning near $96–97 || Nov Monthly: down nearly 20%",
+        "core_mechanics_and_details": "Crude Oil WTI (CL): Trading at $84.04 (+1.16%) , as of Nov 30, 11:04 AM EST The Brent-WTI spread is now about $7.86 (my calculation). A Nov 27 analysis put it at $11.46 during the peak of the Saudi attack headlines Read more (Nov 27, 3:44 PM EST). So the risk premium has already faded since then. Today's delays are bringing a small bid back.",
+        "implications_and_risks": "The route: The delays mean Saudi barrels are taking longer to reach the Mediterranean, the Europe-bound route. The Nov 27 analysis flagged Houthi control around Bab el-Mandeb as the threat to that Red Sea-to-Europe path. Why not bigger: Saudi Arabia has been rerouting loadings toward Yanbu, and Hormuz tanker traffic rose in November, per the Nov 27 analysis Read more (Nov 27, 2:52 PM EST). Pattern: Earlier attacks (Ras Tanura, Jazan) lifted prices, and restarts eased them.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Rent Rentomojo Wardrobe in Chennai Instead of Buying: 1-Door Wardrobe at ₹263 a Month, 2-Door Wardrobe From ₹431 and 3-Door Wardrobe at ₹695, With Mirror and Walnut Designs, Free Assembly and Free Relocation",
+        "pub_date": "2026-11-30 16:34 UTC",
+        "live_age_days": 0.13,
+        "url": "https://finance.yahoo.com/real-estate/articles/rent-rentomojo-wardrobe-chennai-instead-163400783.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "labor_housing_indirect"
+        ],
+        "store_keywords": [
+          "rent"
+        ],
+        "matched_topics": [
+          "labor_housing_indirect",
+          "world_geopolitics"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 3,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "Press release / wire distribution",
+          "Niche / non-US regional or market-sizing item"
+        ]
+      },
+      "article_summary": "Wardrobe on rent in Chennai and cupboard on rent in Chennai for tenants in Anna Nagar, Velachery, Adyar, Besant Nagar, T. Nagar, Mylapore and along OMR: Rentomojo lists 1-door, 2-door and 3-door wardrobes, wardrobes with mirror and walnut and Sonoma oak finishes on monthly rental with a three-month minimum tenure, a one-month refundable deposit, free delivery and assembly, maintenance included and exchange on tenures of six months and above. The release explains how to rent a wardrobe in Chennai, the lowest-priced plan by door count, named designs, and how renting compares with buying.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "The spread lets a tenant match the wardrobe to a bed and bedside table in the same finish, and choose a mirrored door where the bedroom has no dressing table."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "Wardrobe on rent in Chennai and cupboard on rent in Chennai for tenants in Anna Nagar, Velachery, Adyar, Besant Nagar, T.",
+          "The release explains how to rent a wardrobe in Chennai, the lowest-priced plan by door count, named designs, and how renting compares with buying."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1474,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Wardrobe on rent in Chennai and cupboard on rent in Chennai for tenants in Anna Nagar, Velachery, Adyar, Besant Nagar, T. Nagar, Mylapore and along OMR: Rentomojo lists 1-door, 2-door and 3-door wardrobes, wardrobes with mirror and walnut and Sonoma oak finishes on monthly rental with a three-month minimum tenure, a one-month refundable deposit, free delivery and assembly, maintenance included and exchange on tenures of six months and above.",
+        "core_mechanics_and_details": "The release explains how to rent a wardrobe in Chennai, the lowest-priced plan by door count, named designs, and how renting compares with buying. 30, 2026 (GLOBE NEWSWIRE) -- Rentomojo, the online furniture and appliance rental platform, lists wardrobe rental in Chennai at ₹263 a month for a one-door wardrobe, from ₹431 for a two-door wardrobe and ₹695 for a three-door wardrobe on its 36-month plan. The category showed 15 designs in stock at the time of writing. Delivery and assembly are free and the deposit equals one month's rent. The city range is on the Rentomojo Chennai rental page .",
+        "implications_and_risks": "The wardrobe on rent in Chennai category is arranged by door count. Entry rents on the 36-month plan, read from the product pages, are below. 1-door wardrobe: Magnum 1-Door Wardrobe , ₹263 a month, ₹9,468 over 36 months. 2-door wardrobe: Magnum 2-Door Wardrobe , ₹431 a month, ₹15,516 over 36 months.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Meat sales decline in October amid continued inflation",
+        "pub_date": "2026-11-30 16:31 UTC",
+        "live_age_days": 0.13,
+        "url": "https://finance.yahoo.com/economy/articles/meat-sales-decline-october-amid-163100332.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "inflation_prices"
+        ],
+        "store_keywords": [
+          "inflation"
+        ],
+        "matched_topics": [
+          "inflation_prices"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Grocery Dive",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Grocery Dive' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 7,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "This story was originally published on Grocery Dive. To receive daily news and insights, subscribe to our free daily Grocery Dive newsletter . Meat sales fell in October, as both the number of pounds of fresh and processed meats shoppers bought and their spending on those products declined, according to Circana data published by 210 Analytics.",
+      "signal_evidence": {
+        "macro": [
+          "Meat inflation was up by about half a percent last month compared with September, the U.S.",
+          "Bureau of Labor Statistics reported, faster than the overall rate of grocery inflation ."
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "This story was originally published on Grocery Dive.",
+          "To receive daily news and insights, subscribe to our free daily Grocery Dive newsletter ."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 367,
+        "key_figures_and_terms": [
+          "$10.5 billion",
+          "2%",
+          "3%",
+          "1.5%",
+          "1%",
+          "3.8%",
+          "4%",
+          "1.1%",
+          "2.7%",
+          "12.5%",
+          "20%",
+          "3.2%",
+          "8%",
+          "9%"
+        ],
+        "opening_and_context": "This story was originally published on Grocery Dive. To receive daily news and insights, subscribe to our free daily Grocery Dive newsletter .",
+        "core_mechanics_and_details": "Meat sales fell in October, as both the number of pounds of fresh and processed meats shoppers bought and their spending on those products declined, according to Circana data published by 210 Analytics. Shoppers spent $10.5 billion on meat last month, down almost 2% year over year, while the number of pounds sold was off by just over 3%, 210 Analytics reported. The figures are a reversal from September, when meat sales were up 1.5% year over year in terms of dollars spent and volume increased 1%. The decline in meat sales in October came as meat prices rose. Meat inflation was up by about half a percent last month compared with September, the U.S.",
+        "implications_and_risks": "Bureau of Labor Statistics reported, faster than the overall rate of grocery inflation . 210 Analytics noted, however, that inflation was not fast enough to overcome the decline in volume. Processed meat sales declined more quickly than fresh meat sales in October. Shoppers spent 3.8% less on processed meats in October than they did during the same month last year, and the amount they bought fell more than 4%.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Lithium-ion Battery Recycling Market Size, Share, Trends, and Growth Forecasts, 2026-2031 | EV Battery Retirements and Mandates Propel 23.87% CAGR to USD 14.79 Billion by 2031",
+        "pub_date": "2026-11-30 16:31 UTC",
+        "live_age_days": 0.13,
+        "url": "https://finance.yahoo.com/energy/articles/lithium-ion-battery-recycling-market-163100392.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "lithium"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper",
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 5,
+        "matched_signal_buckets": 4,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "Press release / wire distribution",
+          "Niche / non-US regional or market-sizing item"
+        ]
+      },
+      "article_summary": "ROI hinges on closed-loop supply chains, high-value automotive and NMC feedstock, scalable recycling, vertical integration, and lower reverse-logistics costs. 30, 2026 (GLOBE NEWSWIRE) -- \"Lithium-ion Battery Recycling - Market Share Analysis, Industry Trends & Statistics, Growth Forecasts (2026-2031)\" has been added to ResearchAndMarkets.com's offering. The global lithium-ion battery recycling market was valued at USD 4.33 billion in 2025 and is projected to increase from USD 5.07 billion in 2026 to USD 14.79 billion by 2031.",
+      "signal_evidence": {
+        "macro": [
+          "Additional market factors include raw-material price inflation, advances in next-generation hydrometallurgical and direct recycling technologies, and regional over-capacity that may create feedstock shortages.",
+          "Key Topics Covered: 1 Introduction 1.1 Study Assumptions & Market Definition 1.2 Scope of the Study 2 Research Methodology 3 Executive Summary 4 Market Landscape 4.1 Market Overview 4.2 Market Drivers 4.2.1 Accelerating wave of EV battery retirements 4.2.2 Tightening global EPR & EU Battery Regulati"
+        ],
+        "market": [
+          "Metal Price Volatility and Logistics Costs Pressure Margins"
+        ],
+        "economy": [
+          "These volumes give recyclers greater access to higher-value cobalt-rich battery packs, reducing their dependence on lower-margin manufacturing scrap.",
+          "Non-compliance may result in fines of up to 4% of annual turnover."
+        ],
+        "households": [
+          "Electric buses and taxis introduced during China's 2016-2018 subsidy boom are entering retirement, while batteries from European Nissan Leaf and Renault Zoe fleets are increasingly moving into recycling channels.",
+          "A larger supply wave is anticipated from 2027-2030 as electric vehicles sold during the 2019-2022 expansion period approach retirement."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1432,
+        "key_figures_and_terms": [
+          "23.87%",
+          "92%",
+          "63%",
+          "73%",
+          "4%",
+          "65%",
+          "80%",
+          "85%",
+          "63.8%",
+          "25.3%",
+          "7%",
+          "89%",
+          "96%",
+          "50.1%",
+          "70%",
+          "44.6%",
+          "28%",
+          "27.1%",
+          "3%"
+        ],
+        "opening_and_context": "ROI hinges on closed-loop supply chains, high-value automotive and NMC feedstock, scalable recycling, vertical integration, and lower reverse-logistics costs. 30, 2026 (GLOBE NEWSWIRE) -- \"Lithium-ion Battery Recycling - Market Share Analysis, Industry Trends & Statistics, Growth Forecasts (2026-2031)\" has been added to ResearchAndMarkets.com's offering.",
+        "core_mechanics_and_details": "The global lithium-ion battery recycling market was valued at USD 4.33 billion in 2025 and is projected to increase from USD 5.07 billion in 2026 to USD 14.79 billion by 2031. The market is expected to record a CAGR of 23.87% during the 2026-2031 forecast period, supported by rising electric vehicle battery retirements, regulatory recycling mandates and growing investment in closed-loop battery supply chains. Electric Vehicle Battery Retirements Accelerate Market Growth The first major cohorts of mass-market electric vehicles sold between 2015 and 2018 began reaching end-of-warranty status in 2024-2025. This transition sent an estimated 280,000 tonnes of battery packs into global collection systems.",
+        "implications_and_risks": "Electric buses and taxis introduced during China's 2016-2018 subsidy boom are entering retirement, while batteries from European Nissan Leaf and Renault Zoe fleets are increasingly moving into recycling channels. These volumes give recyclers greater access to higher-value cobalt-rich battery packs, reducing their dependence on lower-margin manufacturing scrap. Tesla has reported that 92% of critical minerals in its 4680 cells can be recovered and returned to battery production, reinforcing the commercial potential of closed-loop recycling. A larger supply wave is anticipated from 2027-2030 as electric vehicles sold during the 2019-2022 expansion period approach retirement.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Global Advanced Wound Care Market - 2026 Edition: Size, Share, Trends, and Forecast to 2030 | US$19.3 Billion Opportunity Driven by AI, Home Care, and Asia Pacific",
+        "pub_date": "2026-11-30 16:30 UTC",
+        "live_age_days": 0.13,
+        "url": "https://finance.yahoo.com/healthcare/articles/global-advanced-wound-care-market-163000685.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "world_geopolitics"
+        ],
+        "store_keywords": [
+          "asia"
+        ],
+        "matched_topics": [
+          "logistics_shipping_transport",
+          "politics_policy_taxes",
+          "world_geopolitics"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 3,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "Press release / wire distribution",
+          "Niche / non-US regional or market-sizing item"
+        ]
+      },
+      "article_summary": "Prioritize home healthcare, Asia Pacific and digital wound monitoring; win through clinical evidence, total-cost-of-care economics and integrated product-plus-data offerings. 30, 2026 (GLOBE NEWSWIRE) -- \"Global Advanced Wound Care Market - 2026 Edition\" has been added to ResearchAndMarkets.com's offering. The global advanced wound care market is valued at US$13.4 billion in 2025, rising from an estimated US$10.6 billion in 2021 at a historical CAGR of approximately 6.0%.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "Market participants continue to face reimbursement volatility, procurement price pressure, inconsistent clinical evidence across certain product categories, clinician skill shortages and fragmented wound documentation."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "Growth is expected to moderate to approximately 5.2% in 2026 as the United States Medicare payment reset for skin substitutes affects the biologics segment."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 848,
+        "key_figures_and_terms": [
+          "$13.4 billion",
+          "$10.6 billion",
+          "6.0%",
+          "$19.3 billion",
+          "7.6%",
+          "5.2%",
+          "8%",
+          "42%",
+          "$5.6 billion",
+          "10.5%",
+          "48%",
+          "15%",
+          "12%",
+          "22%",
+          "18%",
+          "10%",
+          "14.5%",
+          "54%",
+          "8.1%",
+          "30%"
+        ],
+        "opening_and_context": "Prioritize home healthcare, Asia Pacific and digital wound monitoring; win through clinical evidence, total-cost-of-care economics and integrated product-plus-data offerings. 30, 2026 (GLOBE NEWSWIRE) -- \"Global Advanced Wound Care Market - 2026 Edition\" has been added to ResearchAndMarkets.com's offering.",
+        "core_mechanics_and_details": "The global advanced wound care market is valued at US$13.4 billion in 2025, rising from an estimated US$10.6 billion in 2021 at a historical CAGR of approximately 6.0%. According to the report, the market is forecast to reach US$19.3 billion by 2030, representing a CAGR of 7.6% during 2025-2030. Growth is expected to moderate to approximately 5.2% in 2026 as the United States Medicare payment reset for skin substitutes affects the biologics segment. Market expansion is projected to return to around 8% annually from 2027, supported by normalising procedure volumes, wider adoption of home-based care and continued healthcare investment across Asia Pacific. North America leads the global advanced wound care market, accounting for approximately 42% of 2025 revenue, or US$5.6 billion.",
+        "implications_and_risks": "The United States remains the region's primary market. Asia Pacific is forecast to record the strongest regional growth at approximately 10.5% CAGR, driven largely by expanding demand in China and India. Advanced wound dressings represent the largest product group, contributing roughly 48% of market value in 2025. Foam dressings are the leading category with a 15% share, followed by antimicrobial dressings at 12%.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    }
+  ]
+}

@@ -1,0 +1,971 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2025" xmlns:us-gaap="http://fasb.org/us-gaap/2025" xmlns:us-roles="http://fasb.org/us-roles/2025" xmlns:dtr-types="http://www.xbrl.org/dtr/type/2024-01-31" xmlns:country="http://xbrl.sec.gov/country/2025" xmlns:srt="http://fasb.org/srt/2025" xmlns:bkng="http://bookingholdings.com/20261109">
+<head>
+     <title></title>
+<meta http-equiv="Content-Type" content="text/html"/>
+</head>
+<!-- Field: Set; Name: xdx; ID: xdx_02E_US%2DGAAP%2D2025 -->
+<!-- Field: Set; Name: xdx; ID: xdx_031_bkng_bookingholdings.com_20261109 -->
+<!-- Field: Set; Name: xdx; ID: xdx_04C_20261109_20261109 -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DAmendmentFlag_false -->
+<!-- Field: Set; Name: xdx; ID: xdx_057_edei%2D%2DEntityCentralIndexKey_0001075531 -->
+<!-- Field: Set; Name: xdx; ID: xdx_072_SO_T%2D%2D\DeptFiles%2DiXBRL 8%2DK Covers Templates\+++%2DROOT%2DElement%2D+++\DocumentInformationLineItems.xdxs -->
+<!-- Field: Set; Name: xdx; ID: xdx_06B_USD_1_iso4217%2D%2DUSD -->
+<!-- Field: Set; Name: xdx; ID: xdx_062_Shares_2_xbrli%2D%2Dshares -->
+<!-- Field: Set; Name: xdx; ID: xdx_06D_USDPShares_3_iso4217%2D%2DUSD_xbrli%2D%2Dshares -->
+<body style="font: 10pt Times New Roman, Times, Serif">
+<div style="display: none">
+<ix:header>
+ <ix:hidden>
+  <ix:nonNumeric contextRef="AsOf2026-11-09" id="Fact000003" name="dei:AmendmentFlag">false</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2026-11-09" id="Fact000004" name="dei:EntityCentralIndexKey">0001075531</ix:nonNumeric>
+  </ix:hidden>
+ <ix:references>
+  <link:schemaRef xlink:href="bkng-20261109.xsd" xlink:type="simple"/>
+  </ix:references>
+ <ix:resources>
+    <xbrli:context id="AsOf2026-11-09">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_CommonStockParValue0.008PerShareMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:CommonStockParValue0.008PerShareMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec4.000SeniorNotesDue2026Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec4.000SeniorNotesDue2026Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec1.800SeniorNotesDue2027Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec1.800SeniorNotesDue2027Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec0.500SeniorNotesDue2028Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec0.500SeniorNotesDue2028Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec3.625SeniorNotesDue2028Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec3.625SeniorNotesDue2028Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec4.250SeniorNotesDue2029Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec4.250SeniorNotesDue2029Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec3.500SeniorNotesDue2029Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec3.500SeniorNotesDue2029Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec3.000SeniorNotesDue2030Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec3.000SeniorNotesDue2030Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec3.500SeniorNotesDue2030Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec3.500SeniorNotesDue2030Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec4.500SeniorNotesDue2031Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec4.500SeniorNotesDue2031Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec3.125SeniorNotesDue2031Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec3.125SeniorNotesDue2031Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec3.625SeniorNotesDue2032Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec3.625SeniorNotesDue2032Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec3.250SeniorNotesDue2032Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec3.250SeniorNotesDue2032Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec4.125SeniorNotesDue2033Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec4.125SeniorNotesDue2033Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec4.750SeniorNotesDue2034Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec4.750SeniorNotesDue2034Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec4.000SeniorNotesDue2034Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec4.000SeniorNotesDue2034Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec3.625SeniorNotesDue2035Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec3.625SeniorNotesDue2035Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec3.750SeniorNotesDue2036Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec3.750SeniorNotesDue2036Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec3.750SeniorNotesDue2037Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec3.750SeniorNotesDue2037Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec4.125SeniorNotesDue2038Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec4.125SeniorNotesDue2038Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec4.500SeniorNotesDue2039Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec4.500SeniorNotesDue2039Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec4.000SeniorNotesDue2044Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec4.000SeniorNotesDue2044Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Sec3.875SeniorNotesDue2045Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Sec3.875SeniorNotesDue2045Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-092026-11-09_custom_Senior4.500percentNotesDue2046Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001075531</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">bkng:Senior4.500percentNotesDue2046Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-09</xbrli:startDate>
+        <xbrli:endDate>2026-11-09</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:unit id="USD">
+      <xbrli:measure>iso4217:USD</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="Shares">
+      <xbrli:measure>xbrli:shares</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="USDPShares">
+      <xbrli:divide>
+        <xbrli:unitNumerator>
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unitNumerator>
+        <xbrli:unitDenominator>
+          <xbrli:measure>xbrli:shares</xbrli:measure>
+        </xbrli:unitDenominator>
+      </xbrli:divide>
+    </xbrli:unit>
+  </ix:resources>
+ </ix:header>
+</div>
+
+
+<p style="margin: 0">&#160;</p>
+
+<p style="margin: 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0pt; margin-bottom: 0pt; width: 100%"><div style="border-top: Black 2pt solid; border-bottom: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="margin: 0">&#160;</p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>UNITED STATES</b></p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SECURITIES AND EXCHANGE COMMISSION</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Washington, D.C. 20549</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>FORM <span id="xdx_90F_edei--DocumentType_c20261109__20261109_zopD4vQl7mj6"><ix:nonNumeric contextRef="AsOf2026-11-09" id="Fact000010" name="dei:DocumentType">8-K</ix:nonNumeric></span> </b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>CURRENT REPORT</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Pursuant to Section 13 or 15(d) of the Securities
+Exchange Act of 1934</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Date of Report (Date of earliest event reported)
+<span id="xdx_900_edei--DocumentPeriodEndDate_c20261109__20261109_z0sANRlDTfFk"><ix:nonNumeric contextRef="AsOf2026-11-09" format="ixt:datemonthdayyearen" id="Fact000011" name="dei:DocumentPeriodEndDate">November 9, 2026</ix:nonNumeric></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_909_edei--EntityRegistrantName_c20261109__20261109_zPnZLlkDe9c"><ix:nonNumeric contextRef="AsOf2026-11-09" id="Fact000012" name="dei:EntityRegistrantName">Booking Holdings Inc.</ix:nonNumeric></span> </b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Exact name of registrant as specified in its charter)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr>
+    <td style="padding: 0.25pt; vertical-align: top; width: 31%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_90D_edei--EntityIncorporationStateCountryCode_c20261109__20261109_z7GKg6vaL0P6"><ix:nonNumeric contextRef="AsOf2026-11-09" format="ixt-sec:stateprovnameen" id="Fact000013" name="dei:EntityIncorporationStateCountryCode">Delaware</ix:nonNumeric></span></b></span></td>
+    <td style="padding: 0.25pt; text-align: center; vertical-align: bottom; width: 1%">&#160;</td>
+    <td style="padding: 0.25pt; vertical-align: top; width: 34%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_908_edei--EntityFileNumber_c20261109__20261109_zIGqNMk0iDlb"><ix:nonNumeric contextRef="AsOf2026-11-09" id="Fact000014" name="dei:EntityFileNumber">1-36691</ix:nonNumeric></span></b></span></td>
+    <td style="padding: 0.25pt; text-align: center; vertical-align: bottom; width: 1%">&#160;</td>
+    <td style="padding: 0.25pt; vertical-align: top; width: 33%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_903_edei--EntityTaxIdentificationNumber_c20261109__20261109_zeTmJUJgF1B9"><ix:nonNumeric contextRef="AsOf2026-11-09" id="Fact000015" name="dei:EntityTaxIdentificationNumber">06-1528493</ix:nonNumeric></span></b></span></td></tr>
+  <tr>
+    <td style="padding: 0.25pt; text-align: center; vertical-align: bottom">(State or other Jurisdiction of <br/>
+Incorporation)</td>
+    <td style="padding: 0.25pt; text-align: center; vertical-align: bottom">&#160;</td>
+    <td style="padding: 0.25pt; vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(Commission File Number)</span></td>
+    <td style="padding: 0.25pt; text-align: center; vertical-align: bottom">&#160;</td>
+    <td style="padding: 0.25pt; vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(IRS Employer Identification No.)</span></td></tr>
+  </table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr>
+    <td style="padding: 0.25pt; vertical-align: top; width: 30%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_907_edei--EntityAddressAddressLine1_c20261109__20261109_zbgqtBmW3wie"><ix:nonNumeric contextRef="AsOf2026-11-09" id="Fact000016" name="dei:EntityAddressAddressLine1">800 Connecticut Avenue</ix:nonNumeric></span></b></span></td>
+    <td style="padding: 0.25pt; vertical-align: bottom; width: 13%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_90A_edei--EntityAddressCityOrTown_c20261109__20261109_zy1IroppBJo4"><ix:nonNumeric contextRef="AsOf2026-11-09" id="Fact000017" name="dei:EntityAddressCityOrTown">Norwalk</ix:nonNumeric></span></b></span></td>
+    <td style="padding: 0.25pt; vertical-align: bottom; width: 23%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_907_edei--EntityAddressStateOrProvince_c20261109__20261109_zQQtucPrmgzg"><ix:nonNumeric contextRef="AsOf2026-11-09" format="ixt-sec:stateprovnameen" id="Fact000018" name="dei:EntityAddressStateOrProvince">Connecticut</ix:nonNumeric></span></b></span></td>
+    <td style="padding: 0.25pt; vertical-align: bottom; width: 1%">&#160;</td>
+    <td style="padding: 0.25pt; vertical-align: top; width: 33%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_90A_edei--EntityAddressPostalZipCode_c20261109__20261109_zTCXvDRsMlLe"><ix:nonNumeric contextRef="AsOf2026-11-09" id="Fact000019" name="dei:EntityAddressPostalZipCode">06854</ix:nonNumeric></span></b></span></td></tr>
+  <tr>
+    <td colspan="3" style="padding: 0.25pt; vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(Address of principal executive offices)</span></td>
+    <td style="padding: 0.25pt; vertical-align: bottom">&#160;</td>
+    <td style="padding: 0.25pt; vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(zip code)</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Registrant's telephone number, including area code:
+<b>(<span id="xdx_901_edei--CityAreaCode_c20261109__20261109_zWBazAz0Ybo6"><ix:nonNumeric contextRef="AsOf2026-11-09" id="Fact000020" name="dei:CityAreaCode">203</ix:nonNumeric></span>) <span id="xdx_90D_edei--LocalPhoneNumber_c20261109__20261109_zYJbxsdwPFa6"><ix:nonNumeric contextRef="AsOf2026-11-09" id="Fact000021" name="dei:LocalPhoneNumber">299-8000</ix:nonNumeric></span> </b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>N/A </b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Former name or former address, if changed since
+last report)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Check the appropriate box below if the Form 8-K
+filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Wingdings"><span id="xdx_909_edei--WrittenCommunications_c20261109__20261109_zbgLxgdBM2l8"><ix:nonNumeric contextRef="AsOf2026-11-09" format="ixt:booleanfalse" id="Fact000022" name="dei:WrittenCommunications">&#168;</ix:nonNumeric></span></span> Written
+communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Wingdings"><span id="xdx_906_edei--SolicitingMaterial_c20261109__20261109_ze7U1W8IKMYf"><ix:nonNumeric contextRef="AsOf2026-11-09" format="ixt:booleanfalse" id="Fact000023" name="dei:SolicitingMaterial">&#168;</ix:nonNumeric></span></span> Soliciting
+material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Wingdings"><span id="xdx_90B_edei--PreCommencementTenderOffer_c20261109__20261109_zoylOiCwC1r9"><ix:nonNumeric contextRef="AsOf2026-11-09" format="ixt:booleanfalse" id="Fact000024" name="dei:PreCommencementTenderOffer">&#168;</ix:nonNumeric></span></span>
+Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-family: Wingdings"><span id="xdx_909_edei--PreCommencementIssuerTenderOffer_c20261109__20261109_zPKgr9eHRTC8"><ix:nonNumeric contextRef="AsOf2026-11-09" format="ixt:booleanfalse" id="Fact000025" name="dei:PreCommencementIssuerTenderOffer">&#168;</ix:nonNumeric></span></span>
+Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Securities Registered Pursuant to Section 12(b)
+of the Act:</p>
+
+<p style="margin-top: 0; margin-bottom: 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr>
+    <td style="border-bottom: black 1pt solid; vertical-align: bottom; width: 33%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Title of Each Class:</b></span></td>
+    <td style="vertical-align: bottom; width: 1%; text-align: center">&#160;</td>
+    <td style="border-bottom: black 1pt solid; vertical-align: bottom; width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Trading Symbol</b></span></td>
+    <td style="vertical-align: bottom; width: 1%; text-align: center">&#160;</td>
+    <td style="border-bottom: black 1pt solid; vertical-align: bottom; width: 33%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Name of Each Exchange on which <br/>
+Registered:</b></span></td></tr>
+  <tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90B_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--CommonStockParValue0.008PerShareMember_zzlnr9lzSZu4"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_CommonStockParValue0.008PerShareMember" id="Fact000026" name="dei:Security12bTitle">Common Stock par value $0.008 per share</ix:nonNumeric></span></span></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90E_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--CommonStockParValue0.008PerShareMember_zoi1KG2mZnv8"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_CommonStockParValue0.008PerShareMember" id="Fact000027" name="dei:TradingSymbol">BKNG</ix:nonNumeric></span></span></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_908_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--CommonStockParValue0.008PerShareMember_zr5Bbx7lB1e"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_CommonStockParValue0.008PerShareMember" format="ixt-sec:exchnameen" id="Fact000028" name="dei:SecurityExchangeName">The NASDAQ Global Select Market</ix:nonNumeric></span></span></td></tr>
+  <tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90D_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.000SeniorNotesDue2026Member_za3AUmqyyd9g"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.000SeniorNotesDue2026Member" id="Fact000029" name="dei:Security12bTitle">4.000% Senior Notes Due 2026</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_906_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.000SeniorNotesDue2026Member_z9fX431pisZ6"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.000SeniorNotesDue2026Member" id="Fact000030" name="dei:TradingSymbol">BKNG 26</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_905_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.000SeniorNotesDue2026Member_ztgB5QdITmx8"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.000SeniorNotesDue2026Member" format="ixt-sec:exchnameen" id="Fact000031" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+  <tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_907_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec1.800SeniorNotesDue2027Member_zBJjpmsAiOH"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec1.800SeniorNotesDue2027Member" id="Fact000032" name="dei:Security12bTitle">1.800% Senior Notes Due 2027</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_902_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec1.800SeniorNotesDue2027Member_zZCwv8J5djsf"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec1.800SeniorNotesDue2027Member" id="Fact000033" name="dei:TradingSymbol">BKNG 27</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_904_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec1.800SeniorNotesDue2027Member_zCdJIqR8Tn7a"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec1.800SeniorNotesDue2027Member" format="ixt-sec:exchnameen" id="Fact000034" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+  <tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_901_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec0.500SeniorNotesDue2028Member_zCaUzLDITYl8"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec0.500SeniorNotesDue2028Member" id="Fact000035" name="dei:Security12bTitle">0.500% Senior Notes Due 2028</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90D_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec0.500SeniorNotesDue2028Member_zZyaKGGRuOE9"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec0.500SeniorNotesDue2028Member" id="Fact000036" name="dei:TradingSymbol">BKNG 28</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_902_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec0.500SeniorNotesDue2028Member_zrYLXQ1jC0G5"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec0.500SeniorNotesDue2028Member" format="ixt-sec:exchnameen" id="Fact000037" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+  <tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90C_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.625SeniorNotesDue2028Member_zLK8RehDDC04"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.625SeniorNotesDue2028Member" id="Fact000038" name="dei:Security12bTitle">3.625% Senior Notes Due 2028</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_904_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.625SeniorNotesDue2028Member_zXzGSODVePha"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.625SeniorNotesDue2028Member" id="Fact000039" name="dei:TradingSymbol">BKNG 28A</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_901_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.625SeniorNotesDue2028Member_z4FsrMjvQQu6"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.625SeniorNotesDue2028Member" format="ixt-sec:exchnameen" id="Fact000040" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+  <tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90F_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.250SeniorNotesDue2029Member_zLNTuB7wM17i"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.250SeniorNotesDue2029Member" id="Fact000041" name="dei:Security12bTitle">4.250% Senior Notes Due 2029</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90F_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.250SeniorNotesDue2029Member_zpNX0sAgapdh"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.250SeniorNotesDue2029Member" id="Fact000042" name="dei:TradingSymbol">BKNG 29</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_901_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.250SeniorNotesDue2029Member_zJoHMpYJKJNf"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.250SeniorNotesDue2029Member" format="ixt-sec:exchnameen" id="Fact000043" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+  <tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_905_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.500SeniorNotesDue2029Member_zYVLcOCSciHl"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.500SeniorNotesDue2029Member" id="Fact000044" name="dei:Security12bTitle">3.500% Senior Notes Due 2029</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_905_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.500SeniorNotesDue2029Member_z48nej28j0jl"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.500SeniorNotesDue2029Member" id="Fact000045" name="dei:TradingSymbol">BKNG 29A</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90C_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.500SeniorNotesDue2029Member_zr4sOvh5mpEb"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.500SeniorNotesDue2029Member" format="ixt-sec:exchnameen" id="Fact000046" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+
+<tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_902_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.000SeniorNotesDue2030Member_zGuMUtXX75Za"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.000SeniorNotesDue2030Member" id="Fact000047" name="dei:Security12bTitle">3.000% Senior Notes Due 2030</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90B_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.000SeniorNotesDue2030Member_zE5lMoMgPZA4"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.000SeniorNotesDue2030Member" id="Fact000048" name="dei:TradingSymbol">BKNG 30</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_908_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.000SeniorNotesDue2030Member_zjon6Wmjnm78"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.000SeniorNotesDue2030Member" format="ixt-sec:exchnameen" id="Fact000049" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+<tr>
+    <td style="vertical-align: top"><span id="xdx_904_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.500SeniorNotesDue2030Member_zGkNTYgoH6ue"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.500SeniorNotesDue2030Member" id="Fact000050" name="dei:Security12bTitle">3.500% Senior Notes Due 2030</ix:nonNumeric></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span id="xdx_90D_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.500SeniorNotesDue2030Member_zLmSNoU3ko4h"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.500SeniorNotesDue2030Member" id="Fact000051" name="dei:TradingSymbol">BKNG 30A</ix:nonNumeric></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span id="xdx_90A_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.500SeniorNotesDue2030Member_zdPvAAYNdJza"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.500SeniorNotesDue2030Member" format="ixt-sec:exchnameen" id="Fact000052" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></td></tr>
+
+<tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90A_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.500SeniorNotesDue2031Member_zHWGmtgwsiz6"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.500SeniorNotesDue2031Member" id="Fact000053" name="dei:Security12bTitle">4.500% Senior Notes Due 2031</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_907_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.500SeniorNotesDue2031Member_zzbhBGBigGs3"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.500SeniorNotesDue2031Member" id="Fact000054" name="dei:TradingSymbol">BKNG 31</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_909_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.500SeniorNotesDue2031Member_zxrYFyuHiesg"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.500SeniorNotesDue2031Member" format="ixt-sec:exchnameen" id="Fact000055" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+
+<tr>
+    <td style="padding: 0.25pt; vertical-align: top"><span style="font-size: 10pt"><span id="xdx_90C_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.125SeniorNotesDue2031Member_zlL8jJ4UDiNk"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.125SeniorNotesDue2031Member" id="Fact000056" name="dei:Security12bTitle">3.125% Senior Notes Due 2031</ix:nonNumeric></span></span></td>
+    <td style="padding: 0.25pt">&#160;</td>
+    <td style="padding: 0.25pt; vertical-align: top; text-align: center"><span style="font-size: 10pt"><span id="xdx_90F_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.125SeniorNotesDue2031Member_zivEZhOow3re"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.125SeniorNotesDue2031Member" id="Fact000057" name="dei:TradingSymbol">BKNG 31A</ix:nonNumeric></span></span></td>
+    <td style="padding: 0.25pt">&#160;</td>
+    <td style="padding: 0.25pt; vertical-align: top; text-align: center"><span style="font-size: 10pt"><span id="xdx_90C_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.125SeniorNotesDue2031Member_zmPNtNzVzQH1"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.125SeniorNotesDue2031Member" format="ixt-sec:exchnameen" id="Fact000058" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+
+
+<tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90D_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.625SeniorNotesDue2032Member_zfIBMtz5NuLg"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.625SeniorNotesDue2032Member" id="Fact000059" name="dei:Security12bTitle">3.625% Senior Notes Due 2032</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_903_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.625SeniorNotesDue2032Member_zeOUX2NfRhR9"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.625SeniorNotesDue2032Member" id="Fact000060" name="dei:TradingSymbol">BKNG 32</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_901_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.625SeniorNotesDue2032Member_zMR2H3jR8Kt"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.625SeniorNotesDue2032Member" format="ixt-sec:exchnameen" id="Fact000061" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+  <tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_900_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.250SeniorNotesDue2032Member_zTT30obgfDmj"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.250SeniorNotesDue2032Member" id="Fact000062" name="dei:Security12bTitle">3.250% Senior Notes Due 2032</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90F_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.250SeniorNotesDue2032Member_zqCwsugDiSI5"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.250SeniorNotesDue2032Member" id="Fact000063" name="dei:TradingSymbol">BKNG 32A</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_908_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.250SeniorNotesDue2032Member_zjoqo2BgNxbe"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.250SeniorNotesDue2032Member" format="ixt-sec:exchnameen" id="Fact000064" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+  <tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90B_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.125SeniorNotesDue2033Member_zHduVmGm6TJl"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.125SeniorNotesDue2033Member" id="Fact000065" name="dei:Security12bTitle">4.125% Senior Notes Due 2033</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90D_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.125SeniorNotesDue2033Member_zSTLAsPpwWU6"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.125SeniorNotesDue2033Member" id="Fact000066" name="dei:TradingSymbol">BKNG 33</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_905_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.125SeniorNotesDue2033Member_zWuV8nTAuf6"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.125SeniorNotesDue2033Member" format="ixt-sec:exchnameen" id="Fact000067" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+  <tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_906_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.750SeniorNotesDue2034Member_zsWHlHVaZJJ8"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.750SeniorNotesDue2034Member" id="Fact000068" name="dei:Security12bTitle">4.750% Senior Notes Due 2034</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_903_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.750SeniorNotesDue2034Member_zUFkaFI4efQb"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.750SeniorNotesDue2034Member" id="Fact000069" name="dei:TradingSymbol">BKNG 34</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_900_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.750SeniorNotesDue2034Member_zCb8GkkEngv1"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.750SeniorNotesDue2034Member" format="ixt-sec:exchnameen" id="Fact000070" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+
+<tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_909_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.000SeniorNotesDue2034Member_zO5WQ6yf7lri"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.000SeniorNotesDue2034Member" id="Fact000071" name="dei:Security12bTitle">4.000% Senior Notes Due 2034</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_903_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.000SeniorNotesDue2034Member_zOwpzlNy1fIk"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.000SeniorNotesDue2034Member" id="Fact000072" name="dei:TradingSymbol">BKNG 34A</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_903_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.000SeniorNotesDue2034Member_zcaeiv7Zmg44"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.000SeniorNotesDue2034Member" format="ixt-sec:exchnameen" id="Fact000073" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+
+<tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_906_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.625SeniorNotesDue2035Member_zGpwX6i6t6G4"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.625SeniorNotesDue2035Member" id="Fact000074" name="dei:Security12bTitle">3.625% Senior Notes Due 2035</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90D_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.625SeniorNotesDue2035Member_zhpEhWX2eRul"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.625SeniorNotesDue2035Member" id="Fact000075" name="dei:TradingSymbol">BKNG 35</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90F_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.625SeniorNotesDue2035Member_zHcsZHc4Nea2"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.625SeniorNotesDue2035Member" format="ixt-sec:exchnameen" id="Fact000076" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+  <tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_909_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.750SeniorNotesDue2036Member_zvCjkoVR1xre"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.750SeniorNotesDue2036Member" id="Fact000077" name="dei:Security12bTitle">3.750% Senior Notes Due 2036</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90C_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.750SeniorNotesDue2036Member_zt1OmdFyd5e9"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.750SeniorNotesDue2036Member" id="Fact000078" name="dei:TradingSymbol">BKNG 36</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_907_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.750SeniorNotesDue2036Member_zWYkxZC5JLHc"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.750SeniorNotesDue2036Member" format="ixt-sec:exchnameen" id="Fact000079" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+  <tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_906_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.750SeniorNotesDue2037Member_zusJL4xc5NZa"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.750SeniorNotesDue2037Member" id="Fact000080" name="dei:Security12bTitle">3.750% Senior Notes Due 2037</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_902_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.750SeniorNotesDue2037Member_zQqioRzeGaVi"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.750SeniorNotesDue2037Member" id="Fact000081" name="dei:TradingSymbol">BKNG 37</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90D_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.750SeniorNotesDue2037Member_zzlo45YY2SF4"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.750SeniorNotesDue2037Member" format="ixt-sec:exchnameen" id="Fact000082" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+
+<tr>
+    <td style="padding: 0.25pt; vertical-align: top"><span style="font-size: 10pt"><span id="xdx_901_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.125SeniorNotesDue2038Member_zXBDkakGIWs7"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.125SeniorNotesDue2038Member" id="Fact000083" name="dei:Security12bTitle">4.125% Senior Notes Due 2038</ix:nonNumeric></span></span></td>
+    <td style="padding: 0.25pt">&#160;</td>
+    <td style="padding: 0.25pt; vertical-align: top; text-align: center"><span style="font-size: 10pt"><span id="xdx_907_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.125SeniorNotesDue2038Member_zMZ6zv9jq7x2"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.125SeniorNotesDue2038Member" id="Fact000084" name="dei:TradingSymbol">BKNG 38</ix:nonNumeric></span></span></td>
+    <td style="padding: 0.25pt">&#160;</td>
+    <td style="padding: 0.25pt; vertical-align: top; text-align: center"><span style="font-size: 10pt"><span id="xdx_902_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.125SeniorNotesDue2038Member_z7SEnFcG8zaj"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.125SeniorNotesDue2038Member" format="ixt-sec:exchnameen" id="Fact000085" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+
+
+<tr>
+    <td style="padding: 0.25pt; vertical-align: top; width: 33%"><span style="font-size: 10pt"><span id="xdx_905_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.500SeniorNotesDue2039Member_z1XLWwqAkeYa"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.500SeniorNotesDue2039Member" id="Fact000086" name="dei:Security12bTitle">4.500% Senior Notes Due 2039</ix:nonNumeric></span></span></td>
+    <td style="padding: 0.25pt; width: 1%">&#160;</td>
+    <td style="padding: 0.25pt; vertical-align: top; text-align: center; width: 32%"><span style="font-size: 10pt"><span id="xdx_900_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.500SeniorNotesDue2039Member_z8CqpxruoQ6e"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.500SeniorNotesDue2039Member" id="Fact000087" name="dei:TradingSymbol">BKNG 39</ix:nonNumeric></span></span></td>
+    <td style="padding: 0.25pt; width: 1%">&#160;</td>
+    <td style="padding: 0.25pt; vertical-align: top; text-align: center; width: 33%"><span style="font-size: 10pt"><span id="xdx_906_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.500SeniorNotesDue2039Member_z5trL90on7p6"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.500SeniorNotesDue2039Member" format="ixt-sec:exchnameen" id="Fact000088" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+
+<tr>
+    <td style="vertical-align: top; width: 33%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90E_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.000SeniorNotesDue2044Member_zenbU6ydxD8a"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.000SeniorNotesDue2044Member" id="Fact000089" name="dei:Security12bTitle">4.000% Senior Notes Due 2044</ix:nonNumeric></span></span></td>
+    <td style="width: 1%">&#160;</td>
+    <td style="vertical-align: top; text-align: center; width: 32%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90B_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.000SeniorNotesDue2044Member_zVFSDdF3n3rj"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.000SeniorNotesDue2044Member" id="Fact000090" name="dei:TradingSymbol">BKNG 44</ix:nonNumeric></span></span></td>
+    <td style="width: 1%">&#160;</td>
+    <td style="vertical-align: top; text-align: center; width: 33%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_907_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec4.000SeniorNotesDue2044Member_zNUhMVtCDk2l"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec4.000SeniorNotesDue2044Member" format="ixt-sec:exchnameen" id="Fact000091" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+  <tr>
+    <td style="vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_901_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.875SeniorNotesDue2045Member_zlDOXABg2bTc"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.875SeniorNotesDue2045Member" id="Fact000092" name="dei:Security12bTitle">3.875% Senior Notes Due 2045</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_901_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.875SeniorNotesDue2045Member_zdRC7w9X4lg3"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.875SeniorNotesDue2045Member" id="Fact000093" name="dei:TradingSymbol">BKNG 45</ix:nonNumeric></span></span></td>
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_906_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Sec3.875SeniorNotesDue2045Member_zyumtm3nybPg"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Sec3.875SeniorNotesDue2045Member" format="ixt-sec:exchnameen" id="Fact000094" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+
+<tr>
+    <td style="padding: 0.25pt; vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_900_edei--Security12bTitle_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Senior4.500percentNotesDue2046Member_zHThX2kAHf21"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Senior4.500percentNotesDue2046Member" id="Fact000095" name="dei:Security12bTitle">4.500% Senior Notes Due 2046</ix:nonNumeric></span></span></td>
+    <td style="padding: 0.25pt">&#160;</td>
+    <td style="padding: 0.25pt; vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90C_edei--TradingSymbol_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Senior4.500percentNotesDue2046Member_z7sYeFEHzSO2"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Senior4.500percentNotesDue2046Member" id="Fact000096" name="dei:TradingSymbol">BKNG 46</ix:nonNumeric></span></span></td>
+    <td style="padding: 0.25pt">&#160;</td>
+    <td style="padding: 0.25pt; vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><span id="xdx_90E_edei--SecurityExchangeName_c20261109__20261109__us-gaap--StatementClassOfStockAxis__custom--Senior4.500percentNotesDue2046Member_zRLr7NLRA8Tb"><ix:nonNumeric contextRef="From2026-11-092026-11-09_custom_Senior4.500percentNotesDue2046Member" format="ixt-sec:exchnameen" id="Fact000097" name="dei:SecurityExchangeName">The NASDAQ Stock Market LLC</ix:nonNumeric></span></span></td></tr>
+</table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: left">Indicate by check mark whether the registrant
+is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule 12b-2 of the
+Securities Exchange Act of 1934 (&#167;240.12b-2 of this chapter).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Emerging growth company <span style="font-family: Wingdings"><span id="xdx_90C_edei--EntityEmergingGrowthCompany_c20261109__20261109_zbXin8GcJH4a"><ix:nonNumeric contextRef="AsOf2026-11-09" format="ixt:booleanfalse" id="Fact000098" name="dei:EntityEmergingGrowthCompany">&#168;</ix:nonNumeric></span></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">If an emerging growth company, indicate by check mark if the registrant
+has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant
+to Section 13(a) of the Exchange Act. <span style="font-family: Wingdings">&#168;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0pt; margin-bottom: 0pt; width: 100%"><div style="border-top: Black 1pt solid; border-bottom: Black 2pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 1 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>Item 1.01 Entry into a Material Definitive Agreement.</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><i>Senior Notes</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">On November 13, 2026, Booking Holdings Inc. (the
+&#8220;<span style="text-decoration: underline">Company</span>&#8221;) executed four Officers&#8217; Certificates (the &#8220;<span style="text-decoration: underline">Officers&#8217; Certificates</span>&#8221;), in accordance
+with Sections 2.02 and 10.04 of the Indenture dated August 8, 2017 (the &#8220;<span style="text-decoration: underline">Base Indenture</span>&#8221; and, together with the Officers&#8217;
+Certificates, the &#8220;<span style="text-decoration: underline">Indenture</span>&#8221;) between the Company and U.S. Bank Trust Company, National Association (as successor
+in interest to U.S. Bank National Association), as trustee (the &#8220;<span style="text-decoration: underline">Trustee</span>&#8221;) and registrar, in connection with the sale
+of &#8364;1,250,000,000 aggregate principal amount of the Company&#8217;s 3.950% Senior Notes due 2029 (the &#8220;<span style="text-decoration: underline">2029 Notes</span>&#8221;),
+&#8364;800,000,000 aggregate principal amount of the Company&#8217;s 4.375% Senior Notes due 2032 (the &#8220;<span style="text-decoration: underline">2032 Notes</span>&#8221;),
+&#8364;750,000,000 aggregate principal amount of the Company&#8217;s 4.750% Senior Notes due 2035 (the &#8220;<span style="text-decoration: underline">2035 Notes</span>&#8221;),
+and &#8364;750,000,000 aggregate principal amount of the Company&#8217;s 5.000% Senior Notes due 2038 (the &#8220;<span style="text-decoration: underline">2038 Notes</span>&#8221;
+and, together with the 2029 Notes, the 2032 Notes, and the 2035 Notes, the &#8220;<span style="text-decoration: underline">Senior Notes</span>&#8221;). The 2029 Notes will mature
+on November 13, 2029, the 2032 Notes will mature on November 13, 2032, the 2035 Notes will mature on November 13, 2035, and the 2038 Notes
+will mature on November 13, 2038, in each case unless earlier redeemed or repurchased. The Senior Notes are the Company&#8217;s general
+senior unsecured obligations and rank equally with the Company&#8217;s other senior unsecured obligations. Pursuant to an Agency Agreement
+dated as of November 13, 2026 (the &#8220;<span style="text-decoration: underline">Agency Agreement</span>&#8221;) relating to the Senior Notes, the Company has appointed U.S.
+Bank Europe DAC, UK Branch, to act as paying agent for the Senior Notes and U.S. Bank Trust Company, National Association to act as transfer
+agent for the Senior Notes.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">The Company will pay interest on the 2029 Notes
+at an annual rate of 3.950% payable on November 13 of each year, beginning on November 13, 2027. The Company will pay interest on the
+2032 Notes at an annual rate of 4.375% payable on November 13 of each year, beginning on November 13, 2027. The Company will pay interest
+on the 2035 Notes at an annual rate of 4.750% payable on November 13 of each year, beginning on November 13, 2027. The Company will pay
+interest on the 2038 Notes at an annual rate of 5.000% payable on November 13 of each year, beginning on November 13, 2027.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">Prior to October 13, 2029, the date that is one
+month prior to the maturity date of the 2029 Notes (the &#8220;<span style="text-decoration: underline">2029 Notes Par Call Date</span>&#8221;), the Company may redeem some or
+all of the 2029 Notes at a redemption price equal to the greater of the following amounts plus, in each case, accrued and unpaid interest
+thereon, if any, to, but excluding, the redemption date: (1) 100% of the aggregate principal amount of the 2029 Notes to be redeemed and
+(2) the sum of the present values of the remaining scheduled payments of principal and interest on the 2029 Notes to be redeemed that
+would be due if such 2029 Notes matured on the 2029 Notes Par Call Date, not including any portion of the payments of interest accrued
+to the date of redemption, discounted to such redemption date on an annual basis at the Comparable Government Bond Rate (as defined in
+the Officers&#8217; Certificate relating to the 2029 Notes), plus 15 basis points. The Company may also redeem some or all of the 2029
+Notes on or after the 2029 Notes Par Call Date at 100% of the principal amount of the 2029 Notes, plus accrued and unpaid interest, if
+any, to, but excluding, the redemption date. In addition, the Company may redeem the 2029 Notes in whole but not in part, at any time
+at the Company&#8217;s option, in the event of certain developments affecting U.S. taxation.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in"></p>
+
+<!-- Field: Page; Sequence: 2 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">Prior to September 13, 2032, the date that is two
+months prior to the maturity date of the 2032 Notes (the &#8220;<span style="text-decoration: underline">2032 Notes Par Call Date</span>&#8221;), the Company may redeem some or
+all of the 2032 Notes at a redemption price equal to the greater of the following amounts plus, in each case, accrued and unpaid interest
+thereon, if any, to, but excluding, the redemption date: (1) 100% of the aggregate principal amount of the 2032 Notes to be redeemed and
+(2) the sum of the present values of the remaining scheduled payments of principal and interest on the 2032 Notes to be redeemed that
+would be due if such 2032 Notes matured on the 2032 Notes Par Call Date, not including any portion of the payments of interest accrued
+to the date of redemption, discounted to such redemption date on an annual basis at the Comparable Government Bond Rate (as defined in
+the Officers&#8217; Certificate relating to the 2032 Notes), plus 20 basis points. The Company may also redeem some or all of the 2032
+Notes on or after the 2032 Notes Par Call Date at 100% of the principal amount of the 2032 Notes, plus accrued and unpaid interest, if
+any, to, but excluding, the redemption date. In addition, the Company may redeem the 2032 Notes in whole but not in part, at any time
+at the Company&#8217;s option, in the event of certain developments affecting U.S. taxation.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">Prior to August 13, 2035, the date that is three
+months prior to the maturity date of the 2035 Notes (the &#8220;<span style="text-decoration: underline">2035 Notes Par Call Date</span>&#8221;), the Company may redeem some or
+all of the 2035 Notes at a redemption price equal to the greater of the following amounts plus, in each case, accrued and unpaid interest
+thereon, if any, to, but excluding, the redemption date: (1) 100% of the aggregate principal amount of the 2035 Notes to be redeemed and
+(2) the sum of the present values of the remaining scheduled payments of principal and interest on the 2035 Notes to be redeemed that
+would be due if such 2035 Notes matured on the 2035 Notes Par Call Date, not including any portion of the payments of interest accrued
+to the date of redemption, discounted to such redemption date on an annual basis at the Comparable Government Bond Rate (as defined in
+the Officers&#8217; Certificate relating to the 2035 Notes), plus 25 basis points. The Company may also redeem some or all of the 2035
+Notes on or after the 2035 Notes Par Call Date at 100% of the principal amount of the 2035 Notes, plus accrued and unpaid interest, if
+any, to, but excluding, the redemption date. In addition, the Company may redeem the 2035 Notes in whole but not in part, at any time
+at the Company&#8217;s option, in the event of certain developments affecting U.S. taxation.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">Prior to August 13, 2038, the date that is three
+months prior to the maturity date of the 2038 Notes (the &#8220;<span style="text-decoration: underline">2038 Notes Par Call Date</span>&#8221;), the Company may redeem some or
+all of the 2038 Notes at a redemption price equal to the greater of the following amounts plus, in each case, accrued and unpaid interest
+thereon, if any, to, but excluding, the redemption date: (1) 100% of the aggregate principal amount of the 2038 Notes to be redeemed and
+(2) the sum of the present values of the remaining scheduled payments of principal and interest on the 2038 Notes to be redeemed that
+would be due if such 2038 Notes matured on the 2038 Notes Par Call Date, not including any portion of the payments of interest accrued
+to the date of redemption, discounted to such redemption date on an annual basis at the Comparable Government Bond Rate (as defined in
+the Officers&#8217; Certificate relating to the 2038 Notes), plus 25 basis points. The Company may also redeem some or all of the 2038
+Notes on or after the 2038 Notes Par Call Date at 100% of the principal amount of the 2038 Notes, plus accrued and unpaid interest, if
+any, to, but excluding, the redemption date. In addition, the Company may redeem the 2038 Notes in whole but not in part, at any time
+at the Company&#8217;s option, in the event of certain developments affecting U.S. taxation.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">The Indenture contains customary events of default
+with respect to the Senior Notes, including failure to make required payments, failure to comply with certain agreements or covenants,
+acceleration of certain other indebtedness, and certain events of bankruptcy and insolvency. Events of default under the Indenture arising
+from certain events of bankruptcy or insolvency will automatically cause the acceleration of the amounts due under the Senior Notes. If
+any other event of default under the Indenture occurs and is continuing with respect to a series of Senior Notes, the Trustee or the holders
+of at least 25% in aggregate principal amount of the then outstanding Senior Notes of such series may declare the acceleration of the
+amounts due under the Senior Notes of such series.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in"></p>
+
+<!-- Field: Page; Sequence: 4 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">The foregoing description of the Senior Notes is
+qualified in its entirety by reference to the full text of the Base Indenture, which was previously filed as Exhibit 4.6 to the Company&#8217;s
+shelf registration statement on Form S-3 (Registration File No. 333-297975) (the &#8220;<span style="text-decoration: underline">Registration Statement</span>&#8221;), the Form
+of 2029 Note, which is filed as Exhibit 4.1, the Form of 2032 Note, which is filed as Exhibit 4.2, the Form of 2035 Note, which is filed
+as Exhibit 4.3, the Form of 2038 Note, which is filed as Exhibit 4.4, the Officers&#8217; Certificate relating to the 2029 Notes, which
+is filed as Exhibit 4.5, the Officers&#8217; Certificate relating to the 2032 Notes, which is filed as Exhibit 4.6, the Officers&#8217;
+Certificate relating to the 2035 Notes, which is filed as Exhibit 4.7, the Officers&#8217; Certificate relating to the 2038 Notes, which
+is filed as Exhibit 4.8, and the Agency Agreement, which is filed as Exhibit 4.9, each of which is incorporated by reference.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>Item 2.03 Creation of a Direct Financial Obligation or an Obligation
+Under an Off-Balance Sheet Arrangement of the Registrant.</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">The information set forth under Item 1.01 of this
+Current Report on Form 8-K is incorporated by reference.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>Item 8.01 Other Events</b>.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><i>Senior Notes Offering</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">On November 9, 2026, the Company entered into an
+underwriting agreement (the &#8220;<span style="text-decoration: underline">Underwriting Agreement</span>&#8221;) with Banco Santander, S.A., BNP PARIBAS, Deutsche Bank AG, London
+Branch, Goldman Sachs &amp; Co. LLC and HSBC Bank plc, as representatives of the several underwriters named in Schedule II thereto (the
+&#8220;<span style="text-decoration: underline">Underwriters</span>&#8221;), pursuant to which the Company agreed to issue and sell to the Underwriters &#8364;3,550,000,000 aggregate
+principal amount of Senior Notes in a registered public offering (the &#8220;<span style="text-decoration: underline">Offering</span>&#8221;). The Offering was consummated pursuant
+to the Company&#8217;s Registration Statement. The Underwriting Agreement is filed as Exhibit 1.1, and is incorporated by reference.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">The Opinion of Cravath, Swaine &amp; Moore LLP
+with respect to the validity of the Senior Notes is filed as Exhibit 5.1, and is incorporated by reference.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">This Current Report on Form 8-K and the exhibits
+hereto are incorporated by reference into the Registration Statement.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>Item 9.01 Financial Statements and Exhibits</b>.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in"><b>(d) Exhibits</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="font-size: 10pt; width: 6%"><span style="font-size: 10pt"><span style="text-decoration: underline">Exhibit</span></span></td>
+    <td style="font-size: 10pt; width: 2%"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt; width: 92%"><span style="font-size: 10pt"><span style="text-decoration: underline">Description</span></span></td></tr>
+  <tr style="font-size: 10pt; vertical-align: top">
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td></tr>
+  <tr style="font-size: 10pt; vertical-align: top">
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex1-1.htm"><span style="font-size: 10pt">1.1*</span></a></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex1-1.htm"><span style="font-size: 10pt">Underwriting Agreement, dated November 9, 2026, among Booking Holdings Inc., Banco Santander, S.A.,
+    BNP PARIBAS, Deutsche Bank AG, London Branch, Goldman Sachs &amp; Co. LLC and HSBC Bank plc, as representatives of the several underwriters
+    named in Schedule II thereto.</span></a></td></tr>
+  <tr style="font-size: 10pt; vertical-align: top">
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-1.htm"><span style="font-size: 10pt">4.1</span></a></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-1.htm"><span style="font-size: 10pt">Form of 3.950% Senior Note due 2029.</span></a></td></tr>
+  <tr style="font-size: 10pt; vertical-align: top">
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-2.htm"><span style="font-size: 10pt">4.2</span></a></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-2.htm"><span style="font-size: 10pt">Form of 4.375% Senior Note due 2032.</span></a></td></tr>
+  <tr style="font-size: 10pt; vertical-align: top">
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-3.htm"><span style="font-size: 10pt">4.3</span></a></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-3.htm"><span style="font-size: 10pt">Form of 4.750% Senior Note due 2035.</span></a></td></tr>
+  <tr style="font-size: 10pt; vertical-align: top">
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-4.htm"><span style="font-size: 10pt">4.4</span></a></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-4.htm"><span style="font-size: 10pt">Form of 5.000% Senior Note due 2038.</span></a></td></tr>
+  <tr style="font-size: 10pt; vertical-align: top">
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-5.htm"><span style="font-size: 10pt">4.5*</span></a></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-5.htm"><span style="font-size: 10pt">Officers&#8217; Certificate, dated November 13, 2026, with respect to the 3.950% Senior Note due
+    2029 issued pursuant to the Base Indenture.</span></a></td></tr>
+  <tr style="font-size: 10pt; vertical-align: top">
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-6.htm"><span style="font-size: 10pt">4.6*</span></a></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-6.htm"><span style="font-size: 10pt">Officers&#8217; Certificate, dated November 13, 2026, with respect to the 4.375% Senior Note due
+    2032 issued pursuant to the Base Indenture.</span></a></td></tr>
+  <tr style="font-size: 10pt; vertical-align: top">
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-7.htm"><span style="font-size: 10pt">4.7*</span></a></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-7.htm"><span style="font-size: 10pt">Officers&#8217; Certificate, dated November 13, 2026, with respect to the 4.750% Senior Note due
+    2035 issued pursuant to the Base Indenture.</span></a></td></tr>
+  <tr style="font-size: 10pt; vertical-align: top">
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-8.htm"><span style="font-size: 10pt">4.8*</span></a></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-8.htm"><span style="font-size: 10pt">Officers&#8217; Certificate, dated November 13, 2026, with respect to the 5.000% Senior Note due
+    2038 issued pursuant to the Base Indenture.</span></a></td></tr>
+  <tr style="font-size: 10pt; vertical-align: top">
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-9.htm"><span style="font-size: 10pt">4.9</span></a></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex4-9.htm"><span style="font-size: 10pt">Agency Agreement, dated as of November 13, 2026, by and between Booking Holdings Inc., as issuer,
+    U.S. Bank Europe DAC, UK Branch, as paying agent, and U.S. Bank Trust Company, National Association, as transfer agent, registrar
+    and trustee.</span></a></td></tr>
+  <tr style="font-size: 10pt; vertical-align: top">
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex5-1.htm"><span style="font-size: 10pt">5.1</span></a></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex5-1.htm"><span style="font-size: 10pt">Opinion of Cravath, Swaine &amp; Moore LLP, relating to the Senior Notes.</span></a></td></tr>
+  <tr style="font-size: 10pt; vertical-align: top">
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex5-1.htm"><span style="font-size: 10pt">23.1</span></a></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt"><a href="tm2629703d1_ex5-1.htm"><span style="font-size: 10pt">Consent of Cravath, Swaine &amp; Moore LLP (included as part of Exhibit 5.1 to this Current Report).</span></a></td></tr>
+  <tr style="font-size: 10pt; vertical-align: top">
+    <td style="font-size: 10pt"><span style="font-size: 10pt">104</span></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">&#160;</span></td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">Cover Page Interactive Data File - the cover page interactive data file does not appear in the
+    Interactive Data File because its XBRL tags are embedded within the Inline XBRL document.</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: left">*Schedules or similar attachments have been omitted pursuant to Item
+601(a)(5) of Regulation S-K. The Company hereby undertakes to furnish copies of any of the omitted schedules or similar attachments upon
+request by the Securities and Exchange Commission.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 5 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SIGNATURES</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">Pursuant to the requirements of the Securities
+Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td colspan="3"><span style="font-size: 10pt">BOOKING HOLDINGS INC.</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td colspan="3">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td colspan="2">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td><span style="font-size: 10pt">By:</span></td>
+    <td colspan="2" style="border-bottom: black 1pt solid"><span style="font-size: 10pt">/s/ Peter J. Millones</span></td></tr>
+  <tr style="vertical-align: top">
+    <td style="width: 52%">&#160;</td>
+    <td style="width: 4%">&#160;</td>
+    <td style="width: 7%"><span style="font-size: 10pt">Name:</span></td>
+    <td style="width: 37%"><span style="font-size: 10pt">Peter J. Millones</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td><span style="font-size: 10pt">Title:</span></td>
+    <td><span style="font-size: 10pt">Executive Vice President and General Counsel</span></td></tr>
+  <tr style="vertical-align: top">
+    <td><span style="font-size: 10pt">Date: November 13, 2026</span></td>
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 6; Options: Last -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<!-- Field: Set; Name: xdx; ID: xdx_08B_extensions -->
+<!-- eJyVld1um0AQhZ/A7zBC7V1E9gcw8V3jplFVJ7LsKOrtFk9SFNi1Fuwmj9S37LIkSiXPtMKyZOGd8+1hGM4myVly7b7UDXr4frlZwR22+8b0CBt8QI+2wlCx/PptAeF3g49113tj+3j5Jly6oMGgKdLChP9j5bHucLcAKc+lOlcFSLFQJaxvktmwvnT2od6h7WvTgLE7WHu39zX2xr+MhDvz7KxrX+JO9+i72tmAS8W4/BuUkApu3dH8cv6pg9VqmczO4meWXHt32Ieqq+ce7aCEqwbbsF03qt+/0U116HrXLrZY6bSc51u0tfO3rsfu8wGVyPIbbH+gD5VSKCXFp1cTsfojjPUQBRAUMEhofpYKIU74GcOP1TQ/4/zP8xO+nrP+QzXJ1/Mp/GI6v+D6Q/H5/rB8pj9ZKtXJ89Wa5Ydqmq+5/ijCv2L7ozj/iuMXhH+eX3D+GX6W5qfzqSXbn5yZTy05/wRfXbD+Ob664PwT/Wf5Gdt/jk/2X5WT+69Kmi/I/nB8wfeH4cu0JPhcPsRqms/kA5lvissHPt8UlQ/hnGmd3fauelobf2+aA4pAKNfotz+NR2aXUQZRB3vj4Tgo4UPUwj4cYN2gJm9oMBanPJRV4fz4K7Tfb0oIpV+349+IrPj/MjlwVGBJau84cGxgMS8kHYglw/9HIDIDp6mB0IJ5VFNCjzuUJwTPRB/kcLOH05SA5QLqjfEHPVmoVQ== -->
+<script type="text/javascript"  src="/lmTB1nKlC/UtL/GGKtmw/amiaQzLVVwktccp3/NVoDVEdKPA/TE4HAHp/GZgM"></script></body>
+</html>

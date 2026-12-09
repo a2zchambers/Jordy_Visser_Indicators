@@ -1,0 +1,334 @@
+{
+  "batch_number": 18,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:40:31.421494+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "NCLA to Eleventh Circuit: Restore Innocent Family’s Claims Against Gov’t for FBI Wrong-House Raid",
+        "pub_date": "2026-11-30 15:29 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/economy/policy/articles/ncla-eleventh-circuit-restore-innocent-152900202.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "labor_housing_indirect",
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "claims",
+          "house"
+        ],
+        "matched_topics": [
+          "labor_housing_indirect",
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": 0,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "United States of America, et al. 30, 2026 (GLOBE NEWSWIRE) -- The New Civil Liberties Alliance has filed an amicus curiae brief asking the U.S. Court of Appeals for the Eleventh Circuit to grant en banc rehearing in Martin v.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 525,
+        "key_figures_and_terms": [],
+        "opening_and_context": "United States of America, et al. 30, 2026 (GLOBE NEWSWIRE) -- The New Civil Liberties Alliance has filed an amicus curiae brief asking the U.S.",
+        "core_mechanics_and_details": "Court of Appeals for the Eleventh Circuit to grant en banc rehearing in Martin v. United States , an Atlanta family's Federal Tort Claims Act (FTCA) lawsuit against the government for a wrong-house raid. In October 2017, Curtrina Martin and her family were awakened before dawn to deafening flash grenades and what they believed were intruders invading their home. Martin's partner was shackled on the floor and interrogated, while Ms. Martin was held at gunpoint.",
+        "implications_and_risks": "The problem, however, was that the SWAT team had invaded the wrong home, on the wrong street, because the official in charge, FBI special agent Lawrence Guerra, failed to verify its clearly marked address before directing the raid. The family filed FTCA claims against the government for assault, battery, and false imprisonment, as well as a Fourth Amendment claim against the individual FBI agents. As NCLA urged in a previous amicus brief, the U.S. Supreme Court unanimously revived the family's lawsuit in 2025, remanding the case to the Eleventh Circuit.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "YPF, Eni, XRG Take Final Investment Decision on Argentina LNG Project",
+        "pub_date": "2026-11-30 15:29 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/energy/articles/ypf-eni-xrg-final-investment-152942476.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "lng"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "short_or_blocked"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "MT Newswires",
+        "credibility_tier": "Medium",
+        "credibility_note": "Financial wire headlines/briefs; verify primary filings or releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": -2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Full article body not fetched or too short",
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "Full article text not fetched (short_or_blocked). Headline only: YPF, Eni, XRG Take Final Investment Decision on Argentina LNG Project",
+      "signal_evidence": {
+        "macro": [
+          "Insufficient full text fetched"
+        ],
+        "market": [
+          "Insufficient full text fetched"
+        ],
+        "economy": [
+          "Insufficient full text fetched"
+        ],
+        "households": [
+          "Insufficient full text fetched"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 18,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Body text unavailable; headline context only: YPF, Eni, XRG Take Final Investment Decision on Argentina LNG Project",
+        "core_mechanics_and_details": "No additional body paragraphs extracted.",
+        "implications_and_risks": "Evaluate downstream impact on pricing, credit/rate sensitivity, and demand durability.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "HelloNation Explains Truck Accident Claims With Multiple Insurance Companies Featuring Personal Injury Expert Missy Wigginton",
+        "pub_date": "2026-11-30 15:28 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/small-business/articles/hellonation-explains-truck-accident-claims-152800439.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "labor_housing_indirect"
+        ],
+        "store_keywords": [
+          "claims"
+        ],
+        "matched_topics": [
+          "labor_housing_indirect"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "PR Newswire",
+        "credibility_tier": "Medium-Low (Wire)",
+        "credibility_note": "Corporate press release wire; company-authored framing.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 3,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "The article outlines how liability, coverage, and disputes shape compensation when several insurers are involved in a truck accident case. 30, 2026 /PRNewswire/ -- What happens when multiple insurance companies are involved in a truck accident claim? HelloNation has published an article that provides clear guidance on this complex issue, featuring insights from Personal Injury Expert Missy Wigginton of Mama Justice Law Firm in Huntsville, Alabama.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "30, 2026 /PRNewswire/ -- What happens when multiple insurance companies are involved in a truck accident claim?",
+          "The HelloNation article explains that truck accident claims often involve multiple parties, so multiple insurance companies may participate in the claims process."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 689,
+        "key_figures_and_terms": [],
+        "opening_and_context": "The article outlines how liability, coverage, and disputes shape compensation when several insurers are involved in a truck accident case. 30, 2026 /PRNewswire/ -- What happens when multiple insurance companies are involved in a truck accident claim?",
+        "core_mechanics_and_details": "HelloNation has published an article that provides clear guidance on this complex issue, featuring insights from Personal Injury Expert Missy Wigginton of Mama Justice Law Firm in Huntsville, Alabama. The HelloNation article explains that truck accident claims often involve multiple parties, so multiple insurance companies may participate in the claims process. Each insurer typically represents a different entity connected to the accident, such as the truck driver, trucking company, maintenance provider, or cargo loader. This structure makes truck accident claims more complex than standard vehicle accident cases and adds layers of review and negotiation. A key focus of the article is liability determination.",
+        "implications_and_risks": "The article notes that determining fault is not always straightforward in trucking accident liability cases. Responsibility may be shared among multiple parties depending on factors such as driver conduct, company oversight, and equipment condition. Each insurer determines liability on its own, leading to different interpretations of the same accident. This process plays a central role in how compensation is ultimately divided.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Chevron starts Nabba-1X well in offshore Namibia drilling boom, Bloomberg says",
+        "pub_date": "2026-11-30 15:26 UTC",
+        "live_age_days": 0.18,
+        "url": "https://finance.yahoo.com/energy/articles/chevron-starts-nabba-1x-well-152618336.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "crude oil",
+          "oil"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Investing.com",
+        "credibility_tier": "Medium",
+        "credibility_note": "Market news & commentary; cross-check primary data/filings.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 7,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Investing.com -- Chevron Corp (NYSE:CVX) has commenced drilling a new exploration well offshore Namibia, accelerating a broader push by global energy majors to tap the southern African nation's emerging deepwater reserves. oil producer confirmed in a statement that it began operations on the Nabba-1X well within Petroleum Exploration License 90 in the Orange Basin, utilizing the Stena Forth drillship, according to Bloomberg. The campaign places Chevron alongside a growing cluster of international competitors aggressively expanding their footprint in the region.",
+      "signal_evidence": {
+        "macro": [
+          "TotalEnergies is targeting a final investment decision by year-end on its Venus discovery, a project projected to yield roughly 160,000 barrels of oil per day."
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 330,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Investing.com -- Chevron Corp (NYSE:CVX) has commenced drilling a new exploration well offshore Namibia, accelerating a broader push by global energy majors to tap the southern African nation's emerging deepwater reserves. oil producer confirmed in a statement that it began operations on the Nabba-1X well within Petroleum Exploration License 90 in the Orange Basin, utilizing the Stena Forth drillship, according to Bloomberg.",
+        "core_mechanics_and_details": "The campaign places Chevron alongside a growing cluster of international competitors aggressively expanding their footprint in the region. Shell PLC (NYSE:SHEL) recently initiated operations in PEL 39 using the Stena Drillmax rig, while TotalEnergies SE (NYSE:TTE) is deploying the Tungsten Explorer to appraise the Mopane discovery. This concentration of deepwater equipment underscores Namibia's rising strategic importance within the global exploration landscape. Data from Baker Hughes cited by Bloomberg shows that 18 rigs were active offshore Africa at the end of October, with Namibian waters accounting for a substantial share of that deployment. Interest in the Orange Basin has intensified steadily since TotalEnergies and Shell first announced major discoveries in the area in 2022.",
+        "implications_and_risks": "That initial success has since drawn other European majors, including BP Plc and Eni SpA, into neighboring exploration blocks as operators seek to replicate those early finds. For investors and energy markets, attention now centers on how quickly these exploration campaigns can transition into commercial production. TotalEnergies is targeting a final investment decision by year-end on its Venus discovery, a project projected to yield roughly 160,000 barrels of oil per day. Securing that approval on schedule would establish a clear trajectory for sparsely populated Namibia to emerge as a significant crude producer.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "MedicalVirtual Introduces Lowest All-Inclusive Price of $7/Hour for Hiring Medical VAs as Economy Worsens",
+        "pub_date": "2026-11-30 15:25 UTC",
+        "live_age_days": 0.18,
+        "url": "https://finance.yahoo.com/healthcare/articles/medicalvirtual-introduces-lowest-inclusive-price-152500365.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "economic_pci_construction_shipments",
+          "labor_housing_indirect"
+        ],
+        "store_keywords": [
+          "economy",
+          "hiring"
+        ],
+        "matched_topics": [
+          "economic_pci_construction_shipments",
+          "labor_housing_indirect"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "ACCESS Newswire",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'ACCESS Newswire' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 9,
+        "matched_signal_buckets": 3,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "MedicalVirtual launches the most affordable medical staffing solution for US practices, starting at just $7/hour. The $7/hr entry point is inclusive of all fees, with no placement fees or hidden costs. The launch comes as 84% of medical groups report rising operating costs and Medicare cuts most physicians' pay by 2.31% for 2027.",
+      "signal_evidence": {
+        "macro": [
+          "US consumer price inflation climbed to 3.7% in September 2026, its highest level since May ( Associated Press ), and prices rose a further 0.4% in October ( US Bureau of Labor Statistics )."
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "The launch of its new lower pricing tier makes MedicalVirtual the most affordable specialist hiring platform in the healthcare industry, with no hidden costs or placement fees as well as complimentary international payroll and compliance, making it ideal for practitioners who have not previously wor",
+          "Even an in-house medical assistant earns a median $21.97/hour ($45,690 a year) before benefits, payroll taxes and recruitment costs, according to the Bureau of Labor Statistics ."
+        ],
+        "households": [
+          "The launch comes as 84% of medical groups report rising operating costs and Medicare cuts most physicians' pay by 2.31% for 2027.",
+          "US consumer price inflation climbed to 3.7% in September 2026, its highest level since May ( Associated Press ), and prices rose a further 0.4% in October ( US Bureau of Labor Statistics )."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1008,
+        "key_figures_and_terms": [
+          "84%",
+          "2.31%",
+          "3.7%",
+          "0.4%",
+          "11%",
+          "63%",
+          "1.7%",
+          "$28,303",
+          "5%",
+          "80%",
+          "88%",
+          "$82,130",
+          "$21.97",
+          "$45,690"
+        ],
+        "opening_and_context": "MedicalVirtual launches the most affordable medical staffing solution for US practices, starting at just $7/hour. The $7/hr entry point is inclusive of all fees, with no placement fees or hidden costs.",
+        "core_mechanics_and_details": "The launch comes as 84% of medical groups report rising operating costs and Medicare cuts most physicians' pay by 2.31% for 2027. All talents have prior experience in US healthcare environments and are fully bilingual in English and Spanish. LOS ANGELES, CA / ACCESS Newswire / November 30, 2026 / MedicalVirtual.com , a specialist recruitment platform serving medical practices and clinics across the United States, has today announced its new lowest pricing tier of $7/hour in response to current economic uncertainty. This $7/hour entry point is inclusive of all fees, and there are no placement fees involved with the service. The move comes as small and independent practices face one of the toughest operating environments in years.",
+        "implications_and_risks": "US consumer price inflation climbed to 3.7% in September 2026, its highest level since May ( Associated Press ), and prices rose a further 0.4% in October ( US Bureau of Labor Statistics ). Inside the practice, 84% of medical groups report higher year-to-date operating costs than in 2025, with an average increase of around 11%, and labor costs, including wages, benefits and staffing shortages, are the leading driver ( MGMA, June 2026 ). Revenue is not keeping pace. Under the final 2027 Medicare Physician Fee Schedule released on November 4, most physicians will be paid 2.31% less per relative value unit from January ( Medical Economics ).",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    }
+  ]
+}

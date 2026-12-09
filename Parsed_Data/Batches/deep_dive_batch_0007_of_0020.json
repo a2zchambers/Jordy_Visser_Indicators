@@ -1,0 +1,347 @@
+{
+  "batch_number": 7,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:39:48.481213+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "Targa Resources Strikes $13.3 Billion Kinetik Deal to Expand Permian Reach",
+        "pub_date": "2026-11-30 16:12 UTC",
+        "live_age_days": 0.14,
+        "url": "https://finance.yahoo.com/energy/articles/targa-resources-strikes-13-3-161233015.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "weather_power_storms_shortages"
+        ],
+        "store_keywords": [
+          "strikes"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes",
+          "weather_power_storms_shortages"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "MarketBeat",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'MarketBeat' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 7,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Interested in Targa Resources, Inc.? Here are five stocks we like better. Targa Resources agreed to acquire Kinetik Holdings for about $13.3 billion , including $4.1 billion of net debt, in a cash-and-stock deal expected to close in the first quarter of 2027, subject to approvals.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "Its systems also handle crude oil and condensate, connecting production areas with downstream markets and facilities."
+        ],
+        "households": [
+          "The company did not quantify its anticipated savings or revenue benefits.",
+          "Kneale identified potential savings from public-company costs and insurance, as well as opportunities to move more natural gas liquids and residue gas through Targa's system."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 863,
+        "key_figures_and_terms": [
+          "$13.3 billion",
+          "$4.1 billion",
+          "25%",
+          "$26.25",
+          "50%",
+          "$13.3 Billion"
+        ],
+        "opening_and_context": "Interested in Targa Resources, Inc.? Here are five stocks we like better.",
+        "core_mechanics_and_details": "Targa Resources agreed to acquire Kinetik Holdings for about $13.3 billion , including $4.1 billion of net debt, in a cash-and-stock deal expected to close in the first quarter of 2027, subject to approvals. The acquisition would expand Targa's Permian footprint, increasing its natural gas processing capacity by about 25% to roughly 14 billion cubic feet per day. Targa expects mid-single-digit immediate accretion to adjusted cash flow from operations per share, excluding synergies. Targa expects leverage of about 4.0 times at closing and plans to deleverage quickly while maintaining its capital allocation priorities, including dividend growth and opportunistic share repurchases. Analyst Rating Boosts May Signal More Upside for These 3 Stocks",
+        "implications_and_risks": "Targa Resources (NYSE:TRGP) has agreed to acquire Kinetik Holdings in a cash-and-stock transaction valued at approximately $13.3 billion, including about $4.1 billion of net debt, expanding its natural gas gathering and processing operations in the Delaware Basin. Chief Executive Officer Matt Meloy said the deal would broaden Targa's Permian Basin system, add fee-based cash flows and growing volumes, and be accretive immediately. The company expects the transaction to close in the first quarter of 2027, subject to Kinetik shareholder approval, antitrust clearance and other customary conditions. → Tesla Is Making Quiet Gains in Europe—But the Bigger Payoff Could Take Years",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Canadian Investment Regulatory Organization Trading Halt - FWTC",
+        "pub_date": "2026-11-30 16:10 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-investment-regulatory-organization-trading-161000998.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "regulatory"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "CNW Group",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'CNW Group' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "30, 2026 /CNW/ - The following issues have been halted by CIRO: Company: Forward Water Technologies Corp. CIRO can make a decision to impose a temporary suspension (halt) of trading in a security of a publicly-listed company.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 76,
+        "key_figures_and_terms": [],
+        "opening_and_context": "30, 2026 /CNW/ - The following issues have been halted by CIRO: Company: Forward Water Technologies Corp.",
+        "core_mechanics_and_details": "CIRO can make a decision to impose a temporary suspension (halt) of trading in a security of a publicly-listed company. Trading halts are implemented to ensure a fair and orderly market. CIRO is the national self-regulatory organization which oversees all investment dealers and trading activity on debt and equity marketplaces in Canada. View original content: http://www.newswire.ca/en/releases/archive/November2026/30/c9193.html",
+        "implications_and_risks": "Evaluate downstream impact on pricing, credit/rate sensitivity, and demand durability.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "CBP’s Traceability Push Tests Textile Supply Chains",
+        "pub_date": "2026-11-30 16:09 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/economy/policy/articles/cbp-traceability-push-tests-textile-160934070.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "logistics_shipping_transport"
+        ],
+        "store_keywords": [
+          "supply chains"
+        ],
+        "matched_topics": [
+          "logistics_shipping_transport"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Sourcing Journal",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Sourcing Journal' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 4,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Tracing a garment through its supply chain is not the same as verifying where its raw materials originated. Customs and Border Protection (CBP) is exploring ways to do both. Importers across industries will have another 45 days to weigh in on potential new customs requirements.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "Tracing a garment through its supply chain is not the same as verifying where its raw materials originated.",
+          "customs and trade laws, including those governing forced labor."
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1246,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Tracing a garment through its supply chain is not the same as verifying where its raw materials originated. Customs and Border Protection (CBP) is exploring ways to do both.",
+        "core_mechanics_and_details": "Importers across industries will have another 45 days to weigh in on potential new customs requirements. CBP is extending its public comment deadline from Dec. The agency said the extension would give importers, customs brokers, carriers and other interested parties, including small businesses, more time to compile the supporting data and cost information it has requested. Trump Signs Counterfeit-Busting Bill Into Law A Watchdog Calls Factory Bangladesh's Worst Union Buster This Decade.",
+        "implications_and_risks": "Some Brands Haven't Walked Away. AAFA Explores Textile Recycling Opportunities in CAFTA-DR Region Among the questions CBP posed in its Sept. 2 advance notice of proposed rulemaking are whether importers should provide documents filed with foreign customs authorities and what more the agency should know about the companies making and shipping those goods.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Could UBS Upgrade Alter The Investment Case For Rio Tinto Stock?",
+        "pub_date": "2026-11-30 16:09 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/could-ubs-upgrade-alter-investment-160924026.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "copper"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Simply Wall St.",
+        "credibility_tier": "Low-Medium",
+        "credibility_note": "Automated/template equity summaries; use as initial screen only.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 3,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Rio Tinto Group is reported to be preparing the sale of its U.S. boron operations in California, a roughly US$2b package that includes the century old Boron mine, related processing plants, a Los Angeles port refinery and shipping hub, and the Owens Lake site, which together supply about 30% of global borate demand. The planned divestment aligns with new chief executive Simon Trott's effort to simplify Rio Tinto's asset base around iron ore, copper and aluminium or lithium, while reallocating capital away from U.S.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "The analyst consensus narrative on Simply Wall St focuses on project execution, productivity gains and a moderate earnings growth path.",
+          "Rio Tinto Group's narrative projects US$66.1b revenue and US$14.6b earnings by 2029."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 872,
+        "key_figures_and_terms": [
+          "$2b",
+          "30%",
+          "a-",
+          "$66.1b",
+          "$14.6b",
+          "2.3%",
+          "$2.5b",
+          "$12.1b",
+          "33%",
+          "$76.1b",
+          "$21.4b",
+          "52%"
+        ],
+        "opening_and_context": "Rio Tinto Group is reported to be preparing the sale of its U.S. boron operations in California, a roughly US$2b package that includes the century old Boron mine, related processing plants, a Los Angeles port refinery and shipping hub, and the Owens Lake site, which together supply about 30% of global borate demand.",
+        "core_mechanics_and_details": "The planned divestment aligns with new chief executive Simon Trott's effort to simplify Rio Tinto's asset base around iron ore, copper and aluminium or lithium, while reallocating capital away from U.S. boron, even as that mineral appears on the U.S. critical minerals list for its role in products like permanent rare earth magnets. We will now look at how Rio Tinto's investment narrative could be reshaped by the planned US$2b sale of its Californian boron assets. Spot opportunities beyond Rio Tinto Group by scanning a curated 16 top copper producer stocks that could benefit from similar portfolio reshaping and commodity demand themes.",
+        "implications_and_risks": "To remain a shareholder in Rio Tinto Group, you need to be comfortable with a minerals producer that is reshaping around iron ore, copper, aluminium and lithium. The analyst consensus narrative on Simply Wall St focuses on project execution, productivity gains and a moderate earnings growth path. The planned US$2b boron sale appears to be portfolio tidying rather than a change to that core thesis. The key near term swing factor is the delivery of major projects such as Simandou, Oyu Tolgoi and the lithium build out, without ESG or operational setbacks.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "A Nvidia Blackwell Rack Turns Up in Shanghai as Collateral for a $14 Million Loan. Huang Faces Congress Next Week",
+        "pub_date": "2026-11-30 16:08 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/technology/articles/nvidia-blackwell-rack-turns-shanghai-160845351.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "congress"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "TIKR",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'TIKR' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 7,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Bloomberg reports that a Shanghai company pledged an Nvidia GB300 NVL72 rack, illegal to ship to China without a US license, as collateral for a $14 million loan. Each new sign of Blackwells in China strengthens the case for curbs on the Asian buyers that D.A. Davidson's Gil Luria says account for up to 20% of Nvidia's revenue.",
+      "signal_evidence": {
+        "macro": [
+          "Analysts expect about $424 billion in the fiscal year ending January 2027 and $726 billion the year after:",
+          "After that, watch the $726 billion analysts expect for fiscal 2028."
+        ],
+        "market": [
+          "Nvidia trades at 10.4x forward earnings.",
+          "Nvidia ( NVDA:NASDAQ ) just got the worst kind of headline heading into a week in front of Congress."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 734,
+        "key_figures_and_terms": [
+          "$14 million",
+          "20%",
+          "$3 million",
+          "$550,000",
+          "$215.9 billion",
+          "$424 billion",
+          "$726 billion",
+          "$4.5 billion",
+          "60.5%",
+          "72.4%",
+          "$132.3 billion",
+          "22.4%"
+        ],
+        "opening_and_context": "Bloomberg reports that a Shanghai company pledged an Nvidia GB300 NVL72 rack, illegal to ship to China without a US license, as collateral for a $14 million loan. Each new sign of Blackwells in China strengthens the case for curbs on the Asian buyers that D.A.",
+        "core_mechanics_and_details": "Davidson's Gil Luria says account for up to 20% of Nvidia's revenue. Tighter rules already reach Dell's server shipments in Southeast Asia, and AMD bills a large share of its revenue to China and Hong Kong. Nvidia trades at 10.4x forward earnings. The stock already prices in more than the Asia channel. Nvidia ( NVDA:NASDAQ ) just got the worst kind of headline heading into a week in front of Congress.",
+        "implications_and_risks": "Bloomberg reported Friday that a Shanghai company pledged a GB300 NVL72 rack, one of Nvidia's most powerful Blackwell products, as collateral for a 96 million yuan ($14 million) loan from Shanghai Innovation Bank. Blackwell chips have always been illegal to ship to China without a US license. And the fallout may not stop at Nvidia. Tighter rules on where Blackwell racks end up already reach server makers like Dell Technologies ( DELL:NYSE ) , and AMD ( AMD:NASDAQ ) bills a big slice of its sales to China.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    }
+  ]
+}

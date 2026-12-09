@@ -1,0 +1,832 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:srt="http://fasb.org/srt/2025" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2020-02-12" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:us-gaap="http://fasb.org/us-gaap/2025" xmlns:dei="http://xbrl.sec.gov/dei/2025" xmlns:country="http://xbrl.sec.gov/country/2025" xmlns:currency="http://xbrl.sec.gov/currency/2025" xmlns:dtr-types="http://www.xbrl.org/dtr/type/2024-01-31" xmlns:utr="http://www.xbrl.org/2009/utr" xmlns:naics="http://xbrl.sec.gov/naics/2025" xmlns:sic="http://xbrl.sec.gov/sic/2025" xmlns:stpr="http://xbrl.sec.gov/stpr/2025" xmlns:exch="http://xbrl.sec.gov/exch/2025" xmlns:cef="http://xbrl.sec.gov/cef/2025" xmlns:cyd="http://xbrl.sec.gov/cyd/2025" xmlns:val="http://valaris.com/20261113" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <title></title>
+    <!-- Licensed to: Broadridge Financial Disclosure
+         Document created using Broadridge PROfile 26.3.2.5342
+         Copyright 1995 - 2026 Broadridge -->
+    <meta http-equiv="Content-Type" content="text/html"/>
+</head>
+
+<body style="font-family: 'Times New Roman'; font-size: 10pt; text-align: left; color: #000000; background-color: #ffffff;">
+<div id="DSPFiXBRLHidden" style="display: none;"><ix:header><ix:hidden><ix:nonNumeric name="dei:AmendmentFlag" id="Fact_d99377619f5d43a9ae77213f3db72259" contextRef="c20261113to20261113" format="ixt:fixed-false">false</ix:nonNumeric><ix:nonNumeric name="dei:EntityCentralIndexKey" id="Fact_0ab24773d722460eade8851ce1f4f89f" contextRef="c20261113to20261113">0000314808</ix:nonNumeric></ix:hidden><ix:references><link:schemaRef xlink:href="val-20261113.xsd" xlink:type="simple"/></ix:references><ix:resources><xbrli:context id="c20261113to20261113"><xbrli:entity><xbrli:identifier scheme="http://www.sec.gov/CIK">0000314808</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2026-11-13</xbrli:startDate><xbrli:endDate>2026-11-13</xbrli:endDate></xbrli:period></xbrli:context><xbrli:context id="c20261113to20261113_StatementClassOfStockAxis_CommonStockMember"><xbrli:entity><xbrli:identifier scheme="http://www.sec.gov/CIK">0000314808</xbrli:identifier><xbrli:segment><xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">us-gaap:CommonStockMember</xbrldi:explicitMember></xbrli:segment></xbrli:entity><xbrli:period><xbrli:startDate>2026-11-13</xbrli:startDate><xbrli:endDate>2026-11-13</xbrli:endDate></xbrli:period></xbrli:context><xbrli:context id="c20261113to20261113_StatementClassOfStockAxis_WarrantsToPurchaseCommonSharesMember"><xbrli:entity><xbrli:identifier scheme="http://www.sec.gov/CIK">0000314808</xbrli:identifier><xbrli:segment><xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">val:WarrantsToPurchaseCommonSharesMember</xbrldi:explicitMember></xbrli:segment></xbrli:entity><xbrli:period><xbrli:startDate>2026-11-13</xbrli:startDate><xbrli:endDate>2026-11-13</xbrli:endDate></xbrli:period></xbrli:context></ix:resources></ix:header></div>
+<div style="line-height: initial;">
+  <div><span style="font-size: 10pt;">
+  </span></div>
+
+  <hr style="border: none; border-bottom: 1px solid black; border-top: 4px solid black; height: 10px; color: #ffffff; background-color: #ffffff; text-align: center; margin-left: auto; margin-right: auto;"/>
+  <div>
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"><a id="textheadtrgt_1"></a><span style="font-size: 14pt;">UNITED STATES</span></div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;">SECURITIES AND EXCHANGE COMMISSION</div>
+
+    <div style="text-align: left; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"> <br/>
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;">WASHINGTON, D.C. 20549</div>
+
+    <div style="text-align: left; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"> <br/>
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">
+      <hr style="height: 2px; color: #000000; background-color: #000000; text-align: center; border: none; margin-left: auto; margin-right: auto;"/></div>
+
+    <div style="text-align: left; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"> <br/>
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 18pt; font-weight: bold;">FORM <ix:nonNumeric name="dei:DocumentType" id="Fact_ff96a9ae0c8847e4acf6425c54b49b36" contextRef="c20261113to20261113">8-K</ix:nonNumeric></div>
+
+    <div style="text-align: left; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"> <br/>
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">
+      <hr style="height: 2px; color: #000000; background-color: #000000; text-align: center; border: none; margin-left: auto; margin-right: auto;"/></div>
+
+    <div style="text-align: left; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"> <br/>
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">CURRENT REPORT</div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">Pursuant to Section 13 or 15(d) of the</div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">Securities and Exchange Act of 1934</div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt;">&#160;<span style="font-family: 'Times New Roman'; font-weight: bold;">Date of </span><a id="z_9kR3WTr26646EfKp039"></a><span style="font-family: 'Times New Roman'; font-weight: bold;">Report</span>&#160;<span style="font-family: 'Times New Roman'; font-weight: bold;">(</span><a id="z_9kR3WTr266467K2pu"></a><span style="font-family: 'Times New Roman'; font-weight: bold;">Date of
+        earliest event reported): <ix:nonNumeric name="dei:DocumentPeriodEndDate" id="Fact_7c5a4a042aba4f2fbe2450bcd2bb4bca" contextRef="c20261113to20261113" format="ixt:date-monthname-day-year-en">November 13, 2026</ix:nonNumeric></span></div>
+
+    <div>
+      <div style="text-align: left;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> </span><span style="font-size: 10pt;"><br/>
+        </span></div>
+
+      <div style="text-align: left;">
+        <hr style="height: 2px; color: #000000; background-color: #000000; text-align: center; border: none; margin-left: auto; margin-right: auto;"/></div>
+
+      <div style="text-align: left;"><span style="font-size: 10pt;"><br/>
+        </span></div>
+
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 24pt; font-weight: bold;"><ix:nonNumeric name="dei:EntityRegistrantName" id="Fact_e7743cc2414a4c08b9e48448d0606b58" contextRef="c20261113to20261113">Valaris Limited</ix:nonNumeric><br/>
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">(Exact name of registrant as specified in its charter)</div>
+
+    <div style="text-align: left;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> </span><span style="font-size: 10pt;"><br/>
+      </span></div>
+
+
+    <hr style="height: 2px; color: #000000; background-color: #000000; text-align: center; border: none; margin-left: auto; margin-right: auto;"/></div>
+
+  <div>
+<div><span style="font-size: 10pt;"><br/>
+    </span></div>
+
+    <table cellspacing="0" cellpadding="0" border="0" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; border-collapse: collapse; text-align: left; color: #000000; border-spacing: 0;">
+
+
+  <tr>
+
+    <td style="width: 33%; vertical-align: top; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-weight: bold;"><ix:nonNumeric name="dei:EntityIncorporationStateCountryCode" id="Fact_7463996864904ce68efe785a2f58401a" contextRef="c20261113to20261113" format="ixt-sec:edgarprovcountryen">Bermuda</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+    <td style="width: 34%; vertical-align: top; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-weight: bold;"><ix:nonNumeric name="dei:EntityFileNumber" id="Fact_d07a5f06af9143aea772267a5bd5dfef" contextRef="c20261113to20261113">001-08097</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+    <td style="width: 33%; vertical-align: top; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-weight: bold;"><ix:nonNumeric name="dei:EntityTaxIdentificationNumber" id="Fact_8a8b72510d55473ca071f13c9a6a7441" contextRef="c20261113to20261113">98-1589854</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 33%; vertical-align: top;">
+            <div style="text-align: center; color: #000000; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">(State or other jurisdiction of incorporation)</div>
+          </td>
+
+    <td style="width: 34%; vertical-align: top;">
+            <div style="text-align: center; color: #000000; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">(Commission File Number)</div>
+          </td>
+
+    <td style="width: 33%; vertical-align: top;">
+            <div style="text-align: center; color: #000000; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">(I.R.S. Employer Identification No.)</div>
+          </td>
+
+  </tr>
+
+
+</table>
+    <div style="text-align: left;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> </span><span style="font-size: 10pt;"><br/>
+      </span></div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"><ix:nonNumeric name="dei:EntityAddressAddressLine1" id="Fact_cc881bdb958844728b4c6a447f1a0db9" contextRef="c20261113to20261113">Richmond House, 12 Par-la-Ville Road</ix:nonNumeric><br/>
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"><ix:nonNumeric name="dei:EntityAddressCityOrTown" id="Fact_52d77fcda4cf47c19bc3b622c6f463c6" contextRef="c20261113to20261113">Hamilton</ix:nonNumeric>, <ix:nonNumeric name="dei:EntityAddressCountry" id="Fact_0d9aac96c3a0455aa40b6b7e1d86b1f8" contextRef="c20261113to20261113" format="ixt-sec:countrynameen">Bermuda</ix:nonNumeric>, <ix:nonNumeric name="dei:EntityAddressPostalZipCode" id="Fact_1d38e7ac47fb4563a4ed7e526d7afb51" contextRef="c20261113to20261113">HM 08</ix:nonNumeric></div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt;">&#160;<span style="font-family: 'Times New Roman'; font-weight: bold;">Registrant&#8217;s telephone number, including area code: <ix:nonNumeric name="dei:CityAreaCode" id="Fact_2d9bff48a400485885301b4833375ef3" contextRef="c20261113to20261113">44 (0) 20</ix:nonNumeric> <ix:nonNumeric name="dei:LocalPhoneNumber" id="Fact_0035aa7a95ce441aa5cc68220e38e4f7" contextRef="c20261113to20261113">7659 4660</ix:nonNumeric></span></div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt;"><span style="font-family: 'Times New Roman'; font-weight: bold;"> <br/>
+      </span></div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt;">&#160;<span style="font-family: 'Times New Roman'; font-weight: bold;">Not Applicable</span></div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">(Former name or former address, if changed since last report)</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="font-size: 10pt;">
+      <hr style="height: 2px; color: #000000; background-color: #000000; text-align: center; border: none; margin-left: auto; margin-right: auto;"/></div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: left; font-family: 'Times New Roman'; font-size: 10pt;">Check the appropriate box below if the <a id="z_9kR3WTr266468NI10Ie"></a>Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant
+      under any of the following provisions:</div>
+
+    <div style="text-align: left;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> </span><span style="font-size: 10pt;"><br/>
+      </span></div>
+
+    <table cellspacing="0" cellpadding="0" class="DSPFListTable" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; text-align: left; color: #000000; border-spacing: 0;">
+
+
+  <tr>
+
+    <td style="width: 17.5pt; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;"><ix:nonNumeric name="dei:WrittenCommunications" id="Fact_3c1ee67f4f6d409e9e76cbbc16488e08" contextRef="c20261113to20261113" format="ixt-sec:boolballotbox">&#9744;</ix:nonNumeric><br/>
+          </td>
+
+    <td style="width: auto; vertical-align: top; text-align: left; font-size: 10pt;">
+            <div style="color: rgb(0, 0, 0); font-family: 'Times New Roman';">Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)</div>
+          </td>
+
+  </tr>
+
+
+</table>
+    <div style="text-align: left; text-indent: -13pt; margin-left: 13.5pt;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> </span><span style="font-size: 10pt;"><br/>
+      </span></div>
+
+    <table cellspacing="0" cellpadding="0" class="DSPFListTable" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; text-align: left; color: #000000; border-spacing: 0;">
+
+
+  <tr>
+
+    <td style="width: 17.5pt; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;"><ix:nonNumeric name="dei:SolicitingMaterial" id="Fact_014d54ac553541df9f90ec9f8f091ce1" contextRef="c20261113to20261113" format="ixt-sec:boolballotbox">&#9746;</ix:nonNumeric><br/>
+          </td>
+
+    <td style="width: auto; vertical-align: top; text-align: left; font-size: 10pt;">
+            <div style="color: rgb(0, 0, 0); font-family: 'Times New Roman';">Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)</div>
+          </td>
+
+  </tr>
+
+
+</table>
+    <div style="text-align: left; text-indent: -13pt; margin-left: 13.5pt;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> </span><span style="font-size: 10pt;"><br/>
+      </span></div>
+
+    <table cellspacing="0" cellpadding="0" class="DSPFListTable" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; text-align: left; color: #000000; border-spacing: 0;">
+
+
+  <tr>
+
+    <td style="width: 17.5pt; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;"><ix:nonNumeric name="dei:PreCommencementTenderOffer" id="Fact_5270f6e8207a40c3a6147a14a40f2a38" contextRef="c20261113to20261113" format="ixt-sec:boolballotbox">&#9744;</ix:nonNumeric><br/>
+          </td>
+
+    <td style="width: auto; vertical-align: top; text-align: left; font-size: 10pt;">
+            <div style="color: rgb(0, 0, 0); font-family: 'Times New Roman';">Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))</div>
+          </td>
+
+  </tr>
+
+
+</table>
+    <div style="text-align: left; text-indent: -13pt; margin-left: 13.5pt;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> </span><span style="font-size: 10pt;"><br/>
+      </span></div>
+
+    <table cellspacing="0" cellpadding="0" class="DSPFListTable" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; text-align: left; color: #000000; border-spacing: 0;">
+
+
+  <tr>
+
+    <td style="width: 17.5pt; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;"><ix:nonNumeric name="dei:PreCommencementIssuerTenderOffer" id="Fact_9127504300f248848c2fdb57f0e417a8" contextRef="c20261113to20261113" format="ixt-sec:boolballotbox">&#9744;</ix:nonNumeric><br/>
+          </td>
+
+    <td style="width: auto; vertical-align: top; text-align: left; font-size: 10pt;">
+            <div style="color: rgb(0, 0, 0); font-family: 'Times New Roman';">Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))</div>
+          </td>
+
+  </tr>
+
+
+</table>
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: left; font-family: 'Times New Roman'; font-size: 10pt;">Securities registered pursuant to Section 12(b) of the Act:</div>
+
+    <div style="text-align: left;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> </span><span style="font-size: 10pt;"><br/>
+      </span></div>
+
+    <a id="z_9kR3WTr26645DQFwvy0fUjuz1"></a>
+<table cellspacing="0" cellpadding="0" border="0" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; border-collapse: collapse; text-align: left; color: #000000; border-spacing: 0;">
+
+
+  <tr>
+
+    <td style="width: 49%; vertical-align: bottom; border-bottom: 2px solid rgb(0, 0, 0); font-size: 10pt; white-space: nowrap;">
+            <div style="text-align: center; color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-weight: bold;">Title of each class</div>
+          </td>
+
+    <td style="width: 1%; vertical-align: bottom; font-size: 10pt;">&#160;</td>
+
+    <td style="width: 13.93%; vertical-align: bottom; border-bottom: #000000 2px solid;">
+            <div style="text-align: center; color: #000000; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">Ticker</div>
+            <div style="text-align: center; color: #000000; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">Symbol(s)</div>
+          </td>
+
+    <td style="width: 1%; vertical-align: bottom; font-size: 10pt;">&#160;</td>
+
+    <td style="width: 35.02%; vertical-align: bottom; border-bottom: #000000 2px solid;">
+            <div style="text-align: center; color: #000000; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">Name of each exchange</div>
+            <div style="text-align: center; color: #000000; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">on which registered</div>
+          </td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 49%; vertical-align: top; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0); font-family: 'Times New Roman';"><ix:nonNumeric name="dei:Security12bTitle" id="Fact_510ee51ccd2f456d8ea528ffe8b70aea" contextRef="c20261113to20261113_StatementClassOfStockAxis_CommonStockMember">Common Shares, $0.01 par value share</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+    <td style="width: 1%; vertical-align: bottom; font-size: 10pt;">&#160;</td>
+
+    <td style="width: 13.93%; vertical-align: top; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0); font-family: 'Times New Roman';"><ix:nonNumeric name="dei:TradingSymbol" id="Fact_26bd3fd5a2b4464487e89ed954079f27" contextRef="c20261113to20261113_StatementClassOfStockAxis_CommonStockMember">VAL</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+    <td style="width: 1%; vertical-align: bottom; font-size: 10pt;">&#160;</td>
+
+    <td style="width: 35.02%; vertical-align: top; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0); font-family: 'Times New Roman';"><ix:nonNumeric name="dei:SecurityExchangeName" id="Fact_26e3c6cefd4e49318bbb6e405b4ca765" contextRef="c20261113to20261113_StatementClassOfStockAxis_CommonStockMember" format="ixt-sec:exchnameen">New York Stock Exchange</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 49%; vertical-align: top; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0); font-family: 'Times New Roman';"><ix:nonNumeric name="dei:Security12bTitle" id="Fact_e81bdcf06d1b40cebc0f6b45ee9f23ef" contextRef="c20261113to20261113_StatementClassOfStockAxis_WarrantsToPurchaseCommonSharesMember">Warrants to purchase Common Shares</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+    <td style="width: 1%; vertical-align: bottom; font-size: 10pt;">&#160;</td>
+
+    <td style="width: 13.93%; vertical-align: top; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0); font-family: 'Times New Roman';"><ix:nonNumeric name="dei:TradingSymbol" id="Fact_5705f3f83b544f5eb54a389d366fc4fa" contextRef="c20261113to20261113_StatementClassOfStockAxis_WarrantsToPurchaseCommonSharesMember">VAL WS</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+    <td style="width: 1%; vertical-align: bottom; font-size: 10pt;">&#160;</td>
+
+    <td style="width: 35.02%; vertical-align: top; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0); font-family: 'Times New Roman';"><ix:nonNumeric name="dei:SecurityExchangeName" id="Fact_ae54985e2e8d4cce81d6cf73554da1ae" contextRef="c20261113to20261113_StatementClassOfStockAxis_WarrantsToPurchaseCommonSharesMember" format="ixt-sec:exchnameen">New York Stock Exchange</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+  </tr>
+
+
+</table>
+    <div style="font-size: 10pt;">&#160;</div>
+
+    <div style="text-align: left; font-family: 'Times New Roman'; font-size: 10pt;">Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (&#167; 230.405 of this chapter) or Rule 12b-2
+      of the Securities Exchange Act of 1934 (&#167; 240.12b-2 of this chapter).</div>
+
+    <div style="font-size: 10pt;">&#160;</div>
+
+    <div style="text-align: left; font-family: 'Times New Roman'; font-size: 10pt;">Emerging growth company <ix:nonNumeric name="dei:EntityEmergingGrowthCompany" id="Fact_5775f4fbe60c44ce902dfa955cbf001c" contextRef="c20261113to20261113" format="ixt-sec:boolballotbox">&#9744;</ix:nonNumeric></div>
+
+    <div style="font-size: 10pt;">&#160;</div>
+
+    <div style="text-align: left; font-family: 'Times New Roman'; font-size: 10pt;">If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised
+      financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. &#9744;</div>
+
+    <div style="text-align: left;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> </span><span style="font-size: 10pt;"><br/>
+      </span></div>
+
+
+    <hr style="border: none; border-bottom: 4px solid black; border-top: 1px solid black; height: 10px; color: #ffffff; background-color: #ffffff; text-align: center; margin-left: auto; margin-right: auto;"/>
+    <div class="BRPFPageBreakArea" style="clear: both; margin-top: 10pt; margin-bottom: 10pt;">
+      <div class="BRPFPageBreak" style="page-break-after: always;">
+        <hr style="margin: 4px 0px; width: 100%; border-width: 0; height: 2px; color: #000000; background-color: #000000; clear: both;"/></div>
+
+    </div>
+
+    <table cellspacing="0" cellpadding="0" class="DSPFListTable" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; text-align: left; color: #000000; border-spacing: 0;">
+
+
+  <tr>
+
+    <td style="width: 54pt; vertical-align: top; color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">Item 8.01</td>
+
+    <td style="width: auto; vertical-align: top; text-align: justify; font-size: 10pt;">
+            <div style="color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-weight: bold;">Other Events.</div>
+          </td>
+
+  </tr>
+
+
+</table>
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 18pt; font-family: 'Times New Roman'; font-size: 10pt;">As previously announced, on February 9, 2026, Valaris Limited<span style="font-family: 'Times New Roman'; color: rgb(3, 3, 3);">, an
+        exempted company limited by shares incorporated under the laws of Bermuda (&#8220;</span><span style="font-family: 'Times New Roman'; font-weight: bold; color: rgb(3, 3, 3);">Valaris</span><span style="font-family: 'Times New Roman'; color: rgb(3, 3, 3);">&#8221;), and Transocean Ltd., a Swiss corporation (&#8220;</span><span style="font-family: 'Times New Roman'; font-weight: bold; color: rgb(3, 3, 3);">Transocean</span><span style="font-family: 'Times New Roman'; color: rgb(3, 3, 3);">&#8221;),</span> entered into a Business Combination Agreement (the &#8220;<span style="font-family: 'Times New Roman'; font-weight: bold;">Agreement</span>&#8221;). The Agreement provides that, among other things and upon the terms
+      and subject to the conditions thereof, Transocean will acquire all of the issued and outstanding common shares of Valaris (the &#8220;<span style="font-family: 'Times New Roman'; font-weight: bold;">Valaris Shares</span>&#8221;) in exchange for 15.235
+      shares of Transocean per Valaris Share (the &#8220;<span style="font-family: 'Times New Roman'; font-weight: bold;">Business Combination</span>&#8221;), pursuant to a court-sanctioned scheme of Arrangement (the &#8220;<span style="font-family: 'Times New Roman'; font-weight: bold;">Scheme of Arrangement</span>&#8221;) between Valaris and the shareholders of Valaris (the &#8220;<span style="font-family: 'Times New Roman'; font-weight: bold;">Valaris Shareholders</span>&#8221;), pursuant to section
+      99 of the Companies Act 1981 of Bermuda, as amended (the &#8220;<span style="font-family: 'Times New Roman'; font-weight: bold;">Companies Act</span>&#8221;).</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 18pt; font-family: 'Times New Roman'; font-size: 10pt;">On May 19, 2026, Valaris and Transocean filed a joint preliminary proxy statement on Schedule 14A with the United States Securities and Exchange
+      Commission (the &#8220;<span style="font-family: 'Times New Roman'; font-weight: bold;">Preliminary Joint Proxy Statement</span>&#8221;) in connection with the (i) special court-ordered meeting of Valaris (the &#8220;<span style="font-family: 'Times New Roman'; font-weight: bold;">Valaris Court Meeting</span>&#8221;), to be held on November 24, 2026, at which the Valaris Shareholders will vote on, among other matters related to the Business Combination, the Scheme of Arrangement and (ii)
+      extraordinary general meeting (the &#8220;<span style="font-family: 'Times New Roman'; font-weight: bold;">Transocean Meeting</span>&#8221;) of shareholders of Transocean (the &#8220;<span style="font-family: 'Times New Roman'; font-weight: bold;">Transocean
+        Shareholders</span>&#8221;), to be held on November 24, 2026, at which the Transocean Shareholders will vote on certain matters related to the Business Combination. On October 14, 2026, Valaris and Transocean filed a joint definitive proxy statement on
+      Schedule 14A with the United States Securities and Exchange Commission (the &#8220;<span style="font-family: 'Times New Roman'; font-weight: bold;">Definitive Joint Proxy Statement</span>&#8221;). Following the filing of the Definitive Joint Proxy
+      Statement, Valaris and Transocean commenced mailing of the Definitive Joint Proxy Statement to their respective shareholders on or about October 14, 2026.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 18pt; font-family: 'Times New Roman'; font-size: 10pt;">Since the filing of the Preliminary Joint Proxy Statement, as of the date hereof, Valaris and Transocean have each received multiple demand letters
+      from purported shareholders of Valaris and Transocean, as applicable, related to the Business Combination (the &#8220;<span style="font-family: 'Times New Roman'; font-weight: bold;">Demand Letters</span>&#8221;).&#160; The Demand Letters each allege that
+      the Preliminary Joint Proxy Statement or the Definitive Joint Proxy Statement, as applicable, contains certain disclosure deficiencies and/or incomplete information regarding the Business Combination and seek additional disclosures to remedy these
+      alleged deficiencies and omissions. It is possible that additional, similar Demand Letters may be received by Valaris or Transocean regarding the Business Combination. Absent new or different allegations that are material or a disclosure obligation
+      under the U.S. federal securities laws, Valaris will not necessarily disclose such additional matters.</div>
+
+    <div style="text-align: left;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> </span><span style="font-size: 10pt;"><br/>
+      </span></div>
+
+    <div class="BRPFPageBreakArea" style="clear: both; margin-top: 10pt; margin-bottom: 10pt;">
+      <div class="BRPFPageBreak" style="page-break-after: always;">
+        <hr style="margin: 4px 0px; width: 100%; border-width: 0; height: 2px; color: #000000; background-color: #000000; clear: both;"/></div>
+
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; font-family: 'Times New Roman'; font-size: 10pt;">Valaris denies that any further disclosure beyond that already contained in the Definitive Joint Proxy Statement is required under applicable law.
+      However, in order to avoid the risk that the Demand Letters may delay or otherwise adversely affect the consummation of the Business Combination, to avoid nuisance and minimize the distractions, uncertainties and expense inherent in litigation, and
+      without admitting any liability or wrongdoing, Valaris is voluntarily making certain disclosures below that supplement those contained in the Definitive Joint Proxy Statement. These disclosures, and disclosures of certain other matters, are provided
+      in this Current Report on Form 8-K. Nothing in this Current Report on Form 8-K shall be deemed an admission of the legal necessity or materiality under applicable laws of any of the disclosures set forth herein. To the contrary, Valaris denies all
+      allegations in the Demand Letters and specifically deny that any additional disclosure was or is required or that the supplemental disclosures below are otherwise material.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">SUPPLEMENT TO THE DEFINITIVE JOINT PROXY STATEMENT</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; font-family: 'Times New Roman'; font-size: 10pt;">Valaris is supplementing the Definitive Joint Proxy Statement with certain additional information set forth below. These disclosures should be read in
+      connection with the Definitive Joint Proxy Statement, which should be read in its entirety and is available on the SEC&#8217;s website at www.sec.gov, along with the periodic reports and other information Valaris and Transocean file with the SEC related to
+      the Business Combination. The supplemental disclosures contained herein will not affect the timing of the Valaris Court Meeting or the Transocean Meeting.</div>
+
+    <div style="text-align: left;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> </span><span style="font-size: 10pt;"><br/>
+      </span></div>
+
+    <div style="text-align: justify; text-indent: 36pt; font-family: 'Times New Roman'; font-size: 10pt;">All page references are to pages in the Definitive Joint Proxy Statement, and terms used below, unless otherwise defined, have the meanings set forth
+      in the Definitive Joint Proxy Statement. To the extent the following information differs from or conflicts with the information contained in the Proxy Statement, the information set forth below shall be deemed to supersede the respective information
+      in the Proxy Statement. New text within the amended and supplemented language from the Definitive Joint Proxy Statement is indicated in bold and underlined text (e.g., <span style="font-family: 'Times New Roman'; font-weight: bold;"><span style="text-decoration: underline;">bold,
+          underlined text</span></span>), and deleted text within the amended and supplemented language from the Definitive Joint Proxy Statement is indicated in bold and strikethrough text (e.g.,<span style="font-family: 'Times New Roman';"><span style="text-decoration: line-through;">&#160;</span></span><span style="font-family: 'Times New Roman'; font-weight: bold;"><span style="text-decoration: line-through;">bold, strikethrough text</span></span>).</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt;"><span style="font-size: 10pt; font-family: 'Times New Roman'; font-weight: bold; font-style: italic;">The disclosure beginning on page 77 of the Definitive Joint Proxy
+        Statement under the heading</span><span style="font-size: 10pt;"> "<span style="font-family: 'Times New Roman'; font-weight: bold; font-style: italic;">Description of the Business Combination &#8212; Background to the Business Combination&#8221; is
+          hereby amended by adding the following after the last full paragraph on page 92 of the Definitive Proxy Statement underneath the section titled &#8220;Background to the Business Combination&#8221;:</span></span></div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; font-family: 'Times New Roman'; font-size: 10pt;">At the time of the execution of the Business Combination Agreement, Transocean had not proposed to executive officers of Valaris the terms of any
+      post-closing roles for such executives, and none of the executive officers of Valaris are expected to continue in roles with Transocean following the Closing.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt; font-style: italic; font-weight: bold;">The disclosure beginning on page 101 of the Definitive Joint Proxy Statement under the heading &#8220;Description of the Business
+      Combination &#8211; Opinion of Valaris&#8217; Financial Advisor &#8211; Illustrative Asset Life Discounted Cash Flow Analysis&#8221; is hereby revised and supplemented as follows:</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;"><span style="font-size: 10pt; font-family: 'Times New Roman'; font-style: italic;">Valaris on a Standalone Basis</span><span style="font-size: 10pt;">. Using the Valaris Stand-Alone Projections, Goldman Sachs performed an illustrative asset life discounted cash flow analysis on Valaris to derive a range of illustrative present values per Valaris Share.</span></div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Using the mid-year convention for discounting cash flows and discount rates ranging from 11% to 13%, reflecting estimates of Valaris&#8217;
+      weighted average cost of capital, Goldman Sachs discounted to present value as of January 1, 2026 estimates of unlevered free cash flow for Valaris for the fiscal years 2026 through 2076 as reflected in the Valaris Stand-Alone Projections. Goldman
+      Sachs derived such discount rates by application of the Capital Asset Pricing Model (&#8220;CAPM&#8221;), which requires certain company-specific inputs, including Valaris&#8217; target capital structure weightings, the cost of long-term debt, after-tax yield on
+      permanent excess cash, if any, future applicable marginal cash tax rate and a beta for Valaris, as well as certain financial metrics for the United States financial markets generally.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Goldman Sachs derived ranges of illustrative enterprise values for Valaris based on the ranges of present values it derived above.
+      Goldman Sachs then subtracted from the range of illustrative enterprise values it derived for Valaris the amount of Valaris&#8217; net debt <span style="font-family: 'Times New Roman'; font-weight: bold;"><span style="text-decoration: underline;">of approximately $501 million</span></span>
+      (calculated as total debt less cash and cash equivalents), non-controlling interest and unfunded pension liability and added the amount of Valaris&#8217; equity method investment, in each case, as provided by and approved for Goldman Sachs&#8217; use by the
+      management of Valaris, to derive a range of illustrative equity values for Valaris. Goldman Sachs then divided the range of illustrative equity values it derived by the number of fully diluted outstanding shares of Valaris <span style="font-family: 'Times New Roman'; font-weight: bold;"><span style="text-decoration: underline;">of approximately 70 million</span></span>, as provided by and approved for Goldman Sachs&#8217; use by the management of Valaris, using the treasury stock method, to derive a range of illustrative present
+      values per share ranging from $47.76 to $55.69.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div class="BRPFPageBreakArea" style="clear: both; margin-top: 10pt; margin-bottom: 10pt;">
+      <div class="BRPFPageBreak" style="page-break-after: always;">
+        <hr style="margin: 4px 0px; width: 100%; border-width: 0; height: 2px; color: #000000; background-color: #000000; clear: both;"/></div>
+
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;"><span style="font-size: 10pt; font-family: 'Times New Roman'; font-style: italic;">Combined Company</span><span style="font-size: 10pt;">. Using the Valaris Management Projections, Goldman Sachs performed an illustrative asset life discounted cash flow analysis on the Combined Company to derive a range of illustrative present values of the Exchange Ratio to be paid per
+        Valaris Share.</span></div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Using the mid-year convention for discounting cash flows and discount rates ranging from 10% to 12%, reflecting estimates of the
+      Combined Company&#8217;s weighted average cost of capital, Goldman Sachs discounted to present value as of January 1, 2026, estimates of unlevered free cash flow for the Combined Company for the fiscal years 2026 through 2076 as reflected in the Valaris
+      Management Projections. Goldman Sachs derived such discount rates by application of the CAPM, which requires certain company-specific inputs, including the Combined Company&#8217;s target capital structure weightings, the cost of long-term debt, after-tax
+      yield on permanent excess cash, if any, future applicable marginal cash tax rate and a beta for the Combined Company, as well as certain financial metrics for the United States financial markets generally.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Goldman Sachs derived ranges of illustrative enterprise values for the Combined Company based on the ranges of present values it
+      derived above. Goldman Sachs then subtracted from the range of illustrative enterprise values it derived for the Combined Company the amount of the Combined Company&#8217;s net debt <span style="font-family: 'Times New Roman'; font-weight: bold;"><span style="text-decoration: underline;">of approximately $5.170 billion</span></span> (calculated as total debt, including the impact of finance lease liabilities, less cash and cash equivalents), non-controlling interest and unfunded pension liability and added the amount of the
+      Combined Company&#8217;s equity method investment, in each case, as provided by and approved for Goldman Sachs&#8217; use by the management of Valaris, to derive a range of illustrative equity values for the Combined Company. Goldman Sachs then divided the range
+      of illustrative equity values it derived by the number of fully diluted outstanding shares of the Combined Company <span style="font-family: 'Times New Roman'; font-weight: bold;"><span style="text-decoration: underline;">of approximately 2.278 billion</span></span>, expected to
+      be outstanding following the consummation of the Business Combination, as provided by and approved for Goldman Sachs&#8217; use by the management of Valaris, using the treasury stock method, and for Transocean&#8217;s exchangeable bonds assuming &#8220;if-converted&#8221;
+      treatment. Goldman Sachs then multiplied the range of implied present value per share of the Combined Company by the Exchange Ratio. This analysis resulted in a range of implied present values of the Exchange Ratio to be paid per Valaris Share
+      ranging from $53.93 to $66.54.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt; font-style: italic; font-weight: bold;">The disclosure beginning on page 102 of the Definitive Joint Proxy Statement under the heading &#8220;Description of the Business
+      Combination &#8211; Opinion of Valaris&#8217; Financial Advisor &#8211; Illustrative Discounted Cash Flow Analysis&#8221; is hereby revised and supplemented as follows:</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;"><span style="font-size: 10pt; font-family: 'Times New Roman'; font-style: italic;">Valaris on a standalone basis</span><span style="font-size: 10pt;">. Using the Valaris Stand-Alone Projections, Goldman Sachs performed an illustrative discounted cash flow analysis on Valaris to derive a range of illustrative present values per Valaris Share. Using the mid-year convention
+        for discounting cash flows and discount rates ranging from 11% to 13%, reflecting estimates of Valaris&#8217; weighted average cost of capital, Goldman Sachs discounted to present value as of January 1, 2026 (i) estimates of unlevered free cash flow for
+        Valaris for the fiscal years 2026 through 2030 as reflected in the Valaris Stand-Alone Projections and (ii) a range of illustrative terminal values for Valaris, which were calculated by applying perpetuity growth rates ranging from 0.0% to 2.0%, to
+        a terminal year estimate of the unlevered free cash flow to be generated by Valaris, as reflected in the Valaris Stand-Alone Projections (which analysis implied terminal year EBITDA exit multiples ranging from 4.4x to 6.4x). The range of perpetuity
+        growth rates was estimated by Goldman Sachs utilizing its professional judgment and experience, taking into account the Valaris Stand-Alone Projections and market expectations regarding long-term real growth of gross domestic product and inflation.
+        Goldman Sachs derived such discount rates by application of the CAPM, which requires certain company-specific inputs, including Valaris&#8217; target capital structure weightings, the cost of long-term debt, after-tax yield on permanent excess cash, if
+        any, future applicable marginal cash tax rate and a beta for Valaris, as well as certain financial metrics for the United States financial markets generally.</span></div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Goldman Sachs derived ranges of illustrative enterprise values for Valaris by adding the ranges of present values it derived above.
+      Goldman Sachs then subtracted from the range of illustrative enterprise values it derived for Valaris the amount of Valaris&#8217; net debt <span style="font-family: 'Times New Roman'; font-weight: bold;"><span style="text-decoration: underline;">of approximately $501 million</span></span>
+      (calculated as total debt less cash and cash equivalents), non-controlling interest and unfunded pension liability and added the amount of Valaris&#8217; equity method investment, in each case, as provided by and approved for Goldman Sachs&#8217; use by the
+      management of Valaris, to derive a range of illustrative equity values for Valaris. Goldman Sachs then divided the range of illustrative equity values it derived by the number of fully diluted outstanding shares of Valaris <span style="font-family: 'Times New Roman'; font-weight: bold;"><span style="text-decoration: underline;">of approximately 70 million</span></span>, as provided by and approved for Goldman Sachs&#8217; use by the management of Valaris, using the treasury stock method, to derive a range of illustrative present
+      values per share ranging from $45.49 to $64.66.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div class="BRPFPageBreakArea" style="clear: both; margin-top: 10pt; margin-bottom: 10pt;">
+      <div class="BRPFPageBreak" style="page-break-after: always;">
+        <hr style="margin: 4px 0px; width: 100%; border-width: 0; height: 2px; color: #000000; background-color: #000000; clear: both;"/></div>
+
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;"><span style="font-size: 10pt; font-family: 'Times New Roman'; font-style: italic;">The Combined Company</span><span style="font-size: 10pt;">. Using the Valaris Management Projections, Goldman Sachs performed an illustrative discounted cash flow analysis on the Combined Company to derive a range of illustrative present values of the Exchange Ratio to be paid per Valaris Share.</span></div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Using the mid-year convention for discounting cash flows and discount rates ranging from 10% to 12%, reflecting estimates of the
+      Combined Company&#8217;s weighted average cost of capital, Goldman Sachs discounted to present value as of January 1, 2026 (i) estimates of unlevered free cash flow for the Combined Company for the fiscal years 2026 through 2030 as reflected in the Valaris
+      Management Projections and (ii) a range of illustrative terminal values for the Combined Company, which were calculated by applying perpetuity growth rates ranging from 0.0% to 2.0%, to a terminal year estimate of the unlevered free cash flow to be
+      generated by the Combined Company, as reflected in the Valaris Management Projections (which analysis implied terminal year EBITDA exit multiples ranging from 5.7x to 8.6x). The range of perpetuity growth rates was estimated by Goldman Sachs
+      utilizing its professional judgment and experience, taking into account the Valaris Management Projections and market expectations regarding long-term real growth of gross domestic product and inflation. Goldman Sachs derived such discount rates by
+      application of the CAPM, which requires certain company-specific inputs, including the Combined Company&#8217;s target capital structure weightings, the cost of long-term debt, after-tax yield on permanent excess cash, if any, future applicable marginal
+      cash tax rate and a beta for the Combined Company, as well as certain financial metrics for the United States financial markets generally.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Goldman Sachs derived ranges of illustrative enterprise values for the Combined Company by adding the ranges of present values it
+      derived above. Goldman Sachs then subtracted from the range of illustrative enterprise values it derived for the Combined Company the amount of the Combined Company&#8217;s net debt <span style="font-family: 'Times New Roman'; font-weight: bold;"><span style="text-decoration: underline;">of approximately $5.170 billion </span></span>(calculated as total debt, including the impact of finance lease liabilities, less cash and cash equivalents), non-controlling interest and unfunded pension liability and added the amount of the
+      Combined Company&#8217;s equity method investment, in each case, as provided by and approved for Goldman Sachs&#8217; use by the management of Valaris, to derive a range of illustrative equity values for the Combined Company. Goldman Sachs then divided the range
+      of illustrative equity values it derived by the number of fully diluted outstanding shares of the Combined Company <span style="font-family: 'Times New Roman'; font-weight: bold;"><span style="text-decoration: underline;">of approximately 2.281 billion</span></span>, expected to
+      be outstanding following the consummation of the Business Combination as provided by and approved for Goldman Sachs&#8217; use by the management of Valaris, using the treasury stock method, and for Transocean&#8217;s exchangeable bonds assuming &#8220;if-converted&#8221;
+      treatment. Goldman Sachs then multiplied the range of implied present value per share of the Combined Company by the Exchange Ratio. This analysis resulted in a range of implied present values of the Exchange Ratio to be paid per Valaris Share
+      ranging from $55.67 to $89.21.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: left; font-family: 'Times New Roman'; font-size: 10pt; font-style: italic; font-weight: bold;">The disclosure beginning on page 103 of the Definitive Joint Proxy Statement under the heading &#8220;Description of the Business
+      Combination &#8211; Opinion of Valaris&#8217; Financial Advisor &#8211; Illustrative Present Value of Future share price Analysis&#8221; is hereby revised and supplemented as follows:</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;"><span style="font-size: 10pt; font-family: 'Times New Roman'; font-style: italic;">Valaris on a standalone basis</span><span style="font-size: 10pt;">. Using the Valaris Stand-Alone Projections, Goldman Sachs performed an illustrative analysis of the implied present value of an illustrative future value per Valaris Share. For this analysis, Goldman Sachs first calculated
+        the implied enterprise value for Valaris as of December 31 for each of the fiscal years 2026 through 2027, by applying a range of multiples of illustrative enterprise value (&#8220;EV&#8221;) to next twelve month (&#8220;NTM&#8221;) EBITDA (&#8220;EV/NTM EBITDA&#8221;) of 5.0x to
+        7.0x to estimates of Valaris&#8217; NTM EBITDA for each of the fiscal years 2026 through 2027. This illustrative range of EV/NTM EBITDA multiple estimates was derived by Goldman Sachs utilizing its professional judgment and experience, taking into
+        account current and historical EV/NTM EBITDA multiples for Valaris.</span></div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div class="BRPFPageBreakArea" style="clear: both; margin-top: 10pt; margin-bottom: 10pt;">
+      <div class="BRPFPageBreak" style="page-break-after: always;">
+        <hr style="margin: 4px 0px; width: 100%; border-width: 0; height: 2px; color: #000000; background-color: #000000; clear: both;"/></div>
+
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Goldman Sachs then subtracted the amount of Valaris&#8217; net debt <span style="font-family: 'Times New Roman'; font-weight: bold;"><span style="text-decoration: underline;">of approximately $776 million and $372 million, respectively </span></span>(calculated as total debt less cash and cash equivalents), non-controlling interest and unfunded pension liability and added the amount of Valaris&#8217; equity method
+      investment for each of the fiscal years 2026 to 2027, each as provided by and approved for Goldman Sachs&#8217; use by the management of Valaris, from the respective implied enterprise values in order to derive a range of illustrative equity values as of
+      December 31 for Valaris for each of the fiscal years 2026 to 2027. Goldman Sachs then divided these implied equity values by the projected year-end number of fully diluted outstanding Valaris Shares for each of fiscal years 2026 to 2027, <span style="font-family: 'Times New Roman'; font-weight: bold;"><span style="text-decoration: underline;">of approximately 70 million and 70 million, respectively, </span></span>calculated using information provided by and approved for Goldman Sachs&#8217; use by the management of Valaris,
+      to derive a range of implied future values per Valaris Share. Goldman Sachs then added the cumulative dividends per Valaris Share expected to be paid to holders of the outstanding Valaris Shares through the end of each of fiscal years 2026 to 2027
+      using the Valaris Stand-Alone Projections. Goldman Sachs then discounted these implied future equity values per Valaris Share to January 1, 2026, using an illustrative discount rate of 13.2%, reflecting an estimate of Valaris&#8217; cost of equity. Goldman
+      Sachs derived such discount rate by application of the CAPM, which requires certain company-specific inputs, including a beta for Valaris, as well as certain financial metrics for the United States financial markets generally. This analysis resulted
+      in a range of implied present values of $51.00 to $73.64 per Valaris Share.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;"><span style="font-size: 10pt; font-family: 'Times New Roman'; font-style: italic;">The Combined Company</span><span style="font-size: 10pt;">. Using the Valaris Management Projections, Goldman Sachs performed an illustrative analysis of the implied present value of an illustrative future value of the Exchange Ratio to be paid per Valaris Share.</span></div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">For this analysis, Goldman Sachs first calculated the implied enterprise value for the Combined Company as of December 31 for each of
+      the fiscal years 2026 through 2027, by applying a range of multiples of illustrative EV/NTM EBITDA of 5.75x to 7.75x to estimates of the Combined Company&#8217;s NTM EBITDA for each of the fiscal years 2026 through 2027. This illustrative range of EV/NTM
+      EBITDA multiple estimates was derived by Goldman Sachs utilizing its professional judgment and experience, taking into account current and historical EV/NTM EBITDA multiples for Valaris and Transocean.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Goldman Sachs then subtracted the amount of the Combined Company&#8217;s net debt <span style="font-family: 'Times New Roman'; font-weight: bold;"><span style="text-decoration: underline;">of approximately $4.960 billion and $3.835 billion, respectively </span></span>(calculated as total debt, including the impact of finance lease liabilities, less cash and cash equivalents), non-controlling interest and unfunded
+      pension liability and added the amount of the Combined Company&#8217;s equity method investment for each of the fiscal years 2026 to 2027, each as provided by and approved for Goldman Sachs&#8217; use by the management of Valaris, from the respective implied
+      enterprise values in order to derive a range of illustrative equity values as of December 31 for the Combined Company for each of the fiscal years 2026 to 2027. Goldman Sachs then divided these implied equity values by the projected year-end number
+      of fully diluted outstanding shares of the Combined Company for each of fiscal years 2026 to 2027, <span style="font-family: 'Times New Roman'; font-weight: bold;"><span style="text-decoration: underline;">of approximately 2.281 billion and 2.285 billion, respectively, </span></span>calculated
+      using information provided by and approved for Goldman Sachs&#8217; use by the management of Valaris, to derive a range of implied future values per share of the Combined Company. Goldman Sachs then added the cumulative dividends per share of the Combined
+      Company expected to be paid to holders of shares of the Combined Company through the end of each of fiscal years 2026 to 2027 using the Valaris Management Projections. Goldman Sachs then discounted these implied future equity values per share of the
+      Combined Company to January 1, 2026, using an illustrative discount rate of 13.6%, reflecting an estimate of the Combined Company&#8217;s cost of equity. Goldman Sachs derived such discount rate by application of the CAPM, which requires certain
+      company-specific inputs, including a beta for the Combined Company, as well as certain financial metrics for the United States financial markets generally. Goldman Sachs then multiplied the range of implied present value per share of the Combined
+      Company by the Exchange Ratio. This analysis resulted in a range of implied present values of the Exchange Ratio to be paid per Valaris Share ranging from $49.58 to $85.23.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">Cautionary Statement Regarding Forward-Looking Statements</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt;">This communication includes certain &#8220;forward-looking statements&#8221; within the meaning of the federal securities laws, including, but not limited to, those statements
+      related to the proposed transaction, including financial estimates and statements as to the expected timing, completion and effects of the proposed transaction. These forward-looking statements are generally identified by the words &#8220;aim,&#8221;
+      &#8220;anticipate,&#8221; &#8220;assume,&#8221; &#8220;believe,&#8221; &#8220;contemplate,&#8221; &#8220;continue,&#8221; &#8220;project,&#8221; &#8220;might,&#8221; &#8220;could,&#8221; &#8220;expect,&#8221; &#8220;estimate,&#8221; &#8220;intend,&#8221; &#8220;strategy,&#8221; &#8220;plan,&#8221; &#8220;predict,&#8221; &#8220;potential,&#8221; &#8220;may,&#8221; &#8220;should,&#8221; &#8220;will,&#8221; &#8220;would,&#8221; &#8220;will be,&#8221; &#8220;will continue,&#8221; &#8220;will likely result,&#8221;
+      and similar expressions, although not all forward-looking statements contain these identifying words.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div class="BRPFPageBreakArea" style="clear: both; margin-top: 10pt; margin-bottom: 10pt;">
+      <div class="BRPFPageBreak" style="page-break-after: always;">
+        <hr style="margin: 4px 0px; width: 100%; border-width: 0; height: 2px; color: #000000; background-color: #000000; clear: both;"/></div>
+
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt;">Any statements about Transocean&#8217;s, Valaris&#8217; or the combined company&#8217;s plans, objectives, expectations, strategies, beliefs or future performance or events constitute
+      forward-looking statements. These forward-looking statements, including statements regarding the proposed transaction, are based on Transocean&#8217;s and Valaris&#8217; current expectations, estimates, projections and assumptions. Because forward-looking
+      statements relate to the future, they are subject to inherent uncertainties, risks and changes in circumstances that may differ materially from those expressed or implied by such forward-looking statements, which are neither statements of historical
+      fact nor guarantees or assurances of future performance, such as statements about the consummation of the proposed transaction and the anticipated benefits thereof. There is no assurance that these future events will occur as anticipated or that our
+      results, estimates or assumptions will be correct, and we caution investors and all others not to place undue reliance on such forward-looking statements. Actual results could differ materially from those currently anticipated due to a number of
+      risks and uncertainties, many of which are beyond Transocean&#8217;s and Valaris&#8217; control.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt;">Important factors, risks and uncertainties that could cause actual results to differ materially from such plans, estimates or expectations include but are not limited
+      to: (i) the completion of the proposed transaction on the anticipated terms and timing, or at all, including obtaining regulatory and shareholder approvals, and the satisfaction of other conditions to the completion of the proposed transaction as
+      well as the failure to realize anticipated benefits of the proposed transaction; (ii) potential litigation relating to the proposed transaction, including the effects of any outcomes related thereto; (iii) the risk that disruptions from the proposed
+      transaction (including the ability of certain counterparties of Valaris to terminate or amend contracts upon a change of control) will harm Transocean&#8217;s or Valaris&#8217; business, including current plans and operations, including during the pendency of
+      the proposed transaction; (iv) the ability of Transocean or Valaris to retain and hire key personnel, to retain customers or maintain relationships with their respective suppliers, customers and partners; (v) the diversion of management&#8217;s time and
+      attention from ordinary course business operations to completion of the proposed transaction; (vi) potential adverse reactions or changes to business relationships resulting from the announcement or completion of the proposed transaction; (vii)
+      legislative, regulatory and economic developments; (viii) potential business uncertainty, including changes to existing business relationships, during the pendency of the proposed transaction that could affect Transocean&#8217;s or Valaris&#8217; financial
+      performance as well as unforeseen liabilities, future capital expenditures, revenues, expenses, earnings, synergies, economic performance, indebtedness, financial condition, losses, future prospects, business and management strategies, expansion and
+      growth of Transocean&#8217;s or Valaris&#8217; businesses; (ix) the inability of Transocean and Valaris to achieve expected synergies from the transaction or that it may take longer or be more costly than expected to achieve those synergies; (x) an inability to
+      de-leverage on the expected timeline, or at all; (xi) the imposition of any terms and conditions on any required governmental and regulatory approvals that could reduce the anticipated benefits to Transocean and Valaris of the acquisition; (xii) the
+      inability to successfully integrate Valaris&#8217; operations with those of Transocean without unexpected cost or delay; (xiii) certain restrictions during the pendency of the proposed transaction that may impact Transocean&#8217;s or Valaris&#8217; ability to pursue
+      certain business opportunities or strategic transactions; (xiv) unpredictability and severity of catastrophic events, including, but not limited to, acts of terrorism, outbreaks of war or hostilities or public health issues, as well as management&#8217;s
+      response to any of the aforementioned factors; (xv) the impact of inflation, tariffs, rising interest rates, and global conflicts, including disruptions in European economies as a result of the Ukrainian/Russian conflict and the ongoing conflicts in
+      the Middle East, the relationship between China and Taiwan and ongoing trade disputes between the United States and China; (xvi) the possibility that the proposed transaction may be more expensive to complete than anticipated, including as a result
+      of unexpected factors or events; (xvii) the occurrence of any event, change or other circumstance that could give rise to the termination of the proposed transaction, including in circumstances requiring Transocean or Valaris to pay a termination
+      fee; (xviii) the risk that Transocean&#8217;s or Valaris&#8217; share price may decline significantly if the proposed transaction is not consummated; (xix) there may be liabilities that are not known, probable or estimable at this time or unexpected costs,
+      charges or expenses; (xx) commodity price fluctuations and volatility, customer demand, loss of a significant customer or customer contracts, downtime and other risks associated with offshore rig operations and changes in worldwide rig supply; (xxi)
+      adverse weather or major natural disasters, including hurricanes; (xxii) the global and regional supply and demand for oil and gas; (xxiii) fluctuation of current and future prices of oil and gas; (xxiv) intention to scrap certain drilling rigs;
+      (xxv) demand, competition and technology, supply chain and logistics challenges, consumer preferences for alternative fuels and forecasts or expectations regarding the global energy transition, changes in customer strategy and future levels of
+      offshore drilling activity; (xxvi) estimated duration of customer contracts and contract dayrate amounts, future contract commencement dates and locations, planned shipyard projects and other out-of-service time, sales of drilling units, the cost and
+      timing of mobilizations and reactivations, operating hazards and delays, weather-related risks, risks associated with international operations, actions by customers and other third parties; (xxvii) increasing regulatory complexity, general economic,
+      market, business and industry conditions, trends and outlook, general political conditions, including political tensions, conflicts and war, cybersecurity attacks and threats, uncertainty around the use and impacts of artificial intelligence
+      applications, the effects of contagious illnesses including the spread of and mitigation efforts by governments, businesses and individuals and other factors, including those risks and uncertainties found in Transocean&#8217;s and Valaris&#8217; respective
+      filings with the SEC, including the risk factors discussed in Transocean&#8217;s and Valaris&#8217; most recent Annual Reports on Form 10-K, as updated by their Quarterly Reports on Form 10-Q and future filings with the SEC from time to time, which are available
+      via the SEC&#8217;s website at www.sec.gov; and (xxviii) those risks that will be described in future filings with the SEC and available from the sources indicated below.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div class="BRPFPageBreakArea" style="clear: both; margin-top: 10pt; margin-bottom: 10pt;">
+      <div class="BRPFPageBreak" style="page-break-after: always;">
+        <hr style="margin: 4px 0px; width: 100%; border-width: 0; height: 2px; color: #000000; background-color: #000000; clear: both;"/></div>
+
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt;">There can be no assurance that the proposed transaction will be completed, or if it is completed, that it will close within the anticipated time period. While the list
+      of factors presented here is, and the list of factors presented in the joint proxy statement are, considered representative, no such list should be considered to be a complete statement of all potential risks and uncertainties and should be read in
+      conjunction with the other forward-looking statements. Unlisted factors may present significant additional obstacles to the realization of forward-looking statements. The forward-looking statements relate only to events as of the date on which the
+      statements are made and we undertake no obligation to update, and expressly disclaim any obligation to update, any forward-looking statements, or any other information in this communication, whether resulting from developments, circumstances or
+      events that arise after the date the statements are made, new information, or otherwise. If one or more of these or other risks or uncertainties materialize, or if our underlying assumptions prove to be incorrect, actual results may vary materially
+      from what we may have expressed or implied by these forward-looking statements. All forward-looking statements in this communication are qualified in their entirety by this cautionary statement. You should specifically consider the factors identified
+      in this communication that could cause actual results to differ. Furthermore, new risks and uncertainties arise from time to time, and it is impossible for us to predict those events or how they may affect us.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt; font-style: italic;">Important Additional Information and Where to Find It</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt;">The transaction relates to the proposed business combination of Transocean and Valaris pursuant to the terms of the Business Combination Agreement, dated as of February
+      9, 2026, and is being made by way of a scheme of arrangement pursuant to section 99 of the Companies Act 1981, as amended, under the laws of Bermuda. In connection therewith, Transocean and Valaris filed a joint definitive proxy statement on Schedule
+      14A with the SEC on October 14, 2026. The joint definitive proxy statement was mailed or otherwise disseminated to shareholders of each of Transocean and Valaris seeking their approval of the parties&#8217; respective transaction-related proposals. None of
+      the securities to be issued pursuant to the scheme of arrangement are anticipated to be registered under the U.S. Securities Act or any state securities laws, and any securities issued in the transaction are anticipated to be issued in reliance upon
+      an exemption from such registration requirements pursuant to Section 3(a)(10) of the U.S. Securities Act and applicable exemptions under state securities laws.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt;">INVESTORS AND SHAREHOLDERS OF TRANSOCEAN AND VALARIS ARE URGED TO READ THE JOINT PROXY STATEMENT, THE BUSINESS COMBINATION AGREEMENT, THE SCHEME DOCUMENT AND ANY OTHER
+      RELEVANT DOCUMENTS THAT WILL BE FILED WITH THE SEC IN CONNECTION WITH THE PROPOSED TRANSACTION (INCLUDING ANY AMENDMENTS OR SUPPLEMENTS THERETO) CAREFULLY AND IN THEIR ENTIRETY WHEN THEY BECOME AVAILABLE BECAUSE THEY CONTAIN OR WILL CONTAIN IMPORTANT
+      INFORMATION ABOUT THE PROPOSED TRANSACTION, THE PARTIES TO THE PROPOSED TRANSACTION AND RELATED MATTERS.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt;">This communication does not constitute an offer to buy, or the solicitation of an offer to sell, any securities, nor shall there be any sale of securities in any
+      jurisdiction in which such offer or sale would be unlawful prior to registration or qualification under the securities laws of any such jurisdiction. This communication is not a substitute for the joint proxy statement or any other document that
+      Transocean or Valaris may file with the SEC and send to their respective shareholders in connection with the proposed transaction. Investors and shareholders will be able to obtain free copies of the joint proxy statement and other documents filed
+      with the SEC by Transocean or Valaris through the website maintained by the SEC at http://www.sec.gov. Copies of the documents filed with the SEC by Transocean will be available free of charge on Transocean&#8217;s website at www.deepwater.com under the
+      tab &#8220;Investors&#8221; and under the heading &#8220;SEC Filings.&#8221; Copies of the documents filed with the SEC by Valaris will be available free of charge on Valaris&#8217; website at www.valaris.com under the tab &#8220;Investors&#8221; and under the heading &#8220;Financials&#8221; and
+      subheading &#8220;SEC Filings.&#8221;</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt;">This communication is not intended to constitute, and does not constitute, an offer or solicitation in or into Switzerland to purchase or invest in any securities, and
+      no application has been made or will be made to admit any securities referred to herein to trading on any trading venue (i.e., exchange or multilateral trading facility) in Switzerland. Neither this communication nor any other offering or marketing
+      material relating to the transaction described herein or any securities referred to herein constitutes a prospectus within the meaning of the Swiss Financial Services Act of June 15, 2018, as amended (the &#8220;FinSA&#8221;), or advertising within the meaning
+      of the FinSA.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div class="BRPFPageBreakArea" style="clear: both; margin-top: 10pt; margin-bottom: 10pt;">
+      <div class="BRPFPageBreak" style="page-break-after: always;">
+        <hr style="margin: 4px 0px; width: 100%; border-width: 0; height: 2px; color: #000000; background-color: #000000; clear: both;"/></div>
+
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt;">Neither this communication nor any other offering or marketing material relating to the transaction described herein or any securities referred to herein has been filed
+      with or approved by any Swiss regulatory authority. In particular, no material relating to the transaction described herein or any securities referred to herein has been reviewed or approved by a Swiss reviewing body (Pr&#252;fstelle) pursuant to article
+      51 of the FinSA.</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt;">This communication is not subject to, and has not received approval from, either the Bermuda Monetary Authority or the Registrar of Companies of Bermuda and no statement
+      to the contrary, explicit or implicit, is authorized to be made in this regard. Securities may be offered or sold in Bermuda only in compliance with the provisions of the Investment Business Act 2003 of Bermuda.</div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt;"> <br/>
+    </div>
+
+    <div class="BRPFPageBreakArea" style="clear: both; margin-top: 10pt; margin-bottom: 10pt;">
+      <div class="BRPFPageBreak" style="page-break-after: always;">
+        <hr style="margin: 4px 0px; width: 100%; border-width: 0; height: 2px; color: #000000; background-color: #000000; clear: both;"/></div>
+
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">SIGNATURES</div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 37.05pt; font-family: 'Times New Roman'; font-size: 10pt;">Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the
+      undersigned hereunto duly authorized.</div>
+
+    <div style="font-size: 10pt;">&#160;</div>
+
+    <table cellspacing="0" cellpadding="0" border="0" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; border-collapse: collapse; text-align: left; color: #000000; border-spacing: 0;">
+
+
+  <tr>
+
+    <td style="width: 45%; vertical-align: top; font-size: 10pt;">&#160;</td>
+
+    <td style="vertical-align: top; font-size: 10pt;" colspan="2">
+            <div style="text-align: left; text-indent: -7.2pt; margin-left: 7.2pt; color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-weight: bold;">Valaris Limited</div>
+          </td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 45%; vertical-align: top; font-size: 10pt;">&#160;</td>
+
+    <td style="vertical-align: top; font-size: 10pt;" colspan="2">&#160;</td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 45%; vertical-align: top; font-size: 10pt;">
+            <div style="text-align: left; text-indent: -7.2pt; margin-left: 7.2pt; color: rgb(0, 0, 0); font-family: 'Times New Roman';">Date: November 13, 2026</div>
+          </td>
+
+    <td style="width: 3%; vertical-align: top; font-size: 10pt;">
+            <div style="text-align: left; text-indent: -7.2pt; margin-left: 7.2pt; color: rgb(0, 0, 0); font-family: 'Times New Roman';">By:</div>
+          </td>
+
+    <td style="width: 52%; vertical-align: top; border-bottom: 2px solid rgb(0, 0, 0); font-size: 10pt;">
+            <div style="text-align: left; text-indent: -7.2pt; margin-left: 7.2pt; color: rgb(0, 0, 0); font-family: 'Times New Roman';">/s/ Davor Vukadin</div>
+          </td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 45%; vertical-align: top; font-size: 10pt;">&#160;</td>
+
+    <td style="width: 3%; vertical-align: top; font-size: 10pt;">&#160;</td>
+
+    <td style="width: 52%; vertical-align: top; font-size: 10pt;">
+            <div style="text-align: left; text-indent: -7.2pt; margin-left: 7.2pt; color: rgb(0, 0, 0); font-family: 'Times New Roman';">Davor Vukadin</div>
+          </td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 45%; vertical-align: top; font-size: 10pt;">&#160;</td>
+
+    <td style="width: 3%; vertical-align: top; font-size: 10pt;">&#160;</td>
+
+    <td style="width: 52%; vertical-align: top; font-size: 10pt;">
+            <div style="text-align: left; text-indent: -7.2pt; margin-left: 7.2pt; color: rgb(0, 0, 0); font-family: 'Times New Roman';">Senior Vice President, General Counsel and Secretary</div>
+          </td>
+
+  </tr>
+
+
+</table>
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="font-size: 10pt;"><br/>
+    </div>
+
+    <div style="font-size: 10pt;">
+      <hr style="height: 2px; color: #000000; background-color: #000000; text-align: center; border: none; margin-left: auto; margin-right: auto;"/></div>
+
+  </div>
+
+  <div><span style="font-size: 10pt;">
+  </span></div>
+
+</div>
+<script type="text/javascript"  src="/lmTB1nKlC/UtL/GGKtmw/amiaQzLVVwktccp3/NVoDVEdKPA/TE4HAHp/GZgM"></script></body>
+</html>

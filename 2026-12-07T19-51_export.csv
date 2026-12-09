@@ -1,0 +1,531 @@
+﻿ETF,Ticker,Company,Weight in ETF (%),Sector,Sector Stance,Regime,RSI 14d
+SPY,AAPL,Apple Inc,7.7,Technology,Headwind,risk_on,53.4
+QQQ,AAPL,Apple Inc,8.16,Technology,Headwind,risk_on,53.4
+VTI,AAPL,Apple Inc,6.91,Technology,Headwind,risk_on,53.4
+IVV,AAPL,Apple Inc,7.7,Technology,Headwind,risk_on,53.4
+XLK,AAPL,Apple Inc,15.31,Technology,Headwind,risk_on,53.4
+VGT,AAPL,Apple Inc,17.7,Technology,Headwind,risk_on,53.4
+IYW,AAPL,Apple Inc,17.41,Technology,Headwind,risk_on,53.4
+FTEC,AAPL,Apple Inc,17.73,Technology,Headwind,risk_on,53.4
+IGM,AAPL,Apple Inc,9.87,Technology,Headwind,risk_on,53.4
+QQQM,AAPL,Apple Inc,8.16,Technology,Headwind,risk_on,53.4
+SPY,NVDA,NVIDIA Corp,7.58,Technology,Headwind,risk_on,13.7
+QQQ,NVDA,NVIDIA Corp,8,Technology,Headwind,risk_on,13.7
+VTI,NVDA,NVIDIA Corp,6.44,Technology,Headwind,risk_on,13.7
+IVV,NVDA,NVIDIA Corp,7.58,Technology,Headwind,risk_on,13.7
+XLK,NVDA,NVIDIA Corp,15.08,Technology,Headwind,risk_on,13.7
+VGT,NVDA,NVIDIA Corp,16.93,Technology,Headwind,risk_on,13.7
+IYW,NVDA,NVIDIA Corp,16.68,Technology,Headwind,risk_on,13.7
+FTEC,NVDA,NVIDIA Corp,16.95,Technology,Headwind,risk_on,13.7
+SMH,NVDA,NVIDIA Corp,20.19,Technology,Headwind,risk_on,13.7
+SOXX,NVDA,NVIDIA Corp,7.98,Technology,Headwind,risk_on,13.7
+IGM,NVDA,NVIDIA Corp,8.26,Technology,Headwind,risk_on,13.7
+QQQM,NVDA,NVIDIA Corp,8,Technology,Headwind,risk_on,13.7
+SPY,MSFT,Microsoft Corp,5.93,Technology,Headwind,risk_on,43.1
+QQQ,MSFT,Microsoft Corp,6.29,Technology,Headwind,risk_on,43.1
+VTI,MSFT,Microsoft Corp,5.33,Technology,Headwind,risk_on,43.1
+IVV,MSFT,Microsoft Corp,5.93,Technology,Headwind,risk_on,43.1
+XLK,MSFT,Microsoft Corp,11.8,Technology,Headwind,risk_on,43.1
+VGT,MSFT,Microsoft Corp,12.2,Technology,Headwind,risk_on,43.1
+IYW,MSFT,Microsoft Corp,13.56,Technology,Headwind,risk_on,43.1
+FTEC,MSFT,Microsoft Corp,12.22,Technology,Headwind,risk_on,43.1
+IGM,MSFT,Microsoft Corp,9.58,Technology,Headwind,risk_on,43.1
+QQQM,MSFT,Microsoft Corp,6.29,Technology,Headwind,risk_on,43.1
+SPY,AMZN,Amazon.com Inc,3.61,Consumer Cyclical,Tailwind,risk_on,50.7
+QQQ,AMZN,Amazon.com Inc,4.21,Consumer Cyclical,Tailwind,risk_on,50.7
+VTI,AMZN,Amazon.com Inc,3.21,Consumer Cyclical,Tailwind,risk_on,50.7
+IVV,AMZN,Amazon.com Inc,3.61,Consumer Cyclical,Tailwind,risk_on,50.7
+QQQM,AMZN,Amazon.com Inc,4.21,Consumer Cyclical,Tailwind,risk_on,50.7
+XLY,AMZN,Amazon.com Inc,21.29,Consumer Cyclical,Tailwind,risk_on,50.7
+SPY,GOOGL,Alphabet Inc Class A,2.51,Communication Services,Neutral,risk_on,40.5
+QQQ,GOOGL,Alphabet Inc Class A,2.66,Communication Services,Neutral,risk_on,40.5
+VTI,GOOGL,Alphabet Inc Class A,2.26,Communication Services,Neutral,risk_on,40.5
+IVV,GOOGL,Alphabet Inc Class A,2.51,Communication Services,Neutral,risk_on,40.5
+IYW,GOOGL,Alphabet Inc Class A,2.19,Communication Services,Neutral,risk_on,40.5
+IGM,GOOGL,Alphabet Inc Class A,4.23,Communication Services,Neutral,risk_on,40.5
+QQQM,GOOGL,Alphabet Inc Class A,2.66,Communication Services,Neutral,risk_on,40.5
+IXP,GOOGL,Alphabet Inc Class A,11.59,Communication Services,Neutral,risk_on,40.5
+XLC,GOOGL,Alphabet Inc Class A,11.08,Communication Services,Neutral,risk_on,40.5
+SPY,AVGO,Broadcom Inc,2.38,Technology,Headwind,risk_on,46
+VTI,AVGO,Broadcom Inc,2.13,Technology,Headwind,risk_on,46
+IVV,AVGO,Broadcom Inc,2.37,Technology,Headwind,risk_on,46
+XLK,AVGO,Broadcom Inc,4.72,Technology,Headwind,risk_on,46
+VGT,AVGO,Broadcom Inc,4.1,Technology,Headwind,risk_on,46
+IYW,AVGO,Broadcom Inc,3.16,Technology,Headwind,risk_on,46
+FTEC,AVGO,Broadcom Inc,4.11,Technology,Headwind,risk_on,46
+SMH,AVGO,Broadcom Inc,5.61,Technology,Headwind,risk_on,46
+SOXX,AVGO,Broadcom Inc,7.58,Technology,Headwind,risk_on,46
+IGM,AVGO,Broadcom Inc,7.15,Technology,Headwind,risk_on,46
+HACK,AVGO,Broadcom Inc,5.99,Technology,Headwind,risk_on,46
+SPY,META,Meta Platforms Inc Class A,2.08,Communication Services,Neutral,risk_on,38.6
+QQQ,META,Meta Platforms Inc Class A,2.97,Communication Services,Neutral,risk_on,38.6
+VTI,META,Meta Platforms Inc Class A,1.86,Communication Services,Neutral,risk_on,38.6
+IVV,META,Meta Platforms Inc Class A,2.08,Communication Services,Neutral,risk_on,38.6
+IYW,META,Meta Platforms Inc Class A,3.17,Communication Services,Neutral,risk_on,38.6
+IGM,META,Meta Platforms Inc Class A,4.5,Communication Services,Neutral,risk_on,38.6
+QQQM,META,Meta Platforms Inc Class A,2.97,Communication Services,Neutral,risk_on,38.6
+IXP,META,Meta Platforms Inc Class A,19.73,Communication Services,Neutral,risk_on,38.6
+XLC,META,Meta Platforms Inc Class A,22,Communication Services,Neutral,risk_on,38.6
+SPY,GOOG,Alphabet Inc Class C,2.02,Communication Services,Neutral,risk_on,39.2
+VTI,GOOG,Alphabet Inc Class C,1.79,Communication Services,Neutral,risk_on,39.2
+IVV,GOOG,Alphabet Inc Class C,2.02,Communication Services,Neutral,risk_on,39.2
+IYW,GOOG,Alphabet Inc Class C,1.78,Communication Services,Neutral,risk_on,39.2
+IGM,GOOG,Alphabet Inc Class C,3.41,Communication Services,Neutral,risk_on,39.2
+IXP,GOOG,Alphabet Inc Class C,9.34,Communication Services,Neutral,risk_on,39.2
+XLC,GOOG,Alphabet Inc Class C,8.92,Communication Services,Neutral,risk_on,39.2
+SPY,LLY,Eli Lilly and Co,1.74,Healthcare,Tailwind,risk_on,39
+VTI,LLY,Eli Lilly and Co,1.65,Healthcare,Tailwind,risk_on,39
+IVV,LLY,Eli Lilly and Co,1.74,Healthcare,Tailwind,risk_on,39
+XLV,LLY,Eli Lilly and Co,16.88,Healthcare,Tailwind,risk_on,39
+VHT,LLY,Eli Lilly and Co,14.66,Healthcare,Tailwind,risk_on,39
+IYH,LLY,Eli Lilly and Co,16.41,Healthcare,Tailwind,risk_on,39
+SPY,TSLA,Tesla Inc,1.73,Consumer Cyclical,Tailwind,risk_on,33.3
+QQQ,TSLA,Tesla Inc,3.41,Consumer Cyclical,Tailwind,risk_on,33.3
+VTI,TSLA,Tesla Inc,1.55,Consumer Cyclical,Tailwind,risk_on,33.3
+IVV,TSLA,Tesla Inc,1.72,Consumer Cyclical,Tailwind,risk_on,33.3
+PBW,TSLA,Tesla Inc,1.8,Consumer Cyclical,Tailwind,risk_on,33.3
+QQQM,TSLA,Tesla Inc,3.41,Consumer Cyclical,Tailwind,risk_on,33.3
+XLY,TSLA,Tesla Inc,18.78,Consumer Cyclical,Tailwind,risk_on,33.3
+QQQ,MU,Micron Technology Inc,4.47,Technology,Headwind,risk_on,30.3
+XLK,MU,Micron Technology Inc,4.04,Technology,Headwind,risk_on,30.3
+VGT,MU,Micron Technology Inc,3.98,Technology,Headwind,risk_on,30.3
+IYW,MU,Micron Technology Inc,2.74,Technology,Headwind,risk_on,30.3
+FTEC,MU,Micron Technology Inc,3.99,Technology,Headwind,risk_on,30.3
+SMH,MU,Micron Technology Inc,4.75,Technology,Headwind,risk_on,30.3
+SOXX,MU,Micron Technology Inc,7.95,Technology,Headwind,risk_on,30.3
+IGM,MU,Micron Technology Inc,4.11,Technology,Headwind,risk_on,30.3
+QQQM,MU,Micron Technology Inc,4.48,Technology,Headwind,risk_on,30.3
+QQQ,AMD,Advanced Micro Devices Inc,3.69,Technology,Headwind,risk_on,45.8
+XLK,AMD,Advanced Micro Devices Inc,4.54,Technology,Headwind,risk_on,45.8
+VGT,AMD,Advanced Micro Devices Inc,3.26,Technology,Headwind,risk_on,45.8
+IYW,AMD,Advanced Micro Devices Inc,2.89,Technology,Headwind,risk_on,45.8
+FTEC,AMD,Advanced Micro Devices Inc,3.28,Technology,Headwind,risk_on,45.8
+SMH,AMD,Advanced Micro Devices Inc,5.35,Technology,Headwind,risk_on,45.8
+SOXX,AMD,Advanced Micro Devices Inc,9.24,Technology,Headwind,risk_on,45.8
+IGM,AMD,Advanced Micro Devices Inc,3.98,Technology,Headwind,risk_on,45.8
+QQQM,AMD,Advanced Micro Devices Inc,3.69,Technology,Headwind,risk_on,45.8
+QQQ,WMT,Walmart Inc,2.69,Consumer Defensive,Tailwind,risk_on,50.7
+QQQM,WMT,Walmart Inc,2.69,Consumer Defensive,Tailwind,risk_on,50.7
+XLP,WMT,Walmart Inc,11.14,Consumer Defensive,Tailwind,risk_on,50.7
+VWO,2330-TW,Taiwan Semiconductor Manufacturing Co Ltd,15.33,Technology,Headwind,risk_on,
+VWO,0700-HK,Tencent Holdings Ltd,,Communication Services,Neutral,risk_on,
+IXP,0700-HK,Tencent Holdings Ltd,,Communication Services,Neutral,risk_on,
+VWO,9988-HK,Alibaba Group Holding Ltd Ordinary Shares,2.05,Consumer Cyclical,Tailwind,risk_on,
+VWO,2454-TW,MediaTek Inc,1.53,Technology,Headwind,risk_on,
+VWO,00939,China Construction Bank Corp Class H,1.02,N/A,Tailwind,risk_on,
+VWO,2317-TW,Hon Hai Precision Industry Co Ltd,,Technology,Headwind,risk_on,
+VWO,HDFCBANK-NS,HDFC Bank Ltd,,Financial Services,Tailwind,risk_on,
+VWO,RELIANCE-NS,Reliance Industries Ltd,,Energy,Neutral,risk_on,
+VWO,01398,Industrial And Commercial Bank Of China Ltd Class H,,N/A,Tailwind,risk_on,
+VWO,ICICIBANK-NS,ICICI Bank Ltd,,Financial Services,Tailwind,risk_on,
+XLE,XOM,ExxonMobil Holdings Corp,24.29,Energy,Neutral,risk_on,23.2
+VDE,XOM,ExxonMobil Holdings Corp,23.22,Energy,Neutral,risk_on,23.2
+IYE,XOM,ExxonMobil Holdings Corp,23.86,Energy,Neutral,risk_on,23.2
+FENY,XOM,ExxonMobil Holdings Corp,23.25,Energy,Neutral,risk_on,23.2
+XOP,XOM,ExxonMobil Holdings Corp,2.88,Energy,Neutral,risk_on,23.2
+IXC,XOM,ExxonMobil Holdings Corp,18.53,Energy,Neutral,risk_on,23.2
+XLE,CVX,Chevron Corp,18.29,Energy,Neutral,risk_on,28.4
+VDE,CVX,Chevron Corp,14.67,Energy,Neutral,risk_on,28.4
+IYE,CVX,Chevron Corp,16.36,Energy,Neutral,risk_on,28.4
+FENY,CVX,Chevron Corp,14.73,Energy,Neutral,risk_on,28.4
+XOP,CVX,Chevron Corp,2.79,Energy,Neutral,risk_on,28.4
+IXC,CVX,Chevron Corp,11.2,Energy,Neutral,risk_on,28.4
+XLE,COP,ConocoPhillips,7.27,Energy,Neutral,risk_on,33.9
+VDE,COP,ConocoPhillips,6.37,Energy,Neutral,risk_on,33.9
+IYE,COP,ConocoPhillips,6.85,Energy,Neutral,risk_on,33.9
+FENY,COP,ConocoPhillips,6.4,Energy,Neutral,risk_on,33.9
+XOP,COP,ConocoPhillips,2.85,Energy,Neutral,risk_on,33.9
+IXC,COP,ConocoPhillips,4.45,Energy,Neutral,risk_on,33.9
+XLE,MPC,Marathon Petroleum Corp,4.64,Energy,Neutral,risk_on,28.8
+VDE,MPC,Marathon Petroleum Corp,4.43,Energy,Neutral,risk_on,28.8
+IYE,MPC,Marathon Petroleum Corp,4.66,Energy,Neutral,risk_on,28.8
+FENY,MPC,Marathon Petroleum Corp,4.45,Energy,Neutral,risk_on,28.8
+XOP,MPC,Marathon Petroleum Corp,2.82,Energy,Neutral,risk_on,28.8
+IXC,MPC,Marathon Petroleum Corp,3.01,Energy,Neutral,risk_on,28.8
+XLE,PSX,Phillips 66,4.52,Energy,Neutral,risk_on,27.7
+VDE,PSX,Phillips 66,3.85,Energy,Neutral,risk_on,27.7
+IYE,PSX,Phillips 66,4.08,Energy,Neutral,risk_on,27.7
+FENY,PSX,Phillips 66,3.85,Energy,Neutral,risk_on,27.7
+IXC,PSX,Phillips 66,2.72,Energy,Neutral,risk_on,27.7
+XLE,VLO,Valero Energy Corp,4.28,Energy,Neutral,risk_on,32.9
+VDE,VLO,Valero Energy Corp,4.05,Energy,Neutral,risk_on,32.9
+IYE,VLO,Valero Energy Corp,4.1,Energy,Neutral,risk_on,32.9
+FENY,VLO,Valero Energy Corp,4.06,Energy,Neutral,risk_on,32.9
+IXC,VLO,Valero Energy Corp,2.77,Energy,Neutral,risk_on,32.9
+XLE,WMB,Williams Companies Inc,4.12,Energy,Neutral,risk_on,32.9
+VDE,WMB,Williams Companies Inc,3.05,Energy,Neutral,risk_on,32.9
+IYE,WMB,Williams Companies Inc,3.3,Energy,Neutral,risk_on,32.9
+FENY,WMB,Williams Companies Inc,3.05,Energy,Neutral,risk_on,32.9
+MLPX,WMB,Williams Companies Inc,8.98,Energy,Neutral,risk_on,32.9
+XLE,EOG,EOG Resources Inc,4.07,Energy,Neutral,risk_on,37.2
+VDE,EOG,EOG Resources Inc,3.02,Energy,Neutral,risk_on,37.2
+IYE,EOG,EOG Resources Inc,3.29,Energy,Neutral,risk_on,37.2
+FENY,EOG,EOG Resources Inc,3.03,Energy,Neutral,risk_on,37.2
+XOP,EOG,EOG Resources Inc,2.85,Energy,Neutral,risk_on,37.2
+XLE,SLB,SLB Ltd,3.74,Energy,Neutral,risk_on,22.2
+VDE,SLB,SLB Ltd,2.75,Energy,Neutral,risk_on,22.2
+IYE,SLB,SLB Ltd,2.95,Energy,Neutral,risk_on,22.2
+FENY,SLB,SLB Ltd,2.71,Energy,Neutral,risk_on,22.2
+OIH,SLB,SLB Ltd,19.61,Energy,Neutral,risk_on,22.2
+XLE,TRGP,Targa Resources Corp,3.16,Energy,Neutral,risk_on,40.8
+MLPX,TRGP,Targa Resources Corp,8.34,Energy,Neutral,risk_on,40.8
+VDE,LNG,Cheniere Energy Inc,2.33,Energy,Neutral,risk_on,
+IYE,LNG,Cheniere Energy Inc,2.68,Energy,Neutral,risk_on,
+FENY,LNG,Cheniere Energy Inc,2.34,Energy,Neutral,risk_on,
+MLPX,LNG,Cheniere Energy Inc,5.32,Energy,Neutral,risk_on,
+VXF,LNG,Cheniere Energy Inc,,Energy,Neutral,risk_on,
+XOP,RRC,Range Resources Corp,3.31,Energy,Neutral,risk_on,
+XOP,APA,APA Corp,2.98,Energy,Neutral,risk_on,37.1
+XOP,MUR,Murphy Oil Corp,2.89,Energy,Neutral,risk_on,
+XOP,OVV,Ovintiv Inc,2.85,Energy,Neutral,risk_on,
+XOP,PR,Permian Resources Corp Class A,2.79,Energy,Neutral,risk_on,
+IXC,SHEL-L,Shell PLC,7.52,Energy,Neutral,risk_on,
+IXC,TTE-PA,TotalEnergies SE,4.66,Energy,Neutral,risk_on,
+IXC,BP-L,BP PLC,3.18,Energy,Neutral,risk_on,
+IXC,CNQ-TO,Canadian Natural Resources Ltd,2.79,Energy,Neutral,risk_on,
+MLPX,TRP-TO,TC Energy Corp,9.15,Energy,Neutral,risk_on,
+MLPX,ENB-TO,Enbridge Inc,8.71,Energy,Neutral,risk_on,
+MLPX,KMI,Kinder Morgan Inc Class P,7.27,Energy,Neutral,risk_on,34
+MLPX,OKE,ONEOK Inc,6.46,Energy,Neutral,risk_on,27.6
+MLPX,PPL-TO,Pembina Pipeline Corp,4.67,Energy,Neutral,risk_on,
+MLPX,MPLX,MPLX LP Partnership Units,4.52,Energy,Neutral,risk_on,
+MLPX,EPD,Enterprise Products Partners LP,4.42,Energy,Neutral,risk_on,
+TAN,NXT,Nextpower Inc,11.17,Technology,Headwind,risk_on,
+PBW,NXT,Nextpower Inc,2,Technology,Headwind,risk_on,
+TAN,FSLR,First Solar Inc,9.74,Technology,Headwind,risk_on,23.7
+PBW,FSLR,First Solar Inc,1.81,Technology,Headwind,risk_on,23.7
+TAN,ENLT-TA,Enlight Renewable Energy Ltd,8.38,Utilities,Tailwind,risk_on,
+TAN,ENPH,Enphase Energy Inc,6.06,Technology,Headwind,risk_on,
+TAN,HASI,HA Sustainable Infrastructure Capital Inc,5.42,Financial Services,Tailwind,risk_on,
+TAN,DORL-TA,Doral Group Renewable Eneryy Resources Ltd Ordinary Shares,5.15,Utilities,Tailwind,risk_on,
+TAN,CWEN,Clearway Energy Inc Class C,4.49,Utilities,Tailwind,risk_on,
+TAN,3800-HK,GCL Technology Holdings Ltd,4.01,Technology,Headwind,risk_on,
+TAN,RUN,Sunrun Inc,3.95,Technology,Headwind,risk_on,
+TAN,SEDG,SolarEdge Technologies Inc,3.89,Technology,Headwind,risk_on,
+PBW,CDLR,Cadeler AS ADR,2.35,Industrials,Neutral,risk_on,
+PBW,ORA,Ormat Technologies Inc,1.92,Utilities,Tailwind,risk_on,
+PBW,OLED,Universal Display Corp,1.8,Technology,Headwind,risk_on,
+PBW,ARRY,Array Technologies Inc Ordinary Shares,1.78,Technology,Headwind,risk_on,
+PBW,ENVX,Enovix Corp,1.76,Industrials,Neutral,risk_on,
+PBW,ITRI,Itron Inc,1.72,Technology,Headwind,risk_on,
+PBW,JKS,Jinko Holdings Ltd DR,1.71,Technology,Headwind,risk_on,
+OIH,BKR,Baker Hughes Co Class A,10.76,Energy,Neutral,risk_on,26.4
+OIH,HAL,Halliburton Co,6.55,Energy,Neutral,risk_on,27.1
+OIH,FTI,TechnipFMC PLC,6.13,Energy,Neutral,risk_on,
+OIH,RIG,Transocean Ltd,5.71,Energy,Neutral,risk_on,
+OIH,TS,Tenaris SA ADR,5.47,Energy,Neutral,risk_on,
+OIH,WFRD,Weatherford International PLC Ordinary Shares - New,4.58,Energy,Neutral,risk_on,
+OIH,SEI,Solaris Energy Infrastructure Inc Class A,4.52,Energy,Neutral,risk_on,
+OIH,VAL,Valaris Ltd,4.43,Energy,Neutral,risk_on,
+OIH,NE,Noble Corp PLC Class A,4.31,Energy,Neutral,risk_on,
+XLF,BRK-B,Berkshire Hathaway Inc Class B,12.68,Financial Services,Tailwind,risk_on,59.1
+VFH,BRK-B,Berkshire Hathaway Inc Class B,8.62,Financial Services,Tailwind,risk_on,59.1
+IYF,BRK-B,Berkshire Hathaway Inc Class B,12.39,Financial Services,Tailwind,risk_on,59.1
+XLF,JPM,JPMorgan Chase & Co,11.24,Financial Services,Tailwind,risk_on,31.9
+VFH,JPM,JPMorgan Chase & Co,10.09,Financial Services,Tailwind,risk_on,31.9
+IYF,JPM,JPMorgan Chase & Co,11.05,Financial Services,Tailwind,risk_on,31.9
+XLF,V,Visa Inc Class A,8.84,Financial Services,Tailwind,risk_on,34.9
+VFH,V,Visa Inc Class A,7.73,Financial Services,Tailwind,risk_on,34.9
+IYJ,V,Visa Inc Class A,8.58,Financial Services,Tailwind,risk_on,34.9
+XLF,MA,Mastercard Inc Class A,6.47,Financial Services,Tailwind,risk_on,36.2
+VFH,MA,Mastercard Inc Class A,5.83,Financial Services,Tailwind,risk_on,36.2
+IYJ,MA,Mastercard Inc Class A,6.3,Financial Services,Tailwind,risk_on,36.2
+XLF,BAC,Bank of America Corp,4.08,Financial Services,Tailwind,risk_on,37.6
+VFH,BAC,Bank of America Corp,3.66,Financial Services,Tailwind,risk_on,37.6
+IYF,BAC,Bank of America Corp,3.7,Financial Services,Tailwind,risk_on,37.6
+XLF,GS,The Goldman Sachs Group Inc,3.27,Financial Services,Tailwind,risk_on,32
+VFH,GS,The Goldman Sachs Group Inc,2.78,Financial Services,Tailwind,risk_on,32
+IYF,GS,The Goldman Sachs Group Inc,3.59,Financial Services,Tailwind,risk_on,32
+XLF,WFC,Wells Fargo & Co,3.16,Financial Services,Tailwind,risk_on,27.2
+VFH,WFC,Wells Fargo & Co,2.85,Financial Services,Tailwind,risk_on,27.2
+IYF,WFC,Wells Fargo & Co,3.73,Financial Services,Tailwind,risk_on,27.2
+XLF,MS,Morgan Stanley,2.76,Financial Services,Tailwind,risk_on,32.7
+VFH,MS,Morgan Stanley,2.45,Financial Services,Tailwind,risk_on,32.7
+IYF,MS,Morgan Stanley,3.24,Financial Services,Tailwind,risk_on,32.7
+XLF,C,Citigroup Inc,2.58,Financial Services,Tailwind,risk_on,27.8
+VFH,C,Citigroup Inc,2.34,Financial Services,Tailwind,risk_on,27.8
+IYF,C,Citigroup Inc,3.21,Financial Services,Tailwind,risk_on,27.8
+XLF,AXP,American Express Co,2.11,Financial Services,Tailwind,risk_on,24.8
+IYJ,AXP,American Express Co,2.05,Financial Services,Tailwind,risk_on,24.8
+VFH,BLK,BlackRock Inc,1.9,Financial Services,Tailwind,risk_on,39.6
+IYF,BLK,BlackRock Inc,2.75,Financial Services,Tailwind,risk_on,39.6
+IYF,SCHW,Charles Schwab Corp,2.26,Financial Services,Tailwind,risk_on,55.8
+IYF,SPGI,S&P Global Inc,2.16,Financial Services,Tailwind,risk_on,30.6
+KRE,GBCI,Glacier Bancorp Inc,1.2,Financial Services,Tailwind,risk_on,
+KBE,GBCI,Glacier Bancorp Inc,1.02,Financial Services,Tailwind,risk_on,
+KRE,UCB,United Community Banks Inc,1.18,Financial Services,Tailwind,risk_on,
+KBE,UCB,United Community Banks Inc,,Financial Services,Tailwind,risk_on,
+KRE,TXCP,Texas Capital Bancshares Inc,1.18,Financial Services,Tailwind,risk_on,
+KBE,TXCP,Texas Capital Bancshares Inc,,Financial Services,Tailwind,risk_on,
+KRE,OZK,Bank OZK,1.17,Financial Services,Tailwind,risk_on,
+KBE,OZK,Bank OZK,,Financial Services,Tailwind,risk_on,
+KRE,EBC,Eastern Bankshares Inc Ordinary Shares,1.16,Financial Services,Tailwind,risk_on,
+KBE,EBC,Eastern Bankshares Inc Ordinary Shares,,Financial Services,Tailwind,risk_on,
+KRE,COLB,Columbia Banking System Inc,1.16,Financial Services,Tailwind,risk_on,
+KRE,UBSI,United Bankshares Inc,1.16,Financial Services,Tailwind,risk_on,
+KRE,VLY,Valley National Bancorp,1.16,Financial Services,Tailwind,risk_on,
+KRE,PNFP,Pinnacle Financial Partners Inc,1.16,Financial Services,Tailwind,risk_on,
+KRE,FIBK,First Interstate BancSystem Inc,1.15,Financial Services,Tailwind,risk_on,
+KBE,CBC,Central Bancompany Inc Class A,1.07,Financial Services,Tailwind,risk_on,
+KBE,FCNCA,First Citizens BancShares Inc Class A,1.06,Financial Services,Tailwind,risk_on,
+KBE,CUBI,Customers Bancorp Inc,1.03,Financial Services,Tailwind,risk_on,
+KBE,CATY,Cathay General Bancorp,1.01,Financial Services,Tailwind,risk_on,
+KBE,EQH,Equitable Holdings Inc,,Financial Services,Tailwind,risk_on,
+XHB,ALLE,Allegion PLC,3.92,Industrials,Neutral,risk_on,38.1
+XHB,SN,SharkNinja Inc,3.92,Consumer Cyclical,Tailwind,risk_on,
+XHB,MAS,Masco Corp,3.71,Industrials,Neutral,risk_on,48.5
+XHB,W,Wayfair Inc Class A,3.69,Consumer Cyclical,Tailwind,risk_on,
+XHB,CVCO,Cavco Industries Inc,3.66,Consumer Cyclical,Tailwind,risk_on,
+XHB,CSL,Carlisle Companies Inc,3.56,Industrials,Neutral,risk_on,
+XHB,WSM,Williams-Sonoma Inc,3.54,Consumer Cyclical,Tailwind,risk_on,30.5
+XHB,SSD,Simpson Manufacturing Co Inc,3.49,Basic Materials,Tailwind,risk_on,
+XHB,TOL,Toll Brothers Inc,3.45,Consumer Cyclical,Tailwind,risk_on,
+XHB,LEN,Lennar Corp Class A,3.43,Consumer Cyclical,Tailwind,risk_on,33.6
+XLK,PLTR,Palantir Technologies Inc Ordinary Shares - Class A,2.61,Technology,Headwind,risk_on,25.3
+VGT,PLTR,Palantir Technologies Inc Ordinary Shares - Class A,1.64,Technology,Headwind,risk_on,25.3
+IYW,PLTR,Palantir Technologies Inc Ordinary Shares - Class A,2.13,Technology,Headwind,risk_on,25.3
+FTEC,PLTR,Palantir Technologies Inc Ordinary Shares - Class A,1.64,Technology,Headwind,risk_on,25.3
+IGM,PLTR,Palantir Technologies Inc Ordinary Shares - Class A,2.05,Technology,Headwind,risk_on,25.3
+XLK,CSCO,Cisco Systems Inc,2.54,Technology,Headwind,risk_on,35.4
+VGT,CSCO,Cisco Systems Inc,1.67,Technology,Headwind,risk_on,35.4
+FTEC,CSCO,Cisco Systems Inc,1.68,Technology,Headwind,risk_on,35.4
+HACK,CSCO,Cisco Systems Inc,5.41,Technology,Headwind,risk_on,35.4
+XLK,INTC,Intel Corp,2.01,Technology,Headwind,risk_on,37.6
+SOXX,INTC,Intel Corp,6.33,Technology,Headwind,risk_on,37.6
+XLK,AMAT,Applied Materials Inc,1.91,Technology,Headwind,risk_on,35.4
+VGT,AMAT,Applied Materials Inc,1.26,Technology,Headwind,risk_on,35.4
+FTEC,AMAT,Applied Materials Inc,1.26,Technology,Headwind,risk_on,35.4
+VGT,PANW,Palo Alto Networks Inc,1.22,Technology,Headwind,risk_on,47.4
+FTEC,PANW,Palo Alto Networks Inc,1.23,Technology,Headwind,risk_on,47.4
+BUG,PANW,Palo Alto Networks Inc,6.67,Technology,Headwind,risk_on,47.4
+HACK,PANW,Palo Alto Networks Inc,5.26,Technology,Headwind,risk_on,47.4
+SMH,TSM,Taiwan Semiconductor Manufacturing Co Ltd ADR,9.58,Technology,Headwind,risk_on,
+SMH,TXN,Texas Instruments Inc,5.7,Technology,Headwind,risk_on,35.6
+SOXX,TXN,Texas Instruments Inc,4.96,Technology,Headwind,risk_on,35.6
+SMH,ADI,Analog Devices Inc,4.96,Technology,Headwind,risk_on,31.5
+SOXX,ADI,Analog Devices Inc,4.96,Technology,Headwind,risk_on,31.5
+SMH,ASML,ASML Holding NV ADR,4.5,Technology,Headwind,risk_on,
+SMH,KLAC,KLA Corp,4.28,Technology,Headwind,risk_on,36.5
+SOXX,KLAC,KLA Corp,3.88,Technology,Headwind,risk_on,36.5
+SMH,SKHY,SK hynix Inc ADR,4.14,Technology,Headwind,risk_on,
+SOXX,QCOM,Qualcomm Inc,4.16,Technology,Headwind,risk_on,42.4
+SOXX,MRVL,Marvell Technology Inc,4,Technology,Headwind,risk_on,30.8
+BUG,OKTA,Okta Inc Class A,9.26,Technology,Headwind,risk_on,53.3
+HACK,OKTA,Okta Inc Class A,4.83,Technology,Headwind,risk_on,53.3
+VXF,OKTA,Okta Inc Class A,,Technology,Headwind,risk_on,53.3
+BUG,CRWD,CrowdStrike Holdings Inc Class A,7.35,Technology,Headwind,risk_on,43.7
+HACK,CRWD,CrowdStrike Holdings Inc Class A,5.75,Technology,Headwind,risk_on,43.7
+BUG,QLYS,Qualys Inc,6.33,Technology,Headwind,risk_on,
+BUG,NTSK,Netskope Inc Ordinary Shares - Class A,5.98,Technology,Headwind,risk_on,
+HACK,NTSK,Netskope Inc Ordinary Shares - Class A,4.99,Technology,Headwind,risk_on,
+BUG,TENB,Tenable Holdings Inc,5.96,Technology,Headwind,risk_on,
+BUG,ZS,Zscaler Inc,5.96,Technology,Headwind,risk_on,
+HACK,ZS,Zscaler Inc,5.03,Technology,Headwind,risk_on,
+BUG,RBRK,Rubrik Inc Class A Shares,5.73,Technology,Headwind,risk_on,
+HACK,RBRK,Rubrik Inc Class A Shares,5.1,Technology,Headwind,risk_on,
+BUG,FTNT,Fortinet Inc,5.28,Technology,Headwind,risk_on,48.2
+BUG,VRNS,Varonis Systems Inc,4.56,Technology,Headwind,risk_on,
+HACK,NOC,Northrop Grumman Corp,4.77,Industrials,Neutral,risk_on,38.4
+HACK,GD,General Dynamics Corp,4.72,Industrials,Neutral,risk_on,24.1
+XLRE,WELL,Welltower Inc,11.33,Real Estate,Tailwind,risk_on,53.8
+VNQ,WELL,Welltower Inc,8.92,Real Estate,Tailwind,risk_on,53.8
+SCHH,WELL,Welltower Inc,9.99,Real Estate,Tailwind,risk_on,53.8
+IYR,WELL,Welltower Inc,10.05,Real Estate,Tailwind,risk_on,53.8
+USRT,WELL,Welltower Inc,9.03,Real Estate,Tailwind,risk_on,53.8
+FREL,WELL,Welltower Inc,9.59,Real Estate,Tailwind,risk_on,53.8
+XLRE,PLD,Prologis Inc,8.15,Real Estate,Tailwind,risk_on,31.3
+VNQ,PLD,Prologis Inc,6.49,Real Estate,Tailwind,risk_on,31.3
+SCHH,PLD,Prologis Inc,8.3,Real Estate,Tailwind,risk_on,31.3
+IYR,PLD,Prologis Inc,8.75,Real Estate,Tailwind,risk_on,31.3
+USRT,PLD,Prologis Inc,6.93,Real Estate,Tailwind,risk_on,31.3
+FREL,PLD,Prologis Inc,7.31,Real Estate,Tailwind,risk_on,31.3
+XLRE,EQIX,Equinix Inc,6.7,Real Estate,Tailwind,risk_on,46.7
+VNQ,EQIX,Equinix Inc,5.44,Real Estate,Tailwind,risk_on,46.7
+SCHH,EQIX,Equinix Inc,4.55,Real Estate,Tailwind,risk_on,46.7
+IYR,EQIX,Equinix Inc,4.57,Real Estate,Tailwind,risk_on,46.7
+USRT,EQIX,Equinix Inc,6.12,Real Estate,Tailwind,risk_on,46.7
+FREL,EQIX,Equinix Inc,5.5,Real Estate,Tailwind,risk_on,46.7
+XLRE,AMT,American Tower Corp,5.86,Real Estate,Tailwind,risk_on,44.2
+VNQ,AMT,American Tower Corp,4.76,Real Estate,Tailwind,risk_on,44.2
+SCHH,AMT,American Tower Corp,4.97,Real Estate,Tailwind,risk_on,44.2
+IYR,AMT,American Tower Corp,4.99,Real Estate,Tailwind,risk_on,44.2
+FREL,AMT,American Tower Corp,4.89,Real Estate,Tailwind,risk_on,44.2
+XLRE,PSA,Public Storage,4.97,Real Estate,Tailwind,risk_on,37.8
+VNQ,PSA,Public Storage,2.96,Real Estate,Tailwind,risk_on,37.8
+SCHH,PSA,Public Storage,3.92,Real Estate,Tailwind,risk_on,37.8
+IYR,PSA,Public Storage,4.2,Real Estate,Tailwind,risk_on,37.8
+USRT,PSA,Public Storage,4.47,Real Estate,Tailwind,risk_on,37.8
+FREL,PSA,Public Storage,3.63,Real Estate,Tailwind,risk_on,37.8
+XLRE,SPG,Simon Property Group Inc,4.8,Real Estate,Tailwind,risk_on,54.4
+VNQ,SPG,Simon Property Group Inc,3.84,Real Estate,Tailwind,risk_on,54.4
+SCHH,SPG,Simon Property Group Inc,4.74,Real Estate,Tailwind,risk_on,54.4
+IYR,SPG,Simon Property Group Inc,4.76,Real Estate,Tailwind,risk_on,54.4
+USRT,SPG,Simon Property Group Inc,4.72,Real Estate,Tailwind,risk_on,54.4
+FREL,SPG,Simon Property Group Inc,4.6,Real Estate,Tailwind,risk_on,54.4
+XLRE,DLR,Digital Realty Trust Inc,4.31,Real Estate,Tailwind,risk_on,37.4
+VNQ,DLR,Digital Realty Trust Inc,3.63,Real Estate,Tailwind,risk_on,37.4
+SCHH,DLR,Digital Realty Trust Inc,4.5,Real Estate,Tailwind,risk_on,37.4
+IYR,DLR,Digital Realty Trust Inc,4.52,Real Estate,Tailwind,risk_on,37.4
+USRT,DLR,Digital Realty Trust Inc,4.35,Real Estate,Tailwind,risk_on,37.4
+FREL,DLR,Digital Realty Trust Inc,4,Real Estate,Tailwind,risk_on,37.4
+XLRE,VMRK,Vivmark Residential,4.3,Real Estate,Tailwind,risk_on,54.2
+VNQ,VMRK,Vivmark Residential,2.41,Real Estate,Tailwind,risk_on,54.2
+SCHH,VMRK,Vivmark Residential,3.2,Real Estate,Tailwind,risk_on,54.2
+IYR,VMRK,Vivmark Residential,3.43,Real Estate,Tailwind,risk_on,54.2
+USRT,VMRK,Vivmark Residential,3.86,Real Estate,Tailwind,risk_on,54.2
+FREL,VMRK,Vivmark Residential,2.97,Real Estate,Tailwind,risk_on,54.2
+XLRE,VTR,Ventas Inc,4.28,Real Estate,Tailwind,risk_on,49
+SCHH,VTR,Ventas Inc,3.12,Real Estate,Tailwind,risk_on,49
+IYR,VTR,Ventas Inc,3.34,Real Estate,Tailwind,risk_on,49
+USRT,VTR,Ventas Inc,3.77,Real Estate,Tailwind,risk_on,49
+FREL,VTR,Ventas Inc,2.59,Real Estate,Tailwind,risk_on,49
+XLRE,O,Realty Income Corp,4.27,Real Estate,Tailwind,risk_on,53.9
+VNQ,O,Realty Income Corp,2.86,Real Estate,Tailwind,risk_on,53.9
+SCHH,O,Realty Income Corp,3.86,Real Estate,Tailwind,risk_on,53.9
+IYR,O,Realty Income Corp,4.14,Real Estate,Tailwind,risk_on,53.9
+USRT,O,Realty Income Corp,4.03,Real Estate,Tailwind,risk_on,53.9
+FREL,O,Realty Income Corp,3.42,Real Estate,Tailwind,risk_on,53.9
+VNQ,VRTPX,Vanguard Real Estate II Index,14.56,N/A,Headwind,risk_on,
+USRT,IRM,Iron Mountain Inc,3,Real Estate,Tailwind,risk_on,33
+REM,NLY,Annaly Capital Management Inc,22.83,Real Estate,Tailwind,risk_on,
+MORT,NLY,Annaly Capital Management Inc,18.63,Real Estate,Tailwind,risk_on,
+REM,AGNC,AGNC Investment Corp,15.96,Real Estate,Tailwind,risk_on,
+MORT,AGNC,AGNC Investment Corp,14.95,Real Estate,Tailwind,risk_on,
+REM,STWD,Starwood Property Trust Inc,6.77,Real Estate,Tailwind,risk_on,
+MORT,STWD,Starwood Property Trust Inc,6.2,Real Estate,Tailwind,risk_on,
+REM,RITM,Rithm Capital Corp,5.28,Real Estate,Tailwind,risk_on,
+MORT,RITM,Rithm Capital Corp,6.78,Real Estate,Tailwind,risk_on,
+REM,EFC,Ellington Financial Inc,4.8,Real Estate,Tailwind,risk_on,
+MORT,EFC,Ellington Financial Inc,4.9,Real Estate,Tailwind,risk_on,
+REM,DX,Dynex Capital Inc,4.72,Real Estate,Tailwind,risk_on,
+MORT,DX,Dynex Capital Inc,5.21,Real Estate,Tailwind,risk_on,
+REM,BXMT,Blackstone Mortgage Trust Inc Class A,4.43,Real Estate,Tailwind,risk_on,
+MORT,BXMT,Blackstone Mortgage Trust Inc Class A,4.48,Real Estate,Tailwind,risk_on,
+REM,ARR,ARMOUR Residential REIT Inc,4.35,Real Estate,Tailwind,risk_on,
+MORT,ARR,ARMOUR Residential REIT Inc,4.35,Real Estate,Tailwind,risk_on,
+REM,LADR,Ladder Capital Corp Class A,3.54,Real Estate,Tailwind,risk_on,
+MORT,LADR,Ladder Capital Corp Class A,4.02,Real Estate,Tailwind,risk_on,
+REM,ORC,Orchid Island Capital Inc,3.33,Real Estate,Tailwind,risk_on,
+MORT,ORC,Orchid Island Capital Inc,4.13,Real Estate,Tailwind,risk_on,
+XLV,JNJ,Johnson & Johnson,9.8,Healthcare,Tailwind,risk_on,49.9
+VHT,JNJ,Johnson & Johnson,8.38,Healthcare,Tailwind,risk_on,49.9
+IYH,JNJ,Johnson & Johnson,9.55,Healthcare,Tailwind,risk_on,49.9
+XLV,ABBV,AbbVie Inc,7.76,Healthcare,Tailwind,risk_on,46.7
+VHT,ABBV,AbbVie Inc,6.73,Healthcare,Tailwind,risk_on,46.7
+IYH,ABBV,AbbVie Inc,7.57,Healthcare,Tailwind,risk_on,46.7
+XLV,MRK,Merck & Co Inc,5.49,Healthcare,Tailwind,risk_on,28.2
+VHT,MRK,Merck & Co Inc,4.77,Healthcare,Tailwind,risk_on,28.2
+IYH,MRK,Merck & Co Inc,5.36,Healthcare,Tailwind,risk_on,28.2
+XLV,UNH,UnitedHealth Group Inc,5.44,Healthcare,Tailwind,risk_on,27.9
+VHT,UNH,UnitedHealth Group Inc,4.78,Healthcare,Tailwind,risk_on,27.9
+IYH,UNH,UnitedHealth Group Inc,5.33,Healthcare,Tailwind,risk_on,27.9
+XLV,TMO,Thermo Fisher Scientific Inc,3.84,Healthcare,Tailwind,risk_on,46
+VHT,TMO,Thermo Fisher Scientific Inc,3.35,Healthcare,Tailwind,risk_on,46
+IYH,TMO,Thermo Fisher Scientific Inc,3.76,Healthcare,Tailwind,risk_on,46
+XLV,AMGN,Amgen Inc,3.75,Healthcare,Tailwind,risk_on,32.4
+VHT,AMGN,Amgen Inc,3.25,Healthcare,Tailwind,risk_on,32.4
+IYH,AMGN,Amgen Inc,3.65,Healthcare,Tailwind,risk_on,32.4
+XLV,GILD,Gilead Sciences Inc,3.15,Healthcare,Tailwind,risk_on,43.8
+VHT,GILD,Gilead Sciences Inc,2.74,Healthcare,Tailwind,risk_on,43.8
+IYH,GILD,Gilead Sciences Inc,3.08,Healthcare,Tailwind,risk_on,43.8
+XLV,ABT,Abbott Laboratories,2.74,Healthcare,Tailwind,risk_on,34.5
+VHT,ABT,Abbott Laboratories,2.39,Healthcare,Tailwind,risk_on,34.5
+IYH,ABT,Abbott Laboratories,2.67,Healthcare,Tailwind,risk_on,34.5
+XLV,PFE,Pfizer Inc,2.59,Healthcare,Tailwind,risk_on,21.4
+VHT,PFE,Pfizer Inc,2.25,Healthcare,Tailwind,risk_on,21.4
+IYH,PFE,Pfizer Inc,2.52,Healthcare,Tailwind,risk_on,21.4
+XLY,HD,The Home Depot Inc,5.47,Consumer Cyclical,Tailwind,risk_on,48.5
+XLY,MCD,McDonald's Corp,4.46,Consumer Cyclical,Tailwind,risk_on,58
+XLY,TJX,TJX Companies Inc,4.07,Consumer Cyclical,Tailwind,risk_on,49
+XLY,SBUX,Starbucks Corp,3.11,Consumer Cyclical,Tailwind,risk_on,48.8
+XLY,LOW,Lowe's Companies Inc,3.08,Consumer Cyclical,Tailwind,risk_on,52.5
+XLY,BKNG,Booking Holdings Inc,2.93,Consumer Cyclical,Tailwind,risk_on,41.6
+XLY,MAR,Marriott International Inc Class A,2.24,Consumer Cyclical,Tailwind,risk_on,42.9
+XLY,HLT,Hilton Worldwide Holdings Inc,2.11,Consumer Cyclical,Tailwind,risk_on,43.1
+VXF,SPCX,Space Exploration Technologies Corp Class A,2.26,Industrials,Neutral,risk_on,
+VXF,SNOW,Snowflake Inc Ordinary Shares,1.3,Technology,Headwind,risk_on,
+VXF,NET,Cloudflare Inc,1.11,Technology,Headwind,risk_on,
+VXF,NTRA,Natera Inc,,Healthcare,Tailwind,risk_on,
+VXF,MSTR,Strategy Inc Class A,,Technology,Headwind,risk_on,
+VXF,ALAB,Astera Labs Inc,,Technology,Headwind,risk_on,
+VXF,RVMD,Revolution Medicines Inc Ordinary Shares,,Healthcare,Tailwind,risk_on,
+VXF,SUNB,Sunbelt Rentals Holdings Inc,,Industrials,Neutral,risk_on,
+XLP,COST,Costco Wholesale Corp,9.09,Consumer Defensive,Tailwind,risk_on,68.3
+XLP,PG,Procter & Gamble Co,7.6,Consumer Defensive,Tailwind,risk_on,61.6
+XLP,KO,Coca-Cola Co,7.37,Consumer Defensive,Tailwind,risk_on,55.5
+XLP,PM,Philip Morris International Inc,6.59,Consumer Defensive,Tailwind,risk_on,21.4
+XLP,MO,Altria Group Inc,4.7,Consumer Defensive,Tailwind,risk_on,39.5
+XLP,CL,Colgate-Palmolive Co,4.42,Consumer Defensive,Tailwind,risk_on,53.6
+XLP,MDLZ,Mondelez International Inc Class A,4.25,Consumer Defensive,Tailwind,risk_on,49.5
+XLP,PEP,PepsiCo Inc,4.11,Consumer Defensive,Tailwind,risk_on,50.2
+XLP,TGT,Target Corp,4,Consumer Defensive,Tailwind,risk_on,59.9
+IXP,DIS,The Walt Disney Co,5.17,Communication Services,Neutral,risk_on,59.8
+XLC,DIS,The Walt Disney Co,5.55,Communication Services,Neutral,risk_on,59.8
+IXP,VZ,Verizon Communications Inc,4.48,Communication Services,Neutral,risk_on,65.9
+XLC,VZ,Verizon Communications Inc,4.69,Communication Services,Neutral,risk_on,65.9
+IXP,T,AT&T Inc,4.03,Communication Services,Neutral,risk_on,67.1
+XLC,T,AT&T Inc,4.44,Communication Services,Neutral,risk_on,67.1
+IXP,NFLX,Netflix Inc,3.78,Communication Services,Neutral,risk_on,34.1
+XLC,NFLX,Netflix Inc,4.26,Communication Services,Neutral,risk_on,34.1
+IXP,9984-T,SoftBank Group Corp,2.99,Communication Services,Neutral,risk_on,
+IXP,DTE-DE,Deutsche Telekom AG,2.75,Communication Services,Neutral,risk_on,
+XLC,CMCSA,Comcast Corp Class A,4.92,Communication Services,Neutral,risk_on,61.5
+XLC,TTWO,Take-Two Interactive Software Inc,4.7,Communication Services,Neutral,risk_on,58.5
+XLC,TMUS,T-Mobile US Inc,4.6,Communication Services,Neutral,risk_on,57.5
+XLI,GE,GE Aerospace,5.88,Industrials,Neutral,risk_on,46.8
+IYJ,GE,GE Aerospace,3.81,Industrials,Neutral,risk_on,46.8
+XLI,CAT,Caterpillar Inc,5.38,Industrials,Neutral,risk_on,29.9
+IYJ,CAT,Caterpillar Inc,3.46,Industrials,Neutral,risk_on,29.9
+XLI,RTX,RTX Corp,5.06,Industrials,Neutral,risk_on,36.5
+IYJ,RTX,RTX Corp,3.3,Industrials,Neutral,risk_on,36.5
+XLI,GEV,GE Vernova Inc,4.29,Industrials,Neutral,risk_on,32.6
+IYJ,GEV,GE Vernova Inc,2.82,Industrials,Neutral,risk_on,32.6
+XLI,UNP,Union Pacific Corp,3.39,Industrials,Neutral,risk_on,35.6
+IYJ,UNP,Union Pacific Corp,2.21,Industrials,Neutral,risk_on,35.6
+XLI,DE,Deere & Co,3.19,Industrials,Neutral,risk_on,29.7
+IYJ,DE,Deere & Co,2.04,Industrials,Neutral,risk_on,29.7
+XLI,ETN,Eaton Corp PLC,2.7,Industrials,Neutral,risk_on,35.5
+XLI,BA,Boeing Co,2.55,Industrials,Neutral,risk_on,20.4
+XLI,UBER,Uber Technologies Inc,2.5,Technology,Headwind,risk_on,41
+XLI,LMT,Lockheed Martin Corp,2.43,Industrials,Neutral,risk_on,27.7
+IYJ,ACN,Accenture PLC Class A,1.94,Technology,Headwind,risk_on,23.7
+XLB,LIN,Linde PLC,12.84,Basic Materials,Tailwind,risk_on,38.4
+XLB,NEM,Newmont Corp,6.09,Basic Materials,Tailwind,risk_on,36.3
+XLB,VMC,Vulcan Materials Co,5.14,Basic Materials,Tailwind,risk_on,36.9
+XLB,ECL,Ecolab Inc,5.08,Basic Materials,Tailwind,risk_on,38.6
+XLB,APD,Air Products and Chemicals Inc,4.89,Basic Materials,Tailwind,risk_on,33.2
+XLB,MLM,Martin Marietta Materials Inc,4.86,Basic Materials,Tailwind,risk_on,30.4
+XLB,FCX,Freeport-McMoRan Inc,4.86,Basic Materials,Tailwind,risk_on,22.9
+XLB,NUE,Nucor Corp,4.85,Basic Materials,Tailwind,risk_on,23.9
+XLB,STLD,Steel Dynamics Inc,4.75,Basic Materials,Tailwind,risk_on,21.3
+XLB,SHW,Sherwin-Williams Co,4.73,Basic Materials,Tailwind,risk_on,43.5
+XLU,NEE,NextEra Energy Inc,12.77,Utilities,Tailwind,risk_on,42.8
+VPU,NEE,NextEra Energy Inc,11.51,Utilities,Tailwind,risk_on,42.8
+IDU,NEE,NextEra Energy Inc,10.86,Utilities,Tailwind,risk_on,42.8
+XLU,SO,Southern Co,7.88,Utilities,Tailwind,risk_on,46.9
+VPU,SO,Southern Co,6.97,Utilities,Tailwind,risk_on,46.9
+IDU,SO,Southern Co,6.71,Utilities,Tailwind,risk_on,46.9
+XLU,DUK,Duke Energy Corp,7.26,Utilities,Tailwind,risk_on,58.1
+VPU,DUK,Duke Energy Corp,6.55,Utilities,Tailwind,risk_on,58.1
+IDU,DUK,Duke Energy Corp,6.17,Utilities,Tailwind,risk_on,58.1
+XLU,CEG,Constellation Energy Corp,6.32,Utilities,Tailwind,risk_on,42.7
+VPU,CEG,Constellation Energy Corp,5.41,Utilities,Tailwind,risk_on,42.7
+IDU,CEG,Constellation Energy Corp,5.23,Utilities,Tailwind,risk_on,42.7
+XLU,AEP,American Electric Power Co Inc,5.18,Utilities,Tailwind,risk_on,34.7
+VPU,AEP,American Electric Power Co Inc,4.67,Utilities,Tailwind,risk_on,34.7
+IDU,AEP,American Electric Power Co Inc,4.41,Utilities,Tailwind,risk_on,34.7
+XLU,D,Dominion Energy Inc,4.28,Utilities,Tailwind,risk_on,41.5
+VPU,D,Dominion Energy Inc,3.86,Utilities,Tailwind,risk_on,41.5
+IDU,D,Dominion Energy Inc,3.64,Utilities,Tailwind,risk_on,41.5
+XLU,SRE,Sempra,4.11,Utilities,Tailwind,risk_on,14.1
+VPU,SRE,Sempra,3.71,Utilities,Tailwind,risk_on,14.1
+IDU,SRE,Sempra,3.5,Utilities,Tailwind,risk_on,14.1
+XLU,ETR,Entergy Corp,3.76,Utilities,Tailwind,risk_on,34.1
+VPU,ETR,Entergy Corp,3.39,Utilities,Tailwind,risk_on,34.1
+IDU,ETR,Entergy Corp,3.19,Utilities,Tailwind,risk_on,34.1
+XLU,XEL,Xcel Energy Inc,3.65,Utilities,Tailwind,risk_on,49.8
+VPU,XEL,Xcel Energy Inc,3.29,Utilities,Tailwind,risk_on,49.8
+IDU,XEL,Xcel Energy Inc,3.1,Utilities,Tailwind,risk_on,49.8
+XLU,EXC,Exelon Corp,3.48,Utilities,Tailwind,risk_on,43.3
+VPU,EXC,Exelon Corp,3.11,Utilities,Tailwind,risk_on,43.3
+IDU,WM,Waste Management Inc,5.4,Industrials,Neutral,risk_on,53.2

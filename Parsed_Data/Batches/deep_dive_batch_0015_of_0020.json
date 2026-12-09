@@ -1,0 +1,372 @@
+{
+  "batch_number": 15,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:40:19.501107+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "Housing Stocks Rally on AI Selloff, but Dot-Com Parallel Fades",
+        "pub_date": "2026-11-30 15:39 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/real-estate/articles/housing-stocks-rally-ai-selloff-153932014.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "labor_housing_indirect"
+        ],
+        "store_keywords": [
+          "housing"
+        ],
+        "matched_topics": [
+          "labor_housing_indirect"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "CRE Daily",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'CRE Daily' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 9,
+        "matched_signal_buckets": 4,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "This story was originally published on CRE Daily . Join 70,000+ commercial real estate professionals getting daily news, market insights, and industry analysis delivered straight to their inbox with the free CRE Daily newsletter . Horton and PulteGroup have gained 15% since early October's selloff began, and Lennar is up 7%, as investors seek asset-backed stocks and lower mortgage-linked yields.",
+      "signal_evidence": {
+        "macro": [
+          "After the dot-com crash, builders rose 130% to 220% from 2000 to 2002, but today's builders trade at 1.8 times book, and the Fed's next move is more likely a hike.",
+          "The Fed slashed rates back then, taking the federal funds rate to 1.25% by late 2002."
+        ],
+        "market": [
+          "Horton and PulteGroup have gained 15% since early October's selloff began, and Lennar is up 7%, as investors seek asset-backed stocks and lower mortgage-linked yields.",
+          "Horton climbed 130% and Lennar 220% while the Nasdaq lost about 70%."
+        ],
+        "economy": [
+          "After the dot-com crash, builders rose 130% to 220% from 2000 to 2002, but today's builders trade at 1.8 times book, and the Fed's next move is more likely a hike.",
+          "Apartment REITs trade at an 11% discount to asset value and single-family landlords at 21% to 28%, though a deeper downturn would test even resilient housing."
+        ],
+        "households": [
+          "Horton and PulteGroup have gained 15% since early October's selloff began, and Lennar is up 7%, as investors seek asset-backed stocks and lower mortgage-linked yields.",
+          "Apartment REITs trade at an 11% discount to asset value and single-family landlords at 21% to 28%, though a deeper downturn would test even resilient housing."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 518,
+        "key_figures_and_terms": [
+          "15%",
+          "7%",
+          "130%",
+          "220%",
+          "11%",
+          "21%",
+          "28%",
+          "70%",
+          "1.25%",
+          "$280,000",
+          "$460,000",
+          "9%",
+          "5%",
+          "2%",
+          "$133",
+          "64 bps",
+          "2.5%"
+        ],
+        "opening_and_context": "This story was originally published on CRE Daily . Join 70,000+ commercial real estate professionals getting daily news, market insights, and industry analysis delivered straight to their inbox with the free CRE Daily newsletter .",
+        "core_mechanics_and_details": "Horton and PulteGroup have gained 15% since early October's selloff began, and Lennar is up 7%, as investors seek asset-backed stocks and lower mortgage-linked yields. After the dot-com crash, builders rose 130% to 220% from 2000 to 2002, but today's builders trade at 1.8 times book, and the Fed's next move is more likely a hike. Apartment REITs trade at an 11% discount to asset value and single-family landlords at 21% to 28%, though a deeper downturn would test even resilient housing. Investors fleeing AI shares are piling into housing, but a Wall Street Journal dot-com comparison says the payoff looks smaller than it did 25 years ago. Since early October, D.R.",
+        "implications_and_risks": "Horton and PulteGroup have each gained 15%, and Lennar 7%, columnist Carol Ryan writes. After the dot-com bust, money rotated toward businesses with real assets and steady cash flow. From January 2000 through 2002, D.R. Horton climbed 130% and Lennar 220% while the Nasdaq lost about 70%.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "San Francisco Rent Surge Triggers Landlord Regulation Fears",
+        "pub_date": "2026-11-30 15:39 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/real-estate/articles/san-francisco-rent-surge-triggers-153924857.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "labor_housing_indirect"
+        ],
+        "store_keywords": [
+          "rent"
+        ],
+        "matched_topics": [
+          "labor_housing_indirect"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "CRE Daily",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'CRE Daily' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 7,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "This story was originally published on CRE Daily . Join 70,000+ commercial real estate professionals getting daily news, market insights, and industry analysis delivered straight to their inbox with the free CRE Daily newsletter . San Francisco's median one-bedroom rent hit $4,430 in October, up 26% year over year per Zumper, and Mayor Daniel Lurie has signed several tenant-protection laws in recent weeks.",
+      "signal_evidence": {
+        "macro": [
+          "Marcus & Millichap's Eymon Binesh told The Real Deal that annual increases are capped at 60% of CPI growth, so owners lose 40% of inflation each year unless a unit turns over."
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "San Francisco's median one-bedroom rent hit $4,430 in October, up 26% year over year per Zumper, and Mayor Daniel Lurie has signed several tenant-protection laws in recent weeks.",
+          "New rules include an eviction threshold tied to one month's fair market rent, $3 million more for tenant counsel and a 25% boost in relocation assistance for units pulled from the market."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 570,
+        "key_figures_and_terms": [
+          "$4,430",
+          "26%",
+          "$3 million",
+          "25%",
+          "$2,977",
+          "$4,832",
+          "60%",
+          "40%",
+          "$2,850",
+          "$850",
+          "8.6%",
+          "72.3%",
+          "8.2%",
+          "$133",
+          "64 bps",
+          "2.5%"
+        ],
+        "opening_and_context": "This story was originally published on CRE Daily . Join 70,000+ commercial real estate professionals getting daily news, market insights, and industry analysis delivered straight to their inbox with the free CRE Daily newsletter .",
+        "core_mechanics_and_details": "San Francisco's median one-bedroom rent hit $4,430 in October, up 26% year over year per Zumper, and Mayor Daniel Lurie has signed several tenant-protection laws in recent weeks. New rules include an eviction threshold tied to one month's fair market rent, $3 million more for tenant counsel and a 25% boost in relocation assistance for units pulled from the market. Landlords say costs and rent control squeeze margins, while small owners are selling and new supply struggles to pencil, so policy risk now sits alongside AI-driven demand. Landlords in San Francisco are cheering and worrying at once: the AI-fueled rent surge is inviting tenant-protection laws that owners tell The Real Deal could cost more than the gains add. Zumper data put October's median one-bedroom at $4,430, up 26% from a year earlier.",
+        "implications_and_risks": "Mayor Daniel Lurie signed an ordinance last month blocking evictions until a tenant owes a full month of fair market rent , whatever they actually pay. Under HUD's county benchmarks the threshold starts at $2,977 for one-bedroom units and tops out at $4,832 for three bedrooms. The city has roughly 250,000 rent-controlled units. Lurie also approved $3 million more for tenant legal counsel and, on Tuesday, a 25% increase in relocation aid when an owner takes a unit off the rental market.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "United Fidelity Becomes Largest US Bank Failure Since 2024",
+        "pub_date": "2026-11-30 15:38 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/real-estate/articles/united-fidelity-becomes-largest-us-153831890.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "sovereign_banking_liquidity_stress"
+        ],
+        "store_keywords": [
+          "bank failure"
+        ],
+        "matched_topics": [
+          "sovereign_banking_liquidity_stress"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "CRE Daily",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'CRE Daily' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 9,
+        "matched_signal_buckets": 3,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "This story was originally published on CRE Daily . Join 70,000+ commercial real estate professionals getting daily news, market insights, and industry analysis delivered straight to their inbox with the free CRE Daily newsletter . Regulators closed Indiana's United Fidelity Bank on Nov.",
+      "signal_evidence": {
+        "macro": [
+          "Regulators flagged trouble years ago: the OCC's consent order in October 2023 cited lending and risk management, and the Fed required a business plan from the parents in June 2024.",
+          "Altus Group noted in the analysis behind our pricing brief that banks raised underwriting standards in every CRE loan category in the Fed's October survey."
+        ],
+        "market": [
+          "Silicon Valley Bank fell to bond losses and a deposit run."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "Its owner, Fidelity Federal Bancorp, belongs to the Pedcor group, which also develops affordable housing ."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 874,
+        "key_figures_and_terms": [
+          "90%",
+          "$1.83 billion",
+          "$2.14 billion",
+          "$2.6 billion",
+          "20 bps",
+          "1.43%",
+          "$5.9 billion",
+          "$2.72 billion",
+          "$3.06 billion",
+          "$6 billion",
+          "51%",
+          "$16.7 million",
+          "80%",
+          "31%",
+          "$667 million",
+          "11%",
+          "$3.1 billion",
+          "$4.5 billion",
+          "1.10%",
+          "0.32%"
+        ],
+        "opening_and_context": "This story was originally published on CRE Daily . Join 70,000+ commercial real estate professionals getting daily news, market insights, and industry analysis delivered straight to their inbox with the free CRE Daily newsletter .",
+        "core_mechanics_and_details": "Regulators closed Indiana's United Fidelity Bank on Nov. failure of 2026, with nearly 90% of its loans secured by apartment buildings and a $1.83 billion cost to the FDIC. Nonaccrual apartment loans jumped from almost nothing in June to $2.14 billion by Sept. 30, and First Citizens won the bid with a $2.6 billion asset discount. Excluding United Fidelity, bank multifamily troubled loans rose only 20 bps to 1.43% in Q3, so analyst Jay Parsons argues borrower concentration, not sector weakness, may explain the failure.",
+        "implications_and_risks": "United Fidelity Bank's collapse is a multifamily story: nearly 90% of the Evansville, Indiana, lender's loans were backed by apartments, Fortune reports in a piece carried by Yahoo Finance on its apartment loan concentration . Regulators closed the $5.9 billion bank on Nov. 27, and the FDIC projects a $1.83 billion hit to its deposit insurance fund. Silicon Valley Bank fell to bond losses and a deposit run.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Global Denim’s 2027 Strategy: Nearshoring, Fast Response and Tactile Innovation",
+        "pub_date": "2026-11-30 15:36 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/small-business/articles/global-denim-2027-strategy-nearshoring-153628931.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "international_national_trade"
+        ],
+        "store_keywords": [
+          "nearshoring"
+        ],
+        "matched_topics": [
+          "international_national_trade"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Sourcing Journal",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Sourcing Journal' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 4,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "As apparel brands and retailers recalibrate their sourcing strategies for speed and resilience, denim mills are under pressure to deliver both operational agility and standout product innovation. For Anatt Finkler, creative director at Mexico-based Global Denim , meeting those demands means pairing nearshoring capabilities with fabrics that prioritize hand-feel, texture and authentic vintage character. Here, Finkler discusses shifting buyer priorities, emerging wash and fiber trends and how the company is preparing for a turbulent start to 2027.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "Star Fades International Brings Denim Manufacturing Partners Together",
+          "Anatt Finkler: Brands and retailers want a steady supply chain , fast response, no excess inventory and enough newness to keep consumers engaged."
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 512,
+        "key_figures_and_terms": [],
+        "opening_and_context": "As apparel brands and retailers recalibrate their sourcing strategies for speed and resilience, denim mills are under pressure to deliver both operational agility and standout product innovation. For Anatt Finkler, creative director at Mexico-based Global Denim , meeting those demands means pairing nearshoring capabilities with fabrics that prioritize hand-feel, texture and authentic vintage character.",
+        "core_mechanics_and_details": "Here, Finkler discusses shifting buyer priorities, emerging wash and fiber trends and how the company is preparing for a turbulent start to 2027. Star Fades International Brings Denim Manufacturing Partners Together Jeanerica Sets Sights on Global Retail Expansion Op-Ed: Why European Micro-Brands Are Sampling in Guangdong Again Sourcing Journal: How are brands and retailers shifting their sourcing priorities right now, and how are you adapting your production to meet those needs?",
+        "implications_and_risks": "Anatt Finkler: Brands and retailers want a steady supply chain , fast response, no excess inventory and enough newness to keep consumers engaged. At the same time, they want to be prepared in case something disrupts their supply chains again. Everyone is working toward either a diversified supply chain or a highly reliable one that can withstand any conflict or unexpected situation. Diversification, nearshoring and fast response close to the point of sale remain top priorities.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Aurora Mobile’s MoonFox Data Launches China AI Usage Index Tracking 14 Artificial Intelligence Platforms",
+        "pub_date": "2026-11-30 15:36 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/technology/ai/articles/aurora-mobile-moonfox-data-launches-153608450.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "world_geopolitics"
+        ],
+        "store_keywords": [
+          "china"
+        ],
+        "matched_topics": [
+          "world_geopolitics"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "InvestorsHub",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'InvestorsHub' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 7,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Aurora Mobile (NASDAQ:JG) announced that its data insights and alternative data division, MoonFox Data, has launched the China AI Usage Index, a new data product designed to track artificial intelligence adoption and usage across the Chinese market. The index monitors three segments of the AI market: consumer assistants, office AI applications and model application programming interface (API) traffic. Covering 14 AI model platforms, the index provides monthly readings with daily-level data, allowing users to monitor usage trends across individual products and market categories.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "Aurora Mobile (NASDAQ:JG) announced that its data insights and alternative data division, MoonFox Data, has launched the China AI Usage Index, a new data product designed to track artificial intelligence adoption and usage across the Chinese market."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "The index monitors three segments of the AI market: consumer assistants, office AI applications and model application programming interface (API) traffic.",
+          "\"The consumer numbers come from one vendor, the office numbers from another, and the API numbers from nobody,\" said Joken Liu, Product Director at MoonFox Data."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 443,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Aurora Mobile (NASDAQ:JG) announced that its data insights and alternative data division, MoonFox Data, has launched the China AI Usage Index, a new data product designed to track artificial intelligence adoption and usage across the Chinese market. The index monitors three segments of the AI market: consumer assistants, office AI applications and model application programming interface (API) traffic.",
+        "core_mechanics_and_details": "Covering 14 AI model platforms, the index provides monthly readings with daily-level data, allowing users to monitor usage trends across individual products and market categories. MoonFox Data has developed the index using its own observations rather than relying on usage figures reported directly by AI platform operators. Mobile application and personal computer usage metrics are measured through a first-party device panel covering 500 million devices. API request volumes and output token figures are estimated using network-side observations from a sample of 200 million broadband users. Platform API traffic is identified through host, domain and traffic characteristics, with duplicate observations removed at the device level.",
+        "implications_and_risks": "The methodology also combines mobile and PC users of the same product when calculating total monthly active users (MAU). The China AI Usage Index maps each tracked product to its parent company and, where applicable, its listed security identifier. The data product provides historical readings from the beginning of the series, category-level breakdowns and month-over-month changes for individual AI products. Data is available through API integration, Secure File Transfer Protocol (SFTP) or flat file delivery, with ticker-level mapping intended to support financial market research and analysis.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    }
+  ]
+}

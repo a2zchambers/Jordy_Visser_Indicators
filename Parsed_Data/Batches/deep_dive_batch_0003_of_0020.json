@@ -1,0 +1,368 @@
+{
+  "batch_number": 3,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:39:32.880730+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "Operational Technology Security Market to Reach USD 122.22 Billion by 2034 as Ransomware, IT-OT Convergence and Industry Consolidation Push Industrial Cyber Defense to the Boardroom",
+        "pub_date": "2026-11-30 16:30 UTC",
+        "live_age_days": 0.13,
+        "url": "https://finance.yahoo.com/technology/articles/operational-technology-security-market-reach-163000057.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "cyber_infrastructure_outages"
+        ],
+        "store_keywords": [
+          "cyber",
+          "ransomware"
+        ],
+        "matched_topics": [
+          "cyber_infrastructure_outages",
+          "politics_policy_taxes",
+          "world_geopolitics"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 5,
+        "matched_signal_buckets": 3,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "Press release / wire distribution",
+          "Niche / non-US regional or market-sizing item"
+        ]
+      },
+      "article_summary": "Market Grows at 18.25% CAGR From USD 31.97 Billion in 2026; North America Holds 42% Share, Asia Pacific Grows Fastest and the U.S. Reaches USD 36.62 Billion: Precedence Research Segment, Company and Buyer Intelligence 30, 2026 (GLOBE NEWSWIRE) -- The global operational technology (OT) security market is valued at USD 31.97 billion in 2026, up from USD 27.03 billion in 2025, and is projected to reach USD 122.22 billion by 2034 at a CAGR of 18.25%.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "Cloud-based monitoring across multiple sites."
+        ],
+        "economy": [
+          "Precedence Research today released updated intelligence on the global operational technology security market , covering solutions and services that protect industrial control systems, SCADA, PLCs, safety systems and connected industrial devices across oil and gas, power, water, manufacturing, transp",
+          "Threats to industrial operations are rising and becoming more physical."
+        ],
+        "households": [
+          "Spending grows as industrial firms connect plants to IT networks and the cloud, regulators tighten critical infrastructure rules and attacks reach physical operations.",
+          "Critical infrastructure rules; utility spending"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1557,
+        "key_figures_and_terms": [
+          "18.25%",
+          "42%",
+          "64%",
+          "77%",
+          "59%",
+          "73%",
+          "22%",
+          "18.48%"
+        ],
+        "opening_and_context": "Market Grows at 18.25% CAGR From USD 31.97 Billion in 2026; North America Holds 42% Share, Asia Pacific Grows Fastest and the U.S. Reaches USD 36.62 Billion: Precedence Research Segment, Company and Buyer Intelligence",
+        "core_mechanics_and_details": "30, 2026 (GLOBE NEWSWIRE) -- The global operational technology (OT) security market is valued at USD 31.97 billion in 2026, up from USD 27.03 billion in 2025, and is projected to reach USD 122.22 billion by 2034 at a CAGR of 18.25%. market grows from USD 7.95 billion in 2025 to USD 36.62 billion by 2034. Sources: Expert Interview, Secondary Sources, Precedence Research Database, Precedence Research Analysts and Researcher Precedence Research today released updated intelligence on the global operational technology security market , covering solutions and services that protect industrial control systems, SCADA, PLCs, safety systems and connected industrial devices across oil and gas, power, water, manufacturing, transport and other critical infrastructure. The market is valued at USD 31.97 billion in 2026 and is forecast to reach USD 122.22 billion by 2034, adding USD 90.25 billion in annu",
+        "implications_and_risks": "Threats to industrial operations are rising and becoming more physical. Dragos' 2026 OT Cybersecurity Report found that ransomware groups targeting industrial organizations increased 64% year on year, and that adversaries are moving beyond pre-positioning to mapping control loops and learning how to manipulate physical processes. The vendor landscape is consolidating fast. Mitsubishi Electric completed its USD 1 billion purchase of Nozomi Networks, Armis acquired OTORIO, Dragos bought xIoT specialist Phosphorus, and Accenture announced its acquisition of Dragos.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "VINFAST ANNOUNCES ACQUISITION OF MANUFACTURING FACILITY IN MEXICO FROM MERCEDES-BENZ AND NISSAN",
+        "pub_date": "2026-11-30 16:28 UTC",
+        "live_age_days": 0.13,
+        "url": "https://finance.yahoo.com/small-business/articles/vinfast-announces-acquisition-manufacturing-facility-162800151.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "economic_pci_construction_shipments"
+        ],
+        "store_keywords": [
+          "manufacturing"
+        ],
+        "matched_topics": [
+          "economic_pci_construction_shipments"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "PR Newswire",
+        "credibility_tier": "Medium-Low (Wire)",
+        "credibility_note": "Corporate press release wire; company-authored framing.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 5,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "AGUASCALIENTES, Mexico, Nov. 30, 2026 /PRNewswire/ -- VinFast today announced the acquisition of 100% of the equity interests in Cooperation Manufacturing Plant Aguascalientes, S.A.P.I. (\"COMPAS\"), the entity owning a well-established Mercedes-Benz and Nissan automotive manufacturing facility in Aguascalientes, Mexico.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "VinFast (NASDAQ: VFS), a subsidiary of Vingroup JSC, one of Vietnam's largest conglomerates, is a pure-play electric vehicle (\"EV\") company with the mission of making EVs accessible to everyone."
+        ],
+        "economy": [
+          "30, 2026 /PRNewswire/ -- VinFast today announced the acquisition of 100% of the equity interests in Cooperation Manufacturing Plant Aguascalientes, S.A.P.I.",
+          "(\"COMPAS\"), the entity owning a well-established Mercedes-Benz and Nissan automotive manufacturing facility in Aguascalientes, Mexico."
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 663,
+        "key_figures_and_terms": [
+          "100%",
+          "$370 million"
+        ],
+        "opening_and_context": "AGUASCALIENTES, Mexico, Nov. 30, 2026 /PRNewswire/ -- VinFast today announced the acquisition of 100% of the equity interests in Cooperation Manufacturing Plant Aguascalientes, S.A.P.I.",
+        "core_mechanics_and_details": "(\"COMPAS\"), the entity owning a well-established Mercedes-Benz and Nissan automotive manufacturing facility in Aguascalientes, Mexico. The transaction is intended to support VinFast's business development in Mexico and other Latin American markets. By leveraging an established production platform, VinFast aims to accelerate the development of localized manufacturing capabilities, strengthen its regional supply chain, and better serve customers across Mexico and the broader Latin American markets. and its subsidiary, VinFast Auto México, have entered into a stock purchase agreement with Mercedes-Benz AG and Nissan Mexicana to acquire all outstanding shares in COMPAS for approximately US$370 million, payable at closing and subject to customary purchase price adjustments. The transaction is expected to close in the first quarter of 2027, subject to the satisfaction of agreed closing conditi",
+        "implications_and_risks": "Following the completion of the transaction and the implementation of necessary upgrades and retooling, VinFast expects to commence vehicle production at the facility, serving the Mexican market and other countries in Latin America. VinFast will implement its investment, production organization and facility operations plans in accordance with an appropriate roadmap, taking into account market demand, commercial conditions and relevant regulatory and operational factors. Mexico is one of the largest automotive markets in Latin America and plays an important role in the region's automotive manufacturing and supply chain ecosystem. The acquisition of COMPAS represents an opportunity for VinFast to develop its business in Mexico, building on th",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "His Wife Enters a Nursing Home as Stocks Post Their Best Week in Months, Lifting Their Portfolio to $950,400. Medicaid Lets Him Keep $162,660 at Most, So Every Dollar of the Rally Goes to Her Care First",
+        "pub_date": "2026-11-30 16:26 UTC",
+        "live_age_days": 0.13,
+        "url": "https://finance.yahoo.com/healthcare/articles/wife-enters-nursing-home-stocks-162651565.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "us_currency_fx"
+        ],
+        "store_keywords": [
+          "dollar"
+        ],
+        "matched_topics": [
+          "logistics_shipping_transport",
+          "us_currency_fx"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "24/7 Wall St.",
+        "credibility_tier": "Medium",
+        "credibility_note": "Retail finance/explainer coverage; verify tax/rule specifics directly.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 10,
+        "matched_signal_buckets": 3,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Medicaid caps the at-home spouse's share at $162,660 in 2026, so the portfolio's $50,400 rally adds only to the excess owed toward the wife's care. Medicaid counts assets at the start of institutionalization, but market swings before the application can still raise or cut the spend-down by tens of thousands. Couples can legally shrink the roughly $788,000 excess by paying debts, repairing the home, or buying a Medicaid-compliant annuity, while gifts to children trigger look-back penalties.",
+      "signal_evidence": {
+        "macro": [
+          "His share already sat at that ceiling before the rally, so every dollar of the gain lands on her side of the ledger, where it goes toward her care before Medicaid pays a cent.",
+          "Spending down doesn't have to mean handing over every dollar to the facility."
+        ],
+        "market": [
+          "Medicaid caps the at-home spouse's share at $162,660 in 2026, so the portfolio's $50,400 rally adds only to the excess owed toward the wife's care.",
+          "The same week the wife moves into a nursing home for good, the S&P 500 gains 5.6% in the week ended Nov."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "Americans who work with a financial advisor have saved more than twice as much for retirement, on average.",
+          "When should you claim Social Security?"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1066,
+        "key_figures_and_terms": [
+          "$162,660",
+          "$50,400",
+          "$788,000",
+          "$900,000",
+          "5.6%",
+          "$950,400",
+          "$1.46 million",
+          "$217",
+          "$222",
+          "$32,532",
+          "100%",
+          "50%",
+          "$475,200",
+          "$737,340",
+          "$787,740"
+        ],
+        "opening_and_context": "Medicaid caps the at-home spouse's share at $162,660 in 2026, so the portfolio's $50,400 rally adds only to the excess owed toward the wife's care. Medicaid counts assets at the start of institutionalization, but market swings before the application can still raise or cut the spend-down by tens of thousands.",
+        "core_mechanics_and_details": "Couples can legally shrink the roughly $788,000 excess by paying debts, repairing the home, or buying a Medicaid-compliant annuity, while gifts to children trigger look-back penalties. Americans who work with a financial advisor have saved more than twice as much for retirement, on average. Find out what one could change for you: SmartAsset's free quiz matches you with up to three vetted fiduciary advisors in about five minutes. Picture a hypothetical couple in their late 70s with a $900,000 portfolio. The same week the wife moves into a nursing home for good, the S&P 500 gains 5.6% in the week ended Nov.",
+        "implications_and_risks": "27, 2026, its best week since April 2025, as chip stocks led a Friday rally. Their portfolio climbs $50,400 to $950,400. That looks like a windfall. For the husband, it mostly means a bigger nursing home tab.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Salesforce (CRM) Rose as It Turns AI Momentum into New Bookings",
+        "pub_date": "2026-11-30 16:24 UTC",
+        "live_age_days": 0.14,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-rose-turns-ai-162432642.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "crude oil",
+          "oil"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Insider Monkey",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Insider Monkey' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 4,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Hotchkis & Wiley , an investment management company, released its third-quarter 2026 investor letter for the \"Large Cap Fundamental Value Strategy.\" The letter can be downloaded here . The portfolio returned 3.64% (net) in Q3 2026, outperforming the Russell 1000 Value Index's 2.61% gain. Outperformance was driven by an energy overweight and strong stock selection in enterprise software and industrials, alongside strategic underweights in declining, rate-sensitive sectors like real estate and utilities.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "The portfolio returned 3.64% (net) in Q3 2026, outperforming the Russell 1000 Value Index's 2.61% gain."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 464,
+        "key_figures_and_terms": [
+          "3.64%",
+          "2.61%",
+          "$198.21",
+          "$163.13 billion",
+          "12.37%",
+          "14.87%"
+        ],
+        "opening_and_context": "Hotchkis & Wiley , an investment management company, released its third-quarter 2026 investor letter for the \"Large Cap Fundamental Value Strategy.\" The letter can be downloaded here . The portfolio returned 3.64% (net) in Q3 2026, outperforming the Russell 1000 Value Index's 2.61% gain.",
+        "core_mechanics_and_details": "Outperformance was driven by an energy overweight and strong stock selection in enterprise software and industrials, alongside strategic underweights in declining, rate-sensitive sectors like real estate and utilities. As high-momentum leadership cooled amid rising interest rates and higher oil prices, market dynamics favored value and quality factors. Management remains confident that its portfolio of high-quality, attractively valued, and financially sound businesses is well positioned as market focus returns to fundamentals . Also, check the Strategy's top five holdings to see its best picks in 2026. In its Q3 2026 investor letter, H&W Large Cap Fundamental Value Strategy highlighted Salesforce, Inc.",
+        "implications_and_risks": "(NYSE: CRM ) as a top contributor. (NYSE:CRM) is a cloud computing company that offers Customer Relationship Management (CRM) technology that brings companies and customers together. On November 27, 2026, Salesforce, Inc. (NYSE:CRM) closed at $198.21 per share with a market capitalization of $163.13 billion.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "First Citizens stock jumps after scooping up assets from largest bank failure since 2024",
+        "pub_date": "2026-11-30 16:24 UTC",
+        "live_age_days": 0.14,
+        "url": "https://finance.yahoo.com/markets/article/first-citizens-stock-jumps-after-scooping-up-assets-from-largest-bank-failure-since-2024-162417777.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "sovereign_banking_liquidity_stress"
+        ],
+        "store_keywords": [
+          "bank failure"
+        ],
+        "matched_topics": [
+          "sovereign_banking_liquidity_stress"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Yahoo Finance",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Yahoo Finance' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "First Citizens Bancshares ( FCNCA ) stock rose 3% Monday morning after the regional lender notched its latest deal to acquire assets from a failed bank at a steep discount. Late on Friday, regulators seized Evansville, Ind.-based United Fidelity in the largest US bank failure since April 2024. Raleigh, N.C.-based First Citizens, which acquired substantially all the assets belonging to Silicon Valley Bank in 2023, agreed to acquire roughly $5.9 billion in assets and assumed $4.5 billion in deposits from United Fidelity.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 364,
+        "key_figures_and_terms": [
+          "3%",
+          "$5.9 billion",
+          "$4.5 billion",
+          "$2.6 billion",
+          "44%",
+          "$241 billion",
+          "$110 billion",
+          "$16.5 billion",
+          "$10 billion",
+          "2%",
+          "89%",
+          "$1.83 billion"
+        ],
+        "opening_and_context": "First Citizens Bancshares ( FCNCA ) stock rose 3% Monday morning after the regional lender notched its latest deal to acquire assets from a failed bank at a steep discount. Late on Friday, regulators seized Evansville, Ind.-based United Fidelity in the largest US bank failure since April 2024.",
+        "core_mechanics_and_details": "Raleigh, N.C.-based First Citizens, which acquired substantially all the assets belonging to Silicon Valley Bank in 2023, agreed to acquire roughly $5.9 billion in assets and assumed $4.5 billion in deposits from United Fidelity. The agreement included a $2.6 billion discount on the assets, representing a 44% markdown, according to a First Citizens regulatory filing on Monday . \"We view it as a good deal for shareholders,\" Jefferies analyst David Chiaverini, who covers First Citizens, told clients Monday. Though the deal is relatively small for First Citizens, which is among the nation's 20 largest banks with $241 billion in assets as of the end of September, it extends the regional lender's lucrative streak of acquiring failed banks from the Federal Deposit Insurance Corporation. Read more: What is the FDIC, and how does it work?",
+        "implications_and_risks": "Under CEO Frank Holding Jr., who has served in his role since 2008, First Citizens completed 14 FDIC-led failed bank acquisitions through 2019. In 2023, it had the winning bid in the FDIC's auction for $110 billion in assets belonging to Silicon Valley Bank following its failure. That deal came with a $16.5 billion discount on the FDIC-seized assets, netting First Citizens a $10 billion accounting gain. Jefferies anticipates that the latest acquisition will benefit First Citizens in a similar way, albeit on a much smaller scale.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    }
+  ]
+}

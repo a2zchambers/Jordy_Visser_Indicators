@@ -1,0 +1,387 @@
+{
+  "batch_number": 5,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:39:40.532473+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "3 High-Yield Energy Stocks With the Cash Flow to Keep Raising Dividends",
+        "pub_date": "2026-11-30 16:17 UTC",
+        "live_age_days": 0.14,
+        "url": "https://finance.yahoo.com/energy/articles/3-high-yield-energy-stocks-161717547.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "fed_rates_bonds",
+          "high_yield_credit",
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "high yield",
+          "high-yield",
+          "natural gas",
+          "yield"
+        ],
+        "matched_topics": [
+          "fed_rates_bonds",
+          "high_yield_credit",
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "24/7 Wall St.",
+        "credibility_tier": "Medium",
+        "credibility_note": "Retail finance/explainer coverage; verify tax/rule specifics directly.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 10,
+        "matched_signal_buckets": 4,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "EOG and Phillips 66 pay dividends that consume a sliver of free cash flow, with EOG using about 25% after an 8% raise. Valero hoards $10 billion in cash, the most of the three, and its dividend takes only about 5% of free cash. Refining margins exploded in 2026, but cyclical risk looms as crack spreads moderate and Phillips 66 shares fell 11% in a month.",
+      "signal_evidence": {
+        "macro": [
+          "Their current yields fall below the 6% ultra-high-yield threshold, so the income case rests on well-covered, still-growing payouts.",
+          "EOG Resources ( NYSE:EOG ) has a trailing dividend yield of 2.75%."
+        ],
+        "market": [
+          "The shares trade at about 8 times forward earnings, and the average analyst target is $167.59.",
+          "The stock trades at 8 times trailing earnings and 7 times forward earnings, and the average analyst target is $287.11."
+        ],
+        "economy": [
+          "The shares trade at about 8 times forward earnings, and the average analyst target is $167.59."
+        ],
+        "households": [
+          "This problem is what The Definitive Guide to Retirement Income helps with, and it is free today.",
+          "Energy works best as one piece of an income portfolio for anyone at or near retirement."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1556,
+        "key_figures_and_terms": [
+          "25%",
+          "8%",
+          "$10 billion",
+          "5%",
+          "11%",
+          "$39.24",
+          "$13.14",
+          "6%",
+          "2.75%",
+          "$1.10",
+          "$4.40",
+          "$148.77",
+          "2.96%",
+          "$2.00",
+          "$1.50",
+          "$0.91",
+          "$0.975",
+          "$1.02",
+          "$4.7 billion",
+          "100%"
+        ],
+        "opening_and_context": "EOG and Phillips 66 pay dividends that consume a sliver of free cash flow, with EOG using about 25% after an 8% raise. Valero hoards $10 billion in cash, the most of the three, and its dividend takes only about 5% of free cash.",
+        "core_mechanics_and_details": "Refining margins exploded in 2026, but cyclical risk looms as crack spreads moderate and Phillips 66 shares fell 11% in a month. Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and it is free today. Energy dividends rise and fall with oil and natural gas prices, so the best income names in the sector are the ones that keep the regular check growing in good years and protected in bad ones. 2026 has been a good year: Valero Energy ( NYSE:VLO ) earned a refining margin of $39.24 per barrel in the third quarter, up from $13.14 a year earlier.",
+        "implications_and_risks": "That cash is going into rising dividends and buybacks across the energy sector. Energy works best as one piece of an income portfolio for anyone at or near retirement. The three picks below lead with coverage and balance-sheet strength. Their current yields fall below the 6% ultra-high-yield threshold, so the income case rests on well-covered, still-growing payouts.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "4 Rock-Solid Energy Dividend Stocks Built to Fund Your Retirement",
+        "pub_date": "2026-11-30 16:17 UTC",
+        "live_age_days": 0.14,
+        "url": "https://finance.yahoo.com/energy/articles/4-rock-solid-energy-dividend-161744101.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "crude oil",
+          "oil"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "24/7 Wall St.",
+        "credibility_tier": "Medium",
+        "credibility_note": "Retail finance/explainer coverage; verify tax/rule specifics directly.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 10,
+        "matched_signal_buckets": 4,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Exxon has raised its dividend 44 straight years, and its free cash flow yield tops its dividend yield, so cash covers the payout. Chevron slashed net debt by nearly $8 billion in one quarter while free cash flow yield also exceeds its dividend yield. Enterprise Products Partners yields about 6%, the group's only ultra-high-yield name, and covers its distribution 1.9 times with fee-based pipeline cash flow.",
+      "signal_evidence": {
+        "macro": [
+          "Exxon has raised its dividend 44 straight years, and its free cash flow yield tops its dividend yield, so cash covers the payout.",
+          "Chevron slashed net debt by nearly $8 billion in one quarter while free cash flow yield also exceeds its dividend yield."
+        ],
+        "market": [
+          "Management says it has achieved $16.9 billion in structural cost savings since 2019, and the chief executive said, \"Advantaged investments, technology, and $16.9 billion in structural cost savings since 2019 are expanding our earnings power.\" Adjusted EPS of $4.23 beat the $3.98 consensus.",
+          "Higher prices helped this year's earnings, and the stock has fallen 10.59% over the past month."
+        ],
+        "economy": [
+          "Chevron ( NYSE:CVX ) produces crude oil and natural gas and makes transportation fuels, lubricants and petrochemicals.",
+          "The stock trades at a P/E of 34, so it has less valuation cushion if crude oil falls back toward last year's levels."
+        ],
+        "households": [
+          "This problem is what The Definitive Guide to Retirement Income helps with, and it is free today.",
+          "Together they offer retirement income from wells, refineries, and the pipelines that link them."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1563,
+        "key_figures_and_terms": [
+          "$8 billion",
+          "6%",
+          "2.63%",
+          "$161.70",
+          "$1.07",
+          "$1.03",
+          "$4.28",
+          "$19.1 billion",
+          "$9.4 billion",
+          "$5.1 billion",
+          "3.61%",
+          "$11 billion",
+          "$22.1 billion",
+          "$16.9 billion",
+          "$4.23 b",
+          "$3.98",
+          "$20 billion",
+          "10.59%",
+          "3.07%",
+          "$213.90"
+        ],
+        "opening_and_context": "Exxon has raised its dividend 44 straight years, and its free cash flow yield tops its dividend yield, so cash covers the payout. Chevron slashed net debt by nearly $8 billion in one quarter while free cash flow yield also exceeds its dividend yield.",
+        "core_mechanics_and_details": "Enterprise Products Partners yields about 6%, the group's only ultra-high-yield name, and covers its distribution 1.9 times with fee-based pipeline cash flow. Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and it is free today. Retired people who want energy income without lying awake over oil prices need dividends that hold up when the cycle turns. That means cash coverage, light debt, and a long payout record, with yield ranked last.",
+        "implications_and_risks": "The four names below meet all those measures, and the group's anchor sets the standard: Exxon Mobil ( NYSE:XOM ) has raised its dividend for 44 consecutive years. The list includes two integrated supermajors and two fee-based pipeline operators. Together they offer retirement income from wells, refineries, and the pipelines that link them. Exxon is an integrated energy and chemical company.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Global ACS Self-Climbing System Market Report and Forecast to 2035 | High-Rise Construction, Automation, and APAC Urbanization Drive Market to $1.25 Billion",
+        "pub_date": "2026-11-30 16:16 UTC",
+        "live_age_days": 0.14,
+        "url": "https://finance.yahoo.com/real-estate/articles/global-acs-self-climbing-system-161600849.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "economic_pci_construction_shipments"
+        ],
+        "store_keywords": [
+          "construction"
+        ],
+        "matched_topics": [
+          "economic_pci_construction_shipments",
+          "logistics_shipping_transport",
+          "politics_policy_taxes",
+          "sovereign_banking_liquidity_stress"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 5,
+        "matched_signal_buckets": 4,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "Press release / wire distribution",
+          "Niche / non-US regional or market-sizing item"
+        ]
+      },
+      "article_summary": "Boost ROI with rentals, modular reusable systems, digital monitoring and lifecycle-cost management—reducing crane use, downtime, labor needs and project delays. 30, 2026 (GLOBE NEWSWIRE) -- \"ACS Self-Climbing System Market Report: Trends, Forecast and Competitive Analysis to 2035\" has been added to ResearchAndMarkets.com's offering. The global ACS self-climbing system market is expected to reach an estimated $1.25 billion by 2035, up from $949 million in 2027, representing a CAGR of 4.9% from 2027 to 2035.",
+      "signal_evidence": {
+        "macro": [
+          "China: China's 2025 economic growth target of 5% and the allocation of 1.3 trillion yuan in ultra-long special treasury bonds are supporting major infrastructure and urban renovation projects."
+        ],
+        "market": [
+          "Economic volatility, permitting delays, and project cancellations also make demand difficult to forecast."
+        ],
+        "economy": [
+          "Infrastructure Expansion: Bridges, metro systems, water infrastructure, pylons, and industrial structures create opportunities for climbing systems that reduce on-site crane requirements.",
+          "Companies compete through product quality, manufacturing capacity, R&D investment, technology development, technical support, and value-chain integration."
+        ],
+        "households": [
+          "Lower-carbon Construction: Reusable formwork, reduced crane hours, lower site waste, and measurable energy savings are becoming more important in purchasing decisions and contractor sustainability reporting.",
+          "Infrastructure Investment: Public spending on transportation, urban infrastructure, facilities, bridges, and non-residential construction is expanding the addressable market."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1568,
+        "key_figures_and_terms": [
+          "$1.25 billion",
+          "$949 million",
+          "4.9%",
+          "55%",
+          "$1 trillion",
+          "5%",
+          "$89 billion"
+        ],
+        "opening_and_context": "Boost ROI with rentals, modular reusable systems, digital monitoring and lifecycle-cost management—reducing crane use, downtime, labor needs and project delays. 30, 2026 (GLOBE NEWSWIRE) -- \"ACS Self-Climbing System Market Report: Trends, Forecast and Competitive Analysis to 2035\" has been added to ResearchAndMarkets.com's offering.",
+        "core_mechanics_and_details": "The global ACS self-climbing system market is expected to reach an estimated $1.25 billion by 2035, up from $949 million in 2027, representing a CAGR of 4.9% from 2027 to 2035. Market growth is being driven by increasing demand for high-rise construction, a greater focus on construction efficiency, and growing investment in smart city projects. The outlook for the global ACS self-climbing system market remains positive, with significant opportunities across building and infrastructure applications. By type, hydraulic systems are expected to record higher growth over the forecast period due to increasing demand for reliable climbing solutions. By application, the building segment is expected to experience higher growth, supported by rising demand for high-rise structures.",
+        "implications_and_risks": "By region, APAC is projected to achieve the highest growth over the forecast period due to rapid urbanization and expanding construction activity. Emerging Trends in the ACS Self-Climbing System Market From 2025 through 2027, the market is shifting from equipment-focused procurement toward integrated construction productivity solutions. High-rise development, tighter safety standards, shorter construction schedules, and labor shortages are accelerating adoption.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Canadian Investment Regulatory Organization Trading Halt - FWTC",
+        "pub_date": "2026-11-30 16:14 UTC",
+        "live_age_days": 0.14,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-investment-regulatory-organization-trading-161400727.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "regulatory"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": 0,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "VANCOUVER, British Columbia, Nov. 30, 2026 (GLOBE NEWSWIRE) -- The following issues have been halted by CIRO : Company: Forward Water Technologies Corp.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 153,
+        "key_figures_and_terms": [],
+        "opening_and_context": "VANCOUVER, British Columbia, Nov. 30, 2026 (GLOBE NEWSWIRE) -- The following issues have been halted by CIRO :",
+        "core_mechanics_and_details": "Company: Forward Water Technologies Corp. CIRO can make a decision to impose a temporary suspension (halt) of trading in a security of a publicly-listed company. Trading halts are implemented to ensure a fair and orderly market. CIRO is the national self-regulatory organization which oversees all investment dealers and trading activity on debt and equity marketplaces in Canada. For further information about CIRO's trading halt policy, please see Trading Halts & Timely Disclosure at www.ciro.ca under the Markets tab.",
+        "implications_and_risks": "Please note that CIRO staff cannot provide any information about a specific halt beyond what is contained in this halt notice. For general information about CIRO, contact CIRO's Complaints & Inquiries team by submitting a Secure Form located on our contact page at www.ciro.ca or dialing 1-877-442-4322 (Option 1). For company-related enquiries, please contact the company directly.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Spain’s Election Rally Comes With a Coalition Asterisk",
+        "pub_date": "2026-11-30 16:13 UTC",
+        "live_age_days": 0.14,
+        "url": "https://finance.yahoo.com/economy/policy/articles/spain-election-rally-comes-coalition-161339251.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "election"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Moby",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Moby' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 9,
+        "matched_signal_buckets": 3,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Our analysts just identified a stock with the potential to be the next Nvidia. Tell us how you invest and we'll show you why it's our #1 pick. Spain's IBEX initially outperformed the rest of Europe after Alberto Núñez Feijóo's People's Party won the election and the broader right secured enough seats to form a majority government.",
+      "signal_evidence": {
+        "macro": [
+          "Markets like the prospect of a government able to pass legislation after years of fragile parliamentary arithmetic, but the eventual economic program still depends on what Feijóo agrees with Vox and how much fiscal room Spain actually has.",
+          "The 10-year government yield moved little around 3.8%, suggesting investors were treating the election primarily as an equity and regulatory story rather than a sudden change in sovereign-risk perceptions."
+        ],
+        "market": [
+          "The rally faded as trading progressed, which feels about right.",
+          "Property and defense-related shares also gained, while Spain's bond market remained calm."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "A government with a working majority can pass budgets, tax changes and housing legislation without negotiating every vote through a collection of regional parties.",
+          "Housing supply is badly stretched in Madrid, Barcelona and other fast-growing areas, while construction faces land, permitting and labor bottlenecks that make a headline promise of one million homes much harder to deliver than to announce."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 862,
+        "key_figures_and_terms": [
+          "1%",
+          "3.8%",
+          "2.6%",
+          "100%"
+        ],
+        "opening_and_context": "Our analysts just identified a stock with the potential to be the next Nvidia. Tell us how you invest and we'll show you why it's our #1 pick.",
+        "core_mechanics_and_details": "Spain's IBEX initially outperformed the rest of Europe after Alberto Núñez Feijóo's People's Party won the election and the broader right secured enough seats to form a majority government. Banks were the obvious winners as investors priced in the possibility that the country's windfall levy on lenders could be cut or allowed to expire. The rally faded as trading progressed, which feels about right. Markets like the prospect of a government able to pass legislation after years of fragile parliamentary arithmetic, but the eventual economic program still depends on what Feijóo agrees with Vox and how much fiscal room Spain actually has. The People's Party won 132 seats in the 350-member Congress, while Vox took 52, leaving the two parties comfortably above the threshold needed for a majority if they govern together.",
+        "implications_and_risks": "Prime Minister Pedro Sánchez conceded defeat, ending a period in office that began in 2018, while Feijóo said the result represented a mandate for political change. The IBEX rose more than 1% at the open and at one stage outperformed most major European markets. Santander, BBVA, CaixaBank and other lenders climbed as investors focused on the possibility that a new government could remove or soften the bank windfall tax introduced under Sánchez. Property and defense-related shares also gained, while Spain's bond market remained calm.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    }
+  ]
+}

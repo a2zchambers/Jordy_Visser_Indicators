@@ -1,0 +1,598 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:srt="http://fasb.org/srt/2025" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2020-02-12" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:us-gaap="http://fasb.org/us-gaap/2025" xmlns:dei="http://xbrl.sec.gov/dei/2025" xmlns:country="http://xbrl.sec.gov/country/2025" xmlns:currency="http://xbrl.sec.gov/currency/2025" xmlns:dtr-types="http://www.xbrl.org/dtr/type/2024-01-31" xmlns:utr="http://www.xbrl.org/2009/utr" xmlns:naics="http://xbrl.sec.gov/naics/2025" xmlns:sic="http://xbrl.sec.gov/sic/2025" xmlns:stpr="http://xbrl.sec.gov/stpr/2025" xmlns:exch="http://xbrl.sec.gov/exch/2025" xmlns:cef="http://xbrl.sec.gov/cef/2025" xmlns:cyd="http://xbrl.sec.gov/cyd/2025" xmlns:val="http://valaris.com/20261124" xmlns="http://www.w3.org/1999/xhtml">
+  <head>
+    <title></title>
+    <!-- Licensed to: Broadridge Financial Solutions, Inc.
+         Document created using Broadridge PROfile 26.3.2.5342
+         Copyright 1995 - 2026 Broadridge -->
+    <meta http-equiv="Content-Type" content="text/html"/>
+</head>
+
+<body style="font-family: 'Times New Roman'; font-size: 10pt; text-align: left; color: #000000; background-color: #ffffff;">
+<div id="DSPFiXBRLHidden" style="display: none;"><ix:header><ix:hidden><ix:nonNumeric name="dei:AmendmentFlag" id="Fact_7e01f23db6794d19a2360ef8d518e75e" contextRef="c20261124to20261124" format="ixt:fixed-false">false</ix:nonNumeric><ix:nonNumeric name="dei:EntityCentralIndexKey" id="Fact_dffd73d6064a4dfa990022372b411ce5" contextRef="c20261124to20261124">0000314808</ix:nonNumeric><ix:nonNumeric name="dei:SecurityExchangeName" id="Fact_11e9fa690997421c97e8d59a3c3241f8" contextRef="c20261124to20261124_StatementClassOfStockAxis_WarrantsToPurchaseCommonSharesMember">NYSE</ix:nonNumeric><ix:nonNumeric name="dei:SecurityExchangeName" id="Fact_cbf72b77218f47689d446808911f76d1" contextRef="c20261124to20261124_StatementClassOfStockAxis_CommonStockMember">NYSE</ix:nonNumeric></ix:hidden><ix:references><link:schemaRef xlink:href="val-20261124.xsd" xlink:type="simple"/></ix:references><ix:resources><xbrli:context id="c20261124to20261124"><xbrli:entity><xbrli:identifier scheme="http://www.sec.gov/CIK">0000314808</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2026-11-24</xbrli:startDate><xbrli:endDate>2026-11-24</xbrli:endDate></xbrli:period></xbrli:context><xbrli:context id="c20261124to20261124_StatementClassOfStockAxis_WarrantsToPurchaseCommonSharesMember"><xbrli:entity><xbrli:identifier scheme="http://www.sec.gov/CIK">0000314808</xbrli:identifier><xbrli:segment><xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">val:WarrantsToPurchaseCommonSharesMember</xbrldi:explicitMember></xbrli:segment></xbrli:entity><xbrli:period><xbrli:startDate>2026-11-24</xbrli:startDate><xbrli:endDate>2026-11-24</xbrli:endDate></xbrli:period></xbrli:context><xbrli:context id="c20261124to20261124_StatementClassOfStockAxis_CommonStockMember"><xbrli:entity><xbrli:identifier scheme="http://www.sec.gov/CIK">0000314808</xbrli:identifier><xbrli:segment><xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">us-gaap:CommonStockMember</xbrldi:explicitMember></xbrli:segment></xbrli:entity><xbrli:period><xbrli:startDate>2026-11-24</xbrli:startDate><xbrli:endDate>2026-11-24</xbrli:endDate></xbrli:period></xbrli:context></ix:resources></ix:header></div>
+<div style="line-height: initial;">
+  <div><span style="font-family: 'Times New Roman'; font-size: 10pt;"> </span></div>
+
+  <hr style="border: none; border-bottom: 1px solid black; border-top: 4px solid black; height: 10px; color: #ffffff; background-color: #ffffff; text-align: center; margin-left: auto; margin-right: auto;"/>
+  <div>
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"><a id="textheadtrgt_1"></a><span style="font-size: 14pt;">UNITED STATES</span></div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;">SECURITIES AND EXCHANGE COMMISSION</div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 12pt;"><br/>
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;">WASHINGTON, D.C. 20549</div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;">
+<div><br/></div>
+
+      <hr style="height: 2px; width: 100%; color: #000000; background-color: #000000; text-align: center; border: none; margin-left: auto; margin-right: auto;"/>
+<div><br/></div>
+
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 18pt; font-weight: bold;">FORM <ix:nonNumeric name="dei:DocumentType" id="Fact_a2e52042713c4d82860a0596c0102945" contextRef="c20261124to20261124">8-K</ix:nonNumeric></div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;">
+      <hr style="height: 2px; width: 100%; color: #000000; background-color: #000000; text-align: center; border: none; margin-left: auto; margin-right: auto;"/></div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"> <br/>
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">CURRENT REPORT</div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">Pursuant to Section 13 or 15(d) of the</div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">Securities and Exchange Act of 1934</div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"> <br/>
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt;">&#160;<span style="font-weight: bold;">Date of </span><a id="z_9kR3WTr26646EfKp039"></a><span style="font-weight: bold;">Report</span>&#160;<span style="font-weight: bold;">(</span><a id="z_9kR3WTr266467K2pu"></a><span style="font-weight: bold;">Date of earliest event reported): November 24, 2026 (<ix:nonNumeric name="dei:DocumentPeriodEndDate" id="Fact_0362a0fdd08c4b45927b6bb167ef5f97" contextRef="c20261124to20261124" format="ixt:date-monthname-day-year-en">November 24, 2026</ix:nonNumeric>)</span></div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt;"><span style="font-weight: bold;"> <br/>
+      </span></div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;">
+      <hr style="height: 2px; width: 100%; color: #000000; background-color: #000000; text-align: center; border: none; margin-left: auto; margin-right: auto;"/></div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"> <br/>
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 24pt; font-weight: bold;"><ix:nonNumeric name="dei:EntityRegistrantName" id="Fact_ca292b355e7e4eb493f55568d3e6228a" contextRef="c20261124to20261124">Valaris Limited</ix:nonNumeric><br/>
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">(Exact name of registrant as specified in its charter)</div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"> <br/>
+    </div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;">
+      <hr style="height: 2px; width: 100%; color: #000000; background-color: #000000; text-align: center; border: none; margin-left: auto; margin-right: auto;"/>
+      <div> <br/>
+      </div>
+
+    </div>
+
+    <table cellspacing="0" cellpadding="0" border="0" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; border-collapse: collapse; text-align: left; color: #000000; border-spacing: 0;">
+
+
+  <tr>
+
+    <td style="width: 33%; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0); font-weight: bold;"><ix:nonNumeric name="dei:EntityIncorporationStateCountryCode" id="Fact_e93c8b0281904aa68275b9ccfdd6cf5d" contextRef="c20261124to20261124" format="ixt-sec:edgarprovcountryen">Bermuda</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+    <td style="width: 34%; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0); font-weight: bold;"><ix:nonNumeric name="dei:EntityFileNumber" id="Fact_eac156a5552f48b99f9694fe72309edf" contextRef="c20261124to20261124">001-08097</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+    <td style="width: 33%; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0); font-weight: bold;"><ix:nonNumeric name="dei:EntityTaxIdentificationNumber" id="Fact_1346161f2d0740f98535e8934cf31521" contextRef="c20261124to20261124">98-1589854</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 33%; vertical-align: top;">
+            <div style="text-align: center; color: #000000; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">(State or other jurisdiction of incorporation)</div>
+          </td>
+
+    <td style="width: 34%; vertical-align: top;">
+            <div style="text-align: center; color: #000000; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">(Commission File Number)</div>
+          </td>
+
+    <td style="width: 33%; vertical-align: top;">
+            <div style="text-align: center; color: #000000; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">(I.R.S. Employer Identification No.)</div>
+          </td>
+
+  </tr>
+
+
+</table>
+    <div style="text-align: left;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> <br/>
+      </span></div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"><ix:nonNumeric name="dei:EntityAddressAddressLine1" id="Fact_f3407c39c72541fcbc8bb29fc36d38d8" contextRef="c20261124to20261124">Richmond House, 12 Par-la-Ville Road</ix:nonNumeric><br/>
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"><ix:nonNumeric name="dei:EntityAddressCityOrTown" id="Fact_62bcdb1dc4eb4fefa6873ff0e0411c4d" contextRef="c20261124to20261124">Hamilton</ix:nonNumeric>, <ix:nonNumeric name="dei:EntityAddressCountry" id="Fact_5314740e048341a2936aa3a912bb0122" contextRef="c20261124to20261124" format="ixt-sec:countrynameen">Bermuda</ix:nonNumeric>, <ix:nonNumeric name="dei:EntityAddressPostalZipCode" id="Fact_3fbc24e2afe54f12a4dfc676d5ca7288" contextRef="c20261124to20261124">HM 08</ix:nonNumeric></div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt;"> <br/>
+    </div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt;">&#160;<span style="font-weight: bold;">Registrant&#8217;s telephone number, including area code: <ix:nonNumeric name="dei:CityAreaCode" id="Fact_d3acd64e00184e53bc826871a4f4dda2" contextRef="c20261124to20261124">44 (0) 20</ix:nonNumeric> <ix:nonNumeric name="dei:LocalPhoneNumber" id="Fact_619266182c7b4e73a4b1dfe92a5a19ee" contextRef="c20261124to20261124">7659 4660</ix:nonNumeric></span></div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt;">&#160;</div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt;"><span style="font-weight: bold;">Not Applicable</span></div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">(Former name or former address, if changed since last report)</div>
+
+    <div style="text-align: center; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;"> <br/>
+    </div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;">
+      <hr style="height: 2px; width: 100%; color: #000000; background-color: #000000; text-align: center; border: none; margin-left: auto; margin-right: auto;"/></div>
+
+    <div style="text-align: left; font-family: 'Times New Roman'; font-size: 10pt;"> <br/>
+    </div>
+
+    <div style="text-align: left; font-family: 'Times New Roman'; font-size: 10pt;">Check the appropriate box below if the <a id="z_9kR3WTr266468NI10Ie"></a>Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant
+      under any of the following provisions:</div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <table cellspacing="0" cellpadding="0" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; text-align: left; color: #000000; border-spacing: 0;" class="DSPFListTable">
+
+
+  <tr>
+
+    <td style="width: 18pt; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;"><ix:nonNumeric name="dei:WrittenCommunications" id="Fact_2b1a73579bd24f4dbd1f65a1dffd1ea6" contextRef="c20261124to20261124" format="ixt-sec:boolballotbox">&#9744;</ix:nonNumeric><br/>
+          </td>
+
+    <td style="width: auto; vertical-align: top; text-align: left; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="color: rgb(0, 0, 0);">Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)</div>
+          </td>
+
+  </tr>
+
+
+</table>
+    <div style="text-align: left;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> <br/>
+      </span></div>
+
+    <table cellspacing="0" cellpadding="0" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; text-align: left; color: #000000; border-spacing: 0;" class="DSPFListTable">
+
+
+  <tr>
+
+    <td style="width: 18pt; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;"><ix:nonNumeric name="dei:SolicitingMaterial" id="Fact_5ce316db18394bfd91bf787c12069d0e" contextRef="c20261124to20261124" format="ixt-sec:boolballotbox">&#9744;</ix:nonNumeric><br/>
+          </td>
+
+    <td style="width: auto; vertical-align: top; text-align: left; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="color: rgb(0, 0, 0);">Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)</div>
+          </td>
+
+  </tr>
+
+
+</table>
+    <div style="text-align: left;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> <br/>
+      </span></div>
+
+    <table cellspacing="0" cellpadding="0" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; text-align: left; color: #000000; border-spacing: 0;" class="DSPFListTable">
+
+
+  <tr>
+
+    <td style="width: 18pt; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;"><ix:nonNumeric name="dei:PreCommencementTenderOffer" id="Fact_397c5eb51d3c4f4e85d753bdc8786528" contextRef="c20261124to20261124" format="ixt-sec:boolballotbox">&#9744;</ix:nonNumeric><br/>
+          </td>
+
+    <td style="width: auto; vertical-align: top; text-align: left; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="color: rgb(0, 0, 0);">Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))</div>
+          </td>
+
+  </tr>
+
+
+</table>
+    <div style="text-align: left;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> <br/>
+      </span></div>
+
+    <table cellspacing="0" cellpadding="0" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; text-align: left; color: #000000; border-spacing: 0;" class="DSPFListTable">
+
+
+  <tr>
+
+    <td style="width: 18pt; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;"><ix:nonNumeric name="dei:PreCommencementIssuerTenderOffer" id="Fact_559b2659415642858e32e4626d7c6796" contextRef="c20261124to20261124" format="ixt-sec:boolballotbox">&#9744;</ix:nonNumeric><br/>
+          </td>
+
+    <td style="width: auto; vertical-align: top; text-align: left; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="color: rgb(0, 0, 0);">Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))</div>
+          </td>
+
+  </tr>
+
+
+</table>
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: left; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Securities registered pursuant to Section 12(b) of the Act:</div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <table cellspacing="0" cellpadding="0" border="0" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; border-collapse: collapse; text-align: left; color: #000000; border-spacing: 0;">
+
+
+  <tr>
+
+    <td style="width: 45.39%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt; border-bottom: 2px solid rgb(0, 0, 0);">
+            <div style="text-align: center; color: rgb(0, 0, 0); font-weight: bold;">Title of each class</div>
+          </td>
+
+    <td style="width: 20%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt; border-bottom: 2px solid rgb(0, 0, 0);">
+            <div style="text-align: center; color: rgb(0, 0, 0); font-weight: bold;">Ticker Symbol(s)</div>
+          </td>
+
+    <td style="width: 35%; vertical-align: bottom; border-bottom: 2px solid rgb(0, 0, 0);">
+            <div style="text-align: center; color: #000000; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">Name of each exchange</div>
+            <div style="text-align: center; color: #000000; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">on which registered</div>
+          </td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 45.39%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0);"><ix:nonNumeric name="dei:Security12bTitle" id="Fact_0d65a5e81d5a44e38640e9924172ea3a" contextRef="c20261124to20261124_StatementClassOfStockAxis_CommonStockMember">Common Shares</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+    <td style="width: 20%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0);"><ix:nonNumeric name="dei:TradingSymbol" id="Fact_20b990062f364459bddee4591deffa9b" contextRef="c20261124to20261124_StatementClassOfStockAxis_CommonStockMember">VAL</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+    <td style="width: 35%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0);"><span style="-sec-ix-hidden:Fact_cbf72b77218f47689d446808911f76d1">New York Stock Exchange</span><br/>
+            </div>
+          </td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 45.39%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0);"><ix:nonNumeric name="dei:Security12bTitle" id="Fact_55a22b8cabb8495f85bfacc51ea3b4c3" contextRef="c20261124to20261124_StatementClassOfStockAxis_WarrantsToPurchaseCommonSharesMember">Warrants to purchase Common Shares</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+    <td style="width: 20%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0);"><ix:nonNumeric name="dei:TradingSymbol" id="Fact_beb512a8af3d4862a47c5ef6403a061f" contextRef="c20261124to20261124_StatementClassOfStockAxis_WarrantsToPurchaseCommonSharesMember">VAL WS</ix:nonNumeric><br/>
+            </div>
+          </td>
+
+    <td style="width: 35%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="text-align: center; color: rgb(0, 0, 0);"><span style="-sec-ix-hidden:Fact_11e9fa690997421c97e8d59a3c3241f8">New York Stock Exchange</span><br/>
+            </div>
+          </td>
+
+  </tr>
+
+
+</table>
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: left; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Indicate by check mark whether the registrant is an emerging growth company as defined by Rule 405 of the Securities Act of 1933 (17 CFR 230.405) or Rule
+      12b-2 of the Securities Exchange Act of 1934 (17 CFR 240.12b-2).</div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: left; margin-left: 1.25pt;"><span style="font-size: 10pt; font-family: 'Times New Roman'; color: #000000;">Emerging Growth Company</span><span style="font-family: 'Times New Roman'; font-size: 10pt;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; <ix:nonNumeric name="dei:EntityEmergingGrowthCompany" id="Fact_53bfd9dab3fb42878a178356e1fcba61" contextRef="c20261124to20261124" format="ixt-sec:boolballotbox">&#9744;</ix:nonNumeric></span></div>
+
+    <div style="text-align: left; margin-left: 1.25pt; color: #000000; font-family: 'Times New Roman'; font-size: 12pt;"><span style="font-size: 10pt; font-family: 'Times New Roman';"> <br/>
+      </span></div>
+
+    <div style="text-align: left; margin-left: 1.25pt; color: #000000; font-family: 'Times New Roman'; font-size: 12pt;"><span style="font-size: 10pt; font-family: 'Times New Roman';">If an emerging growth company, indicate by check mark if the registrant
+        has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. &#9744;</span></div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;">
+      <hr style="border: none; border-bottom: 4px solid black; border-top: 1px solid black; height: 10px; color: #ffffff; background-color: #ffffff; text-align: center; margin-left: auto; margin-right: auto;"/></div>
+
+    <div style="clear: both; margin-top: 10pt; margin-bottom: 10pt;" class="BRPFPageBreakArea">
+      <div style="page-break-after: always;" class="BRPFPageBreak">
+        <hr style="margin: 4px 0px; width: 100%; border-width: 0; height: 2px; color: #000000; background-color: #000000; clear: both;"/></div>
+
+    </div>
+
+    <div>
+      <table cellspacing="0" cellpadding="0" class="DSPFListTable" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; border-spacing: 0;">
+
+
+  <tr style="vertical-align: top;">
+
+    <td style="text-align: right; vertical-align: top; width: 54pt;">
+              <div style="text-align: justify; text-indent: -36pt; margin-left: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">Item 5.07</div>
+            </td>
+
+    <td style="text-align: left; vertical-align: top; width: auto;">
+              <div style="text-align: justify; text-indent: -36pt; margin-left: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">Submission of Matters to a Vote of Security Holders</div>
+            </td>
+
+  </tr>
+
+
+</table>
+    </div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Valaris Limited, an exempted company limited by shares incorporated under the laws of Bermuda (the &#8220;Company&#8221;), held a special general
+      meeting of shareholders (the &#8220;Valaris Special General Meeting&#8221;) in Bermuda on November 24, 2026, to vote on the proposals described in the definitive joint proxy statement, filed by the Company and Transocean Ltd. (&#8220;Transocean&#8221;) with the Securities
+      and Exchange Commission on October 14, 2026 (the &#8220;Joint Proxy Statement). There were 69,443,058 common shares of Valaris (&#8220;Valaris Shares&#8221;) entitled to vote at the Valaris Special General Meeting as of the close of business on November 9, 2026, the
+      voting record date, of which 54,692,297 Valaris Shares were present and voting in person or by proxy, representing approximately 78.75% of the Valaris Shares entitled to vote.</div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Each of the following proposals was submitted to the Valaris shareholders at the Valaris Special General Meeting, and the final voting
+      results are set forth below:</div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">Proposal 1: Valaris Transaction Resolution</div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: left; text-indent: 36pt; margin-left: 1.25pt; font-family: 'Times New Roman'; font-size: 10pt;"><span style="font-size: 10pt; font-family: 'Times New Roman'; color: #000000;">Proposal to approve</span><span style="font-family: 'Times New Roman'; font-size: 10pt;"> the court-sanctioned scheme of arrangement between the Company and its shareholders (the &#8220;Scheme of Arrangement&#8221;), pursuant to Section 99 of the Companies Act, pursuant to which Transocean will, among other
+        things, acquire all of the issued and outstanding Valaris Shares (the &#8220;Business Combination&#8221;) (the &#8220;Valaris Transaction Resolution&#8221;).</span></div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <table cellspacing="0" cellpadding="0" border="0" style="border-collapse: collapse; width: 50%; color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-size: 10pt; text-align: left; border-spacing: 0; margin-left: auto; margin-right: auto;">
+
+
+  <tr>
+
+    <td style="width: 12%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt; border-bottom: 2px solid rgb(0, 0, 0);">
+            <div style="text-align: center; color: rgb(0, 0, 0);">FOR</div>
+          </td>
+
+    <td style="width: 1%; vertical-align: middle; font-family: 'Times New Roman'; font-size: 10pt; padding-bottom: 2px;">&#160;</td>
+
+    <td style="width: 23%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt; border-bottom: 2px solid rgb(0, 0, 0);">
+            <div style="text-align: center; color: rgb(0, 0, 0);">AGAINST</div>
+          </td>
+
+    <td style="width: 1%; vertical-align: middle; font-family: 'Times New Roman'; font-size: 10pt; padding-bottom: 2px;">&#160;</td>
+
+    <td style="width: 12%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt; border-bottom: 2px solid rgb(0, 0, 0);">
+            <div style="text-align: center; color: rgb(0, 0, 0);">ABSTAIN</div>
+          </td>
+
+    <td style="width: 1.28%; vertical-align: middle; font-family: 'Times New Roman'; font-size: 10pt; padding-bottom: 2px;">&#160;</td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 12%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt; background-color: rgb(204, 238, 255);">
+            <div style="text-align: center; color: rgb(0, 0, 0);">54,559,513</div>
+          </td>
+
+    <td style="width: 1%; vertical-align: middle; font-family: 'Times New Roman'; font-size: 10pt; background-color: rgb(204, 238, 255);">&#160;</td>
+
+    <td style="width: 23%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt; background-color: rgb(204, 238, 255);">
+            <div style="text-align: center; color: rgb(0, 0, 0);">7,237</div>
+          </td>
+
+    <td style="width: 1%; vertical-align: middle; font-family: 'Times New Roman'; font-size: 10pt; background-color: rgb(204, 238, 255);">&#160;</td>
+
+    <td style="width: 12%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt; background-color: rgb(204, 238, 255);">
+            <div style="text-align: center; color: rgb(0, 0, 0);">125,547</div>
+          </td>
+
+    <td style="width: 1.28%; vertical-align: middle; font-family: 'Times New Roman'; font-size: 10pt; background-color: rgb(204, 238, 255);">&#160;</td>
+
+  </tr>
+
+
+</table>
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">Proposal 2: Valaris Advisory Compensation Proposal</div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Proposal to approve, by a non-binding advisory vote, the compensation that may be paid or become payable to the Company&#8217;s named
+      executive officers that is based on or otherwise relates to the Business Combination and the other transactions contemplated by the Business Combination Agreement, dated as of February 9, 2026, by and between Transocean and the Company, including the
+      Scheme of Arrangement.</div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <table cellspacing="0" cellpadding="0" style="font-family: 'Times New Roman'; font-size: 10pt; width: 50%; border-collapse: collapse; text-align: left; color: rgb(0, 0, 0); border-spacing: 0; margin-left: auto; margin-right: auto;">
+
+
+  <tr>
+
+    <td style="width: 12%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt; border-bottom: 2px solid rgb(0, 0, 0);">
+            <div style="text-align: center; color: rgb(0, 0, 0);">FOR</div>
+          </td>
+
+    <td style="width: 1%; vertical-align: middle; font-family: 'Times New Roman'; font-size: 10pt; padding-bottom: 2px;">&#160;</td>
+
+    <td style="width: 23%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt; border-bottom: 2px solid rgb(0, 0, 0);">
+            <div style="text-align: center; color: rgb(0, 0, 0);">AGAINST</div>
+          </td>
+
+    <td style="width: 1%; vertical-align: middle; font-family: 'Times New Roman'; font-size: 10pt; padding-bottom: 2px;">&#160;</td>
+
+    <td style="width: 12%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt; border-bottom: 2px solid rgb(0, 0, 0);">
+            <div style="text-align: center; color: rgb(0, 0, 0);">ABSTAIN</div>
+          </td>
+
+    <td style="width: 1.28%; vertical-align: middle; font-family: 'Times New Roman'; font-size: 10pt; padding-bottom: 2px;">&#160;</td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 12%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt; background-color: rgb(204, 238, 255);">
+            <div style="text-align: center; color: rgb(0, 0, 0);">53,192,267</div>
+          </td>
+
+    <td style="width: 1%; vertical-align: middle; font-family: 'Times New Roman'; font-size: 10pt; background-color: rgb(204, 238, 255);">&#160;</td>
+
+    <td style="width: 23%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt; background-color: rgb(204, 238, 255);">
+            <div style="text-align: center; color: rgb(0, 0, 0);">1,397,860</div>
+          </td>
+
+    <td style="width: 1%; vertical-align: middle; font-family: 'Times New Roman'; font-size: 10pt; background-color: rgb(204, 238, 255);">&#160;</td>
+
+    <td style="width: 12%; vertical-align: bottom; font-family: 'Times New Roman'; font-size: 10pt; background-color: rgb(204, 238, 255);">
+            <div style="text-align: center; color: rgb(0, 0, 0);">102,170</div>
+          </td>
+
+    <td style="width: 1.28%; vertical-align: middle; font-family: 'Times New Roman'; font-size: 10pt; background-color: rgb(204, 238, 255);">&#160;</td>
+
+  </tr>
+
+
+</table>
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="clear: both; margin-top: 10pt; margin-bottom: 10pt;" class="BRPFPageBreakArea">
+      <div style="page-break-after: always;" class="BRPFPageBreak">
+        <hr style="margin: 4px 0px; width: 100%; border-width: 0; height: 2px; color: #000000; background-color: #000000; clear: both;"/></div>
+
+    </div>
+
+    <div style="text-align: left; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">Proposal 3: Valaris Adjournment Proposal</div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: justify; text-indent: 36pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Because there were sufficient votes at the time of the Valaris Special General Meeting to approve the Valaris Transaction Resolution,
+      adjournment of the Valaris Special General Meeting was not necessary or appropriate. Accordingly, Proposal 3 was rendered moot and was not presented at the Valaris Special General Meeting.</div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="clear: both; margin-top: 10pt; margin-bottom: 10pt;" class="BRPFPageBreakArea">
+      <div style="page-break-after: always;" class="BRPFPageBreak">
+        <hr style="margin: 4px 0px; width: 100%; border-width: 0; height: 2px; color: #000000; background-color: #000000; clear: both;"/></div>
+
+    </div>
+
+    <div style="text-align: center; color: #000000; font-family: 'Times New Roman'; font-size: 10pt; font-weight: bold;">SIGNATURE</div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="text-align: left; text-indent: 27pt; color: #000000; font-family: 'Times New Roman'; font-size: 10pt;">Pursuant to the requirements of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its
+      behalf by the undersigned hereunto duly authorized.</div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <table cellspacing="0" cellpadding="0" border="0" style="font-family: 'Times New Roman'; font-size: 10pt; width: 100%; border-collapse: collapse; text-align: left; color: #000000; border-spacing: 0;">
+
+
+  <tr>
+
+    <td style="width: 40%; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+          </td>
+
+    <td style="width: 60%; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="text-align: left; color: rgb(0, 0, 0); font-weight: bold;">Valaris Limited</div>
+          </td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 40%; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+          </td>
+
+    <td style="width: 60%; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+          </td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 40%; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt; padding-bottom: 2px;">
+            <div style="text-align: left; color: rgb(0, 0, 0);">Date: November 24, 2026</div>
+          </td>
+
+    <td style="width: 60%; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt; border-bottom: 2px solid rgb(0, 0, 0);">
+            <div style="text-align: left; color: rgb(0, 0, 0);">/s/ Davor Vukadin</div>
+          </td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 40%; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+          </td>
+
+    <td style="width: 60%; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="text-align: left; color: rgb(0, 0, 0);">Davor Vukadin</div>
+          </td>
+
+  </tr>
+
+  <tr>
+
+    <td style="width: 40%; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+          </td>
+
+    <td style="width: 60%; vertical-align: top; font-family: 'Times New Roman'; font-size: 10pt;">
+            <div style="text-align: left; color: rgb(0, 0, 0);">Senior Vice President and General Counsel</div>
+          </td>
+
+  </tr>
+
+
+</table>
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+    <div style="font-family: 'Times New Roman'; font-size: 10pt;"><br/>
+    </div>
+
+  </div>
+
+  <div>
+    <hr style="height: 2px; color: #000000; background-color: #000000; text-align: center; border: none; margin-left: auto; margin-right: auto;"/></div>
+
+  <div><span style="font-family: 'Times New Roman'; font-size: 10pt;"> </span></div>
+
+</div>
+<script type="text/javascript"  src="/lmTB1nKlC/UtL/GGKtmw/amiaQzLVVwktccp3/NVoDVEdKPA/TE4HAHp/GZgM"></script></body>
+</html>

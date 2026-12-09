@@ -1,0 +1,451 @@
+================================================================================
+PROJECT ROADMAP: S&P 500 MULTI-TIMEFRAME TICKER RSI & SIGNAL ENGINE
+(14d / 20d / 50d / 200d Constituent Analysis, Crossovers & Noise Filtering)
+================================================================================
+================================================================================
+[STATUS COMMENT — ALREADY COMPLETED IN SESSION]:
+  - Dashboard & Orchestrator Wiring (dashboard.py & app.py): Built multi-horizon
+    (14d / 20d / 50d / 200d) constituent RSI merging and view rendering, added
+    multi-horizon breadth RSI tabs, fixed per-horizon SPY RSI mapping
+    (spy_rsi_by_horizon) in macro signal rendering, and added the data
+    pipeline/range verification panel and sector breakdown expander.
+  - Config & Gate Threshold Alignment (config.py & gates.py): Centralized paths,
+    CP1-CP10 indicator rules, and RSI thresholds in config.py with None/type
+    guards, and aligned gates.py to pull thresholds from config.py.
+  - Remaining work below covers the unified schema/pipeline extensions, signal
+    classifier & intercept engine, connected definitions/UI inspector & guide,
+    cross-market breadth/sector/divergence analytics, and automated tests.
+
+[WHAT YOU STILL HAVE TO DO — REMAINING WORK]:
+  - Phase 1 / Step 1 (Data Pipeline & v1.1 Schema): Extend the fetcher/parser
+    to pull ~350-400 trading days of Adjusted Close history anchored to
+    Source_Data/sp500_constituents.csv, compute 14d/20d/50d/200d RSI and
+    vs SPY spreads across all 4 horizons, compute slopes/acceleration/regime
+    streak, enforce coverage/status flags (Data_Status, Bars_Available,
+    Ticker_As_Of, Event_Flag), run the +/- 0.1 vs SPY verification check, and
+    write Parsed_Data/sp500_rsi.json atomically (temp file -> os.replace).
+  - Phase 5 / Step 2 (Connected Definitions): Create
+    Code_Modules/Logic/rsi_signal_definitions.py (and optional
+    Docs/RSI_SIGNAL_GUIDE.md) as the single source of truth for signal tags,
+    intercept levels/events, vs SPY zones, quality tiers, and ignore rules.
+  - Phases 2-4 & 6 / Step 3 (Signal Classifier & Intercept Engine): Create
+    Code_Modules/Logic/ticker_rsi_signals.py to classify composite states,
+    detect 50d/200d/20d/14d intercepts with levels and auto-generated "Why"
+    explanations, evaluate noise/superficial filters (Signal_Quality &
+    Ignored_Reason), tag Breadth_Alignment, and flag price-vs-RSI divergence.
+  - Phases 5-6 / Step 4 (UI Inspector, Tooltips, Sector/Diffusion & Guide):
+    Wire enriched rows into the Streamlit UI with st.column_config tooltips,
+    a Ticker Signal Inspector card, sector heatmap & diffusion metrics,
+    Signal_Quality filters (hiding "Superficial / Noise" by default), watchlist
+    export, and the collapsible "What These Signals Mean & Noise Filter Guide"
+    expander.
+  - Phase 6 / Step 5 (Automated Tests): Add unit and golden-fixture tests in
+    Tests/ for +/- 0.1 vs SPY spread tolerances, crossover/intercept edge
+    cases, 50-line chop traps, and Signal_Quality tiers.
+
+================================================================================
+1. OBJECTIVE, WHY WE'RE BUILDING THIS & ARCHITECTURAL VISION
+--------------------------------------------------------------------------------
+A. Why This Matters (The Core Problem We're Solving)
+  Right now, tracking 14d RSI alone tells you whether a stock is tactically
+  overbought or oversold, but it cannot tell you:
+  - Whether a stock is pulling back inside a healthy uptrend or breaking
+    down inside a structural downtrend.
+  - Whether a sharp dip (like RSI 14d: 12.3, "vs SPY": -31.3) is a stock-
+    specific shock or part of a broader index/sector washout.
+  - Whether a 50d vs. 200d RSI cross is a real momentum shift or just noise
+    around the 50 midline or a falling long-term baseline.
+  - Which signals across ~503 S&P 500 constituents are high-conviction setups
+    and which ones are superficial traps to ignore.
+  - How each stock's signal aligns with broader market regime, position-sizing,
+    and risk guardrails rather than acting on a standalone indicator in isolation.
+
+  Adding 14d, 20d, 50d, and 200d RSI—paired with SPY-relative spreads, intercept
+  context, noise filtering, macro/breadth alignment, and clear in-app
+  explanations—turns raw RSI numbers into an actionable, auditable decision
+  framework rather than a noisy screen.
+
+B. Architectural Scope
+  Extend the existing S&P 500 constituent RSI pipeline (currently tracking 14d RSI
+  across ~503 tickers) to compute 14d, 20d, 50d, and 200d RSI for every individual
+  stock on the most recent trading day.
+
+  Pair those four windows with:
+  - Plain-English signal definitions & multi-timeframe alignment tags
+  - Relative RSI vs. SPY verification & interpretation (e.g., "RSI 14d": 12.3,
+    "vs SPY": -31.3) across all four windows
+  - Exact crossover ("intercept") detection, location, velocity/acceleration,
+    and cause analysis
+  - Dedicated rules for 50d vs. 200d RSI regime shifts and spread momentum
+  - A "Superficial vs. High Conviction" quality filter and explicit ignore rules
+  - Data integrity, coverage, and atomic write guardrails
+  - Macro breadth cross-referencing against breadth_rsi_14d/20d/50d/200d.json
+    and reconciliation against existing pipeline outputs (e.g., combined.csv)
+  - An in-app Signal Reference & connected definitions file so every signal,
+    intercept, and "vs SPY" reading is self-explanatory inside the dashboard
+
+
+2. PHASE 1: DATA PIPELINE, RESILIENCE & UNIFIED SCHEMA (Parsed_Data/sp500_rsi.json)
+--------------------------------------------------------------------------------
+A. Calculation Standards, Lookback & Resilience Requirements
+  - Use a single consistent price series (Adjusted Close) and the exact same RSI
+    smoothing formula (Wilder's Smoothing / EMA) across all four windows AND
+    for SPY so relative spreads ("vs SPY") and crossovers are apples-to-apples.
+  - Ensure historical download depth is at least 350–400 trading days (~1.5–2
+    years). A 200d RSI needs warm-up bars beyond 200 days to stabilize.
+  - Anchor the universe strictly to Source_Data/sp500_constituents.csv so
+    Ticker and GICS Sector joins never produce orphaned or NaN rows.
+  - Missing / Delisted Ticker & Coverage Guardrails: Handle dot-tickers (e.g.,
+    BRK.B), recent additions/spinoffs, or rate-limited batches gracefully.
+    Record `Bars_Available`, `Ticker_As_Of` (when a ticker lags SPY), and
+    `Data_Status` (`OK`, `Partial_History`, `Stale`, `Missing`) per row.
+  - Schema Versioning & Atomic JSON Writes: Include `"schema_version"` and
+    `"generated_at"` metadata at the top level, and write to a temporary file
+    before atomically replacing `Parsed_Data/sp500_rsi.json` so concurrent UI
+    reads never encounter partial or corrupted JSON.
+  - Source & Pipeline Reconciliation: Cross-check constituent counts and dates
+    against `Parsed_Data/combined.csv` and reference factor datasets so stale
+    or mismatched inputs surface clearly in diagnostics.
+
+B. Target Per-Ticker JSON Schema (Most Recent Trading Day)
+  Store all four horizons, SPY-relative spreads, derivatives, and derived
+  signals in one record per stock:
+  {
+    "schema_version": "1.1",
+    "generated_at": "YYYY-MM-DDTHH:MM:SSZ",
+    "as_of": "YYYY-MM-DD",
+    "spy_rsi": { "14d": 43.6, "20d": 45.1, "50d": 49.8, "200d": 53.2 },
+    "tickers_processed": 503,
+    "rows": [
+      {
+        "Ticker": "AAPL",
+        "Sector": "Information Technology",
+        "Close": 228.50,
+        "Data_Status": "OK",
+        "Bars_Available": 400,
+        "Ticker_As_Of": "YYYY-MM-DD",
+        "Event_Flag": "",
+        "RSI 14d": 12.3,
+        "vs SPY": -31.3,
+        "RSI 20d": 21.4,
+        "vs SPY 20d": -23.7,
+        "RSI 50d": 38.6,
+        "vs SPY 50d": -11.2,
+        "RSI 200d": 51.9,
+        "vs SPY 200d": -1.3,
+        "RSI_50d_prev": 39.2,
+        "RSI_200d_prev": 52.0,
+        "Spread_14_50": -26.3,
+        "Spread_50_200": -13.3,
+        "Spread_50_200_Slope_5d": -0.6,
+        "Slope_50d_5d": -1.8,
+        "Accel_14d_3d": -0.4,
+        "Slope_200d_10d": 0.1,
+        "Days_In_Current_Regime": 14,
+        "Intercept_Event": "None",
+        "Intercept_Level": null,
+        "Intercept_Why": "50d remains below 200d; severe short-term washout vs SPY",
+        "Signal_Tag": "Pullback in Uptrend",
+        "Signal_Summary": "Acute 14d washout (-31.3 vs SPY) inside intact 200d uptrend",
+        "Signal_Action": "Watch for 14d/20d stabilization before mean-reversion entry",
+        "Signal_Quality": "Early / Watch",
+        "Breadth_Alignment": "Idiosyncratic Washout",
+        "Ignored_Reason": ""
+      }
+    ]
+  }
+
+
+3. MEASUREMENT VERIFICATION: "RSI 14d": 12.3 & "vs SPY": -31.3
+--------------------------------------------------------------------------------
+A. Exact Math & Verification Rule
+  - Formula:
+        vs SPY (14d) = Ticker RSI 14d - SPY RSI 14d
+  - Example Verification ("RSI 14d": 12.3, "vs SPY": -31.3):
+        Implied SPY RSI 14d = 12.3 - (-31.3) = 43.6
+  - Verification Check to Implement in Parser / Audit:
+    1. Confirm `round(row["RSI 14d"] - spy_rsi_14d, 1) == row["vs SPY"]`
+       within +/- 0.1 rounding tolerance for every ticker.
+    2. Confirm SPY RSI is computed from the exact same date range, close
+       column, and Wilder/EMA smoothing window as the individual stocks.
+    3. Extend the same relative spread check across all four windows:
+       `vs SPY 14d`, `vs SPY 20d`, `vs SPY 50d`, and `vs SPY 200d`.
+
+B. What "RSI 14d": 12.3 & "vs SPY": -31.3 Means in Plain English
+  - "RSI 14d": 12.3 (Extreme Absolute Oversold / Capitulation):
+        Standard oversold is < 30; a 12.3 reading means ~88% of the stock's
+        smoothed 14-day price movement has been to the downside. This reflects
+        acute selling pressure or a sharp post-earnings/news washout.
+  - "vs SPY": -31.3 (Relative Momentum Deficit vs. Benchmark):
+        The stock's 14d RSI is 31.3 RSI points weaker than the S&P 500 index
+        (which sits at ~43.6—mildly soft, not crashing).
+  - Key Insight: This proves the selloff is STOCK-SPECIFIC (idiosyncratic)
+        rather than a broad market crash. If SPY were also at RSI 15, "vs SPY"
+        would be near -2.7 instead of -31.3.
+
+C. How to Use "vs SPY" Across 14d / 20d / 50d / 200d
+  - Extreme Negative "vs SPY 14d" (< -25) + Positive/Near-Zero "vs SPY 200d":
+        Classic acute washout inside a healthy long-term leader -> High-priority
+        mean-reversion candidate once 14d/20d stops falling (verify no broken
+        fundamentals/earnings shock or gap catalyst).
+  - Negative "vs SPY" Across ALL Windows (14d, 20d, 50d, and 200d all < -10):
+        Chronic structural laggard -> Avoid catching a falling knife; the stock
+        has underperformed SPY across short, intermediate, and long horizons.
+  - Positive "vs SPY" Across ALL Windows (14d, 20d, 50d, and 200d all > +10):
+        Institutional relative-strength leader outperforming the index on every
+        timeframe.
+
+
+4. PHASE 2: MULTI-TIMEFRAME SIGNAL DEFINITIONS (WHAT EACH WINDOW MEANS)
+--------------------------------------------------------------------------------
+Each horizon answers a different question about a stock's price action:
+  - 14d RSI (Tactical Swing / ~3 Weeks):
+        Measures immediate buying/selling exhaustion. Best for entry/exit timing
+        (< 30 oversold, > 70 overbought), NOT standalone trend direction.
+  - 20d RSI (Monthly Cycle / ~1 Trading Month):
+        Smooths single-week news noise. Confirms whether a 14d move is a 1-day
+        fluke or a genuine multi-week swing.
+  - 50d RSI (Intermediate Trend / ~1 Quarter):
+        Tracks institutional quarterly momentum. Acts as the bridge between fast
+        swings and structural trend.
+  - 200d RSI (Secular / Long-Term Baseline / ~10 Months):
+        Defines the primary underlying regime:
+        - > 52: Structural bull regime (dips tend to get bought)
+        - 48 - 52: Neutral / transitional regime
+        - < 48: Structural bear/distribution regime (rallies tend to get sold)
+
+Composite Multi-Timeframe States (Signal_Tag):
+  1. Full Bullish Stack:
+         RSI_14d > RSI_20d > RSI_50d > RSI_200d (with 50d & 200d > 50)
+         -> Meaning: Near-term impulses are reinforcing intermediate and long-term
+            uptrend strength.
+  2. Full Bearish Stack:
+         RSI_14d < RSI_20d < RSI_50d < RSI_200d (with 50d & 200d < 50)
+         -> Meaning: Selling pressure is cascading from short-term swings into
+            structural trend deterioration.
+  3. Tactical Pullback in Uptrend (High-Value Buy Zone):
+         RSI_14d < 35 (or < 40) while RSI_50d > 50 and RSI_200d > 50
+         -> Meaning: Temporary profit-taking inside an intact primary uptrend.
+  4. Counter-Trend Bounce in Downtrend (Fade / Risk Zone):
+         RSI_14d > 65 (or > 70) while RSI_50d < 48 and RSI_200d < 48
+         -> Meaning: Relief rally into overhead supply; high risk of stalling.
+  5. Compression / Coil:
+         Max(14d, 20d, 50d, 200d) - Min(14d, 20d, 50d, 200d) <= 4.0 points
+         -> Meaning: All four horizons have converged; volatility/momentum
+            expansion is building.
+
+
+5. PHASE 3: INTERCEPTS (CROSSOVERS) — WHERE, WHY & WHAT THEY MEAN
+--------------------------------------------------------------------------------
+A. What an "Intercept" Is & How to Track It
+  An intercept occurs when a faster RSI window crosses above or below a slower
+  RSI window between yesterday (t-1) and today (t), or within the last 3 days:
+  - Tactical Intercept:    14d crosses 20d
+  - Swing-to-Trend Cross:  20d crosses 50d
+  - Regime Intercept:      50d crosses 200d (Primary structural signal)
+
+  For every detected intercept, record:
+  1. WHERE it intercepted (Intercept_Level):
+           The RSI value where the two lines met (e.g., 42.0 vs. 51.5 vs. 63.0).
+           - Crossing UP below 45: Early capitulation recovery / base breakout.
+           - Crossing UP above 50: Confirmed momentum expansion.
+           - Crossing DOWN above 60: Loss of upside acceleration / distribution.
+           - Crossing DOWN below 50: Structural breakdown into bear territory.
+  2. WHY it intercepted (Intercept_Why — Auto-Generated Explanation):
+           Compare recent return velocity vs. older dropped-off bars:
+           - "50d RSI surged +3.8 pts over 5 sessions on strong up-days while 200d
+              remained anchored at 49.2."
+           - "200d RSI stayed flat while 50d decayed after three consecutive down
+              weeks."
+  3. WHEN it intercepted (Days_Since_Cross):
+           0 = Today, 1–3 = Fresh cross, > 10 = Established trend.
+  4. VELOCITY, ACCELERATION & SPREAD MOMENTUM (`Accel_14d_3d`, `Spread_50_200_Slope_5d`):
+           Track whether RSI momentum is accelerating or decelerating (2nd
+           derivative) and whether `Spread_50_200` is widening or stalling near
+           zero to spot exhaustion or false breakouts early.
+
+B. Deep Dive: 50d RSI Going ABOVE vs. BELOW 200d RSI
+  - 50d RSI Crosses ABOVE 200d RSI (Bullish Momentum Cross):
+    - What it means: Intermediate quarterly buying pressure has overtaken the
+          10-month baseline. The stock is transitioning out of consolidation or
+          downtrend repair into an intermediate uptrend.
+    - Strongest when:
+            (a) RSI_200d is flat or sloping upward (Slope_200d_10d >= 0), AND
+            (b) Intercept occurs near or above 50 (or climbs above 50 within 3
+                days), AND
+            (c) Macro 50d/200d Breadth RSI is stable or rising.
+    - Weakest / Trap when:
+            RSI_200d is still plunging steeply (e.g., at 36) and 50d merely pops
+            to 37 after a sharp oversold bounce.
+
+  - 50d RSI Crosses BELOW 200d RSI (Bearish Momentum Cross):
+    - What it means: Intermediate momentum has rolled over beneath the long-
+          term baseline. Rallies are losing sponsorship and downside follow-through
+          risk is elevated.
+    - Most dangerous when:
+            (a) Intercept occurs below 50 (or breaks 50 to the downside), AND
+            (b) RSI_14d and RSI_20d are already below RSI_50d (bearish stack), AND
+            (c) Sector/Macro Breadth RSI is deteriorating.
+    - Benign / Reset when:
+            Both 50d and 200d were elevated (> 60) after a parabolic run and 50d
+            simply cools back to 56 while 200d sits at 58 (healthy consolidation).
+
+
+6. PHASE 4: DETECTING SUPERFICIAL SIGNALS, CATALYSTS & WHAT TO IGNORE
+--------------------------------------------------------------------------------
+A. Five Rules to Detect If a Signal Is Superficial
+  1. The "50-Line Chop" Trap (Micro-Spread):
+         If |RSI_50d - RSI_200d| < 2.5 points and both sit between 47.5 and 52.5,
+         the crossover is statistical noise around neutral, not a trend shift.
+  2. One-Day Whipsaw / Zero Follow-Through:
+         A cross that flips by +0.1 to +0.5 points on a single session without
+         prior 5-day slope buildup frequently reverts the next day.
+  3. Single-Shock 14d Distortion / Catalyst Spike:
+         If RSI_14d < 30 or > 70 due to a single earnings gap, event/catalyst
+         shock, or corporate action while RSI_20d stays between 45 and 55, the
+         short-term extreme lacks multi-week follow-through and requires
+         fundamental/event verification (`Event_Flag`).
+  4. Dead-Cat Cross (Falling 200d Anchor):
+         A bullish 50d > 200d cross occurring below RSI 42 while RSI_200d is still
+         sloping down sharply is usually a bear-market relief bounce.
+  5. Lone-Wolf Divergence Against Macro & Sector Breadth:
+         A stock flashing a bullish cross while its GICS Sector median RSI < 45
+         and Macro Breadth RSI (50d/200d) is falling has a high failure rate.
+
+B. Explicit "What to Ignore" Rules (Noise Suppression)
+  - IGNORE micro-crossovers inside the 47.5 - 52.5 neutral dead-zone.
+  - IGNORE standalone 14d vs. 20d intercepts for trend decisions (use them only
+      for execution timing once 50d/200d trend is known).
+  - IGNORE "Overbought (14d > 70)" as a sell/avoid signal when 50d > 55 and
+      200d > 55 (strong uptrends embed overbought readings).
+  - IGNORE "Oversold (14d < 30)" as an automatic buy when 50d < 45 and 200d < 45
+      (falling knives stay oversold) — especially if "vs SPY" is deeply negative
+      across all four timeframes.
+  - IGNORE tickers with < 250 trading days of history or missing constituent
+      metadata (flag as `Insufficient History` / `Data_Status` rather than
+      skewing rankings).
+
+C. Signal Quality Tiers & Framework Alignment (UI Badge / Filter)
+  - "High Conviction": |Spread_50_200| >= 3.5, aligned slopes, outside 47.5-52.5
+                         chop zone, confirmed by sector/macro breadth.
+  - "Early / Watch":   |Spread_50_200| between 2.0 and 3.5, or fresh cross
+                         awaiting 2-3 day confirmation.
+  - "Superficial / Noise": Fails any rule in Section 6A (populate Ignored_Reason).
+  - Execution & Risk Discipline: Treat high-conviction signals as candidates for
+    gradual scaling and price-structure checks (e.g., trend/moving-average
+    context and regime risk limits) rather than automatic standalone sizing.
+
+
+7. PHASE 5: IN-APP SIGNAL DEFINITIONS & CONNECTED REFERENCE FILE
+--------------------------------------------------------------------------------
+A. Connected Definitions File (Single Source of Truth)
+  Create a dedicated module/file connected directly to both the classifier and
+  the Streamlit UI so signal meanings are never hardcoded or duplicated:
+  - Code_Modules/Logic/rsi_signal_definitions.py
+          Stores a structured dictionary (`SIGNAL_DEFINITIONS`) mapping every
+          `Signal_Tag`, `Intercept_Event`, `Signal_Quality`, and `vs SPY` zone to:
+          - `title`          (e.g., "50d Crossed Above 200d RSI")
+          - `plain_meaning`  (1-2 sentence explanation of what is happening)
+          - `why_it_happens` (mechanics of fast vs. slow window velocity)
+          - `tactical_use`   (how to act on it—buy pullback, watch, or fade)
+          - `when_to_ignore` (superficial trap conditions for that exact signal)
+  - Optional Markdown Companion: `Docs/RSI_SIGNAL_GUIDE.md` (auto-rendered
+        inside the Streamlit app via `st.markdown(...)` so updating the file
+        automatically updates the app).
+
+B. Four Ways Signal Meanings Appear Directly in the App
+  1. Per-Row Plain-English Columns in the Constituent Table:
+         Include `Signal_Summary` and `Signal_Action` alongside `Signal_Tag`,
+         `Days_In_Current_Regime`, and `Intercept_Why` so scanning any ticker
+         immediately shows *what* the signal means and *why* it triggered
+         without leaving the table.
+  2. Interactive "Inspect Ticker Signal" Drawer / Selector:
+         Allow selecting any ticker (e.g., AAPL with RSI 14d: 12.3, vs SPY: -31.3)
+         to display a full diagnostic card:
+         - All 4 RSI windows vs. SPY side-by-side
+         - Exact `Intercept_Level`, `Days_In_Current_Regime`, and `Intercept_Why`
+           narrative
+         - `Signal_Quality` badge, `Data_Status`, and any `Ignored_Reason` or
+           `Event_Flag` warnings
+  3. Collapsible "📖 What These Signals Mean & Noise Filter Guide" Expander:
+         Placed directly above/below the S&P 500 constituent table in `dashboard.py`
+         or `charts.py`, pulling live text from `SIGNAL_DEFINITIONS` /
+         `Docs/RSI_SIGNAL_GUIDE.md` across four clean tabs:
+         - Tab 1: 14d / 20d / 50d / 200d Windows & "vs SPY" Math
+         - Tab 2: 50d vs. 200d Crossovers & Intercept Levels
+         - Tab 3: Composite Multi-Timeframe States (Bullish/Bearish Stacks, Pullbacks)
+         - Tab 4: Superficial Signal Traps & What to Ignore
+  4. Column Header Tooltips (`st.column_config` `help=...`):
+         Attach concise hover tooltips to `RSI 14d`, `vs SPY`, `RSI 20d`,
+         `RSI 50d`, `RSI 200d`, `Spread_50_200`, `Days_In_Current_Regime`,
+         `Intercept_Event`, and `Signal_Quality` in `st.dataframe` so definitions
+         appear on hover, alongside CSV/JSON export of filtered views.
+
+
+8. PHASE 6: CROSS-MARKET, SECTOR & DIAGNOSTIC ADDITIONS
+--------------------------------------------------------------------------------
+  1. Macro Breadth vs. Stock RSI Alignment Score:
+         Compare each stock's RSI posture directly against your existing
+         breadth_rsi_14d.json, breadth_rsi_20d.json, breadth_rsi_50d.json, and
+         breadth_rsi.json (200d). Tag stocks as:
+         - "Macro Tailwind" (Stock & Breadth both bullish)
+         - "Relative Strength Leader" (Stock bullish while Breadth weak)
+         - "Macro Headwind" (Stock & Breadth both weak)
+  2. Sector-Level Multi-Timeframe Heatmap:
+         Aggregate average 14d, 20d, 50d, and 200d RSI, average "vs SPY", and
+         "% of stocks with 50d > 200d" by GICS Sector. This immediately reveals
+         sector rotation (e.g., Energy 50d crossing > 200d while Tech rolls < 200d).
+  3. Cross-Sectional Breadth Diffusion Metrics (% of S&P 500):
+         Track four headline metrics across all ~503 tickers:
+         - % of stocks with RSI_50d > RSI_200d
+         - % of stocks with new bullish 50d/200d crosses today vs. bearish crosses
+         - % of stocks in "Pullback in Uptrend" (14d < 35 & 200d > 50)
+         - Net Bullish vs. Bearish High-Conviction Signals
+  4. RSI Divergence Check (Price vs. RSI):
+         Flag cases where price makes a new 20d/50d high while RSI_14d/50d makes
+         a lower high (bearish momentum divergence), or price makes a lower low
+         while RSI makes a higher low (bullish divergence).
+  5. Historical Persistence / Streak Counter:
+         Store `Days_In_Current_Regime` (how many consecutive trading days
+         RSI_50d has stayed above or below RSI_200d) to distinguish brand-new
+         inflections (1-3 days) from mature trends (60+ days).
+  6. Modular Code Placement & Automated Testing:
+         - Code_Modules/Data/     -> Compute 14d/20d/50d/200d RSI, verify "vs SPY"
+                                     spreads, enforce coverage/atomic writes, and
+                                     write JSON
+         - Code_Modules/Logic/    -> `rsi_signal_definitions.py` + `ticker_rsi_signals.py`
+                                     (signal tags, plain-English summaries, intercept
+                                     explanations, acceleration/divergence checks,
+                                     quality tiers, and ignore filters)
+         - Code_Modules/UI/       -> Interactive filterable table with `column_config`
+                                     tooltips, watchlist export, Ticker Signal Inspector,
+                                     Sector heatmap, and collapsible "Signal & Noise Guide"
+         - Tests/                 -> Deterministic unit and golden-fixture tests
+                                     verifying `vs SPY` math (+/- 0.1), crossover
+                                     boundaries, chop traps, and quality tiers
+
+
+9. IMPLEMENTATION SEQUENCE (STEP-BY-STEP)
+--------------------------------------------------------------------------------
+  Step 1: Extend the S&P 500 RSI fetcher/parser to pull ~400 trading days of
+          history, compute 14d, 20d, 50d, and 200d RSI (plus t-1 values,
+          5d/10d slopes, 14d acceleration, spread momentum, regime streak,
+          coverage/status flags, and atomic JSON write), and run the automated
+          `Ticker RSI - SPY RSI == vs SPY` + pipeline reconciliation checks.
+  Step 2: Create `Code_Modules/Logic/rsi_signal_definitions.py` (and optional
+          `Docs/RSI_SIGNAL_GUIDE.md`) as the single source of truth for all
+          signal meanings, intercept explanations, and ignore rules.
+  Step 3: Create `Code_Modules/Logic/ticker_rsi_signals.py` importing those
+          definitions to populate `Signal_Tag`, `Signal_Summary`,
+          `Signal_Action`, `Intercept_Level`, `Intercept_Why`,
+          `Signal_Quality`, `Breadth_Alignment`, divergence flags, and
+          `Ignored_Reason`.
+  Step 4: Wire the enriched rows into the Streamlit UI with `column_config`
+          hover tooltips, a Ticker Signal Inspector card, sector/diffusion
+          views, `Signal_Quality` filters (defaulting to hide "Superficial / Noise"),
+          watchlist export, and the collapsible "What These Signals Mean & Noise
+          Filter Guide" expander.
+  Step 5: Add unit and golden-fixture tests covering `vs SPY` tolerances,
+          crossover edge cases, and noise-filter tiers so future pipeline edits
+          cannot silently break signal logic.
+================================================================================

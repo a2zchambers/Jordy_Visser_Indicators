@@ -1,0 +1,135 @@
+================================================================================
+PHASE 3 ROADMAP: INDUSTRY & SECTOR CONDITIONS OVERLAY (PARTS 1-4)
+Source Universe: 12 Sectors & Proxy ETFs (2026-11-26T19-46_export.csv)
+================================================================================
+
+PART 1: THREE-PART SECTOR MACHINE & ANALOGY
+--------------------------------------------------------------------------------
+Analogy (Car Engine in Traffic):
+- Keywords = Dashboard gauges and warning lights showing which theme is active
+  under the hood (for example: AI capex, BAA10Y spreads, jobless claims, crack
+  spreads, 10Y yield, or NOI/cap rates).
+- Price Drivers (Up vs. Down) = Pressing the gas pedal vs. tapping the brakes
+  -- the concrete macro, earnings, and margin shifts that push an ETF up or down.
+- Sector Rotation = Changing lanes on the highway as traffic shifts from smooth
+  (risk_on) to stop-and-go (cautious / elevated) to gridlock (high_stress).
+
+Transmission Reality:
+- No sector ETF moves in isolation. Interest rates, BAA10Y credit spreads,
+  ICSA jobless claims, S&P profit margins, breadth RSI, DXY, and Copper/Gold
+  transmit into different industries on different lags.
+
+PART 2: ACTIONABLE 12-SECTOR PLAYBOOK (KEYWORDS, UP/DOWN DRIVERS & ROTATION)
+--------------------------------------------------------------------------------
+01. Basic Materials (XLB) | Cyclicality: Commodity Cyclical
+    Keywords: copper/metals, chemical spreads, global PMI, DXY, china/industrial
+    Up Drivers: Stronger industrial/global demand; rising Copper/Gold; softer DXY
+    Down Drivers: Weak manufacturing/construction; firm DXY; feedstock margin squeeze
+    Rotation / Links: High cyclical/commodity overlap with XLI and XLE
+
+02. Communication Services (XLC) | Cyclicality: Mixed Growth / Cyclical
+    Keywords: ad CPMs, ARPU/churn, engagement, AI ad ROI, telecom debt
+    Up Drivers: Firm digital ad spend; subscriber/ARPU growth; stable rates & lower content drag
+    Down Drivers: Ad budget cuts; rising churn/content costs; rate pressure on leveraged telecoms
+    Rotation / Links: Bridges growth (XLK) and consumer/media (XLY); watch mega-cap concentration
+
+03. Consumer Cyclical (XLY) | Cyclicality: Consumer Cyclical
+    Keywords: jobless claims, real wages, card delinquencies, promos, housing/auto rates
+    Up Drivers: Low/falling claims (CP2); positive real wage growth; easing borrowing rates
+    Down Drivers: Rising jobless claims; sticky inflation & heavy discounting; credit stress
+    Rotation / Links: Track XLY / XLP ratio as an offensive vs. defensive consumer gauge
+
+04. Consumer Defensive (XLP) | Cyclicality: Defensive
+    Keywords: staples volume, private label, input costs, 10Y yield, defensive bid
+    Up Drivers: Cautious/stress regimes; falling input/freight costs; steady unit volume & pricing
+    Down Drivers: Rising bond yields competing with dividends; private-label trade-down; risk-on rotation
+    Rotation / Links: Defensive counterpart to XLY; holds up better when growth/breadth weakens
+
+05. Energy (XLE) | Cyclicality: Commodity Cyclical
+    Keywords: WTI/Brent, crack spreads, OPEC+, FCF/buybacks, DXY
+    Up Drivers: Higher crude/refining margins; supply discipline; inflation/geopolitical risk premium
+    Down Drivers: Falling crude/crack spreads; demand slowdown or supply surge; strong DXY headwind
+    Rotation / Links: Inflation/commodity sleeve; can diverge from tech/duration on inflation shifts
+
+06. Financial Services (XLF) | Cyclicality: Cyclical / Credit-Sensitive
+    Keywords: BAA10Y spreads, 2s10s curve, NIM, charge-offs, ECM/DCM fees
+    Up Drivers: Tight/compressing credit spreads; steepening curve; strong capital markets & loan growth
+    Down Drivers: Widening BAA10Y spreads (CP1 veto); rising delinquencies/provisions; curve inversion
+    Rotation / Links: Pairs with credit health (BAA10Y) and XLRE (shared credit/rate sensitivity)
+
+07. Fund / Index (SPY) | Cyclicality: Benchmark
+    Keywords: Gate 1 (CP1/CP2), margins, breadth RSI, 252d YoY, volatility
+    Up Drivers: Clear Gate 1, expanding margins, rising breadth RSI, positive YoY momentum
+    Down Drivers: Credit/claims veto (CP1/CP2), margin compression, breadth divergence, vol spike
+    Rotation / Links: Top-down benchmark; judge sector ETFs relative to SPY trend & regime
+
+08. Healthcare (XLV) | Cyclicality: Defensive
+    Keywords: MLR, reimbursement, drug pricing, clinical readouts, biotech funding
+    Up Drivers: Defensive macro rotation; benign medical loss ratios & reimbursement; trial/approval catalysts
+    Down Drivers: Policy/pricing headwinds; rising utilization/MLR; clinical or rate pressure on biotech
+    Rotation / Links: Defensive ballast alongside XLP and XLU in cautious / elevated regimes
+
+09. Industrials (XLI) | Cyclicality: Cyclical
+    Keywords: PMI orders, backlog, capex/reshoring, freight, Copper/Gold
+    Up Drivers: Rising new orders/backlogs; industrial/defense capex; firmer Copper/Gold & clear Gate 1
+    Down Drivers: Falling PMI/freight volumes; rising input/labor costs; credit/growth scare
+    Rotation / Links: Rotates with XLB and XLE in cyclical expansion; lags if growth slows
+
+10. Real Estate (XLRE) | Cyclicality: Rate-Sensitive
+    Keywords: 10Y yield, cap rates, refinancing wall, NOI, occupancy/CMBS
+    Up Drivers: Lower long-end yields & refinancing relief; steady NOI/occupancy; tighter credit spreads
+    Down Drivers: Higher-for-longer/rising yields; refinancing/CMBS stress; softer leasing/NOI
+    Rotation / Links: Rate-sensitive sleeve alongside XLU; also sensitive to credit spreads
+
+11. Technology (XLK) | Cyclicality: Growth / Cyclical
+    Keywords: AI capex, hyperscaler spend, cloud seats, software FCF, real yields
+    Up Drivers: Falling/stable real yields; rising enterprise/AI capex; expanding margins & broad breadth
+    Down Drivers: Spiking real yields compressing multiples; capex pause/ROI doubt; narrowing breadth
+    Rotation / Links: Leads risk-on moves; watch vs. SOXX (chip lead/lag) and XLU/XLP on yield spikes
+
+12. Utilities (XLU) | Cyclicality: Defensive / Rate-Proxy
+    Keywords: 10Y yield, data center load, allowed ROE, rate base, grid capex
+    Up Drivers: Falling 10Y yields; defensive rotation; rising power/data-center load & constructive rate cases
+    Down Drivers: Rising yields increasing bond competition; unfavorable rate cases; risk-on rotation
+    Rotation / Links: Bond-proxy & defensive rotation anchor (XLU vs. SPY / XLK)
+
+PART 3: UPWARD VS. DOWNWARD ETF TREND (AVERAGE BASELINE FIRST, THEN NEWS)
+--------------------------------------------------------------------------------
+Step 1 -- Baseline Trend Average (Price & Momentum Before News):
+- Upward Trend Baseline: Price above rising 50d SMA (with constructive 20d/200d
+  structure), positive 20d/63d momentum, and non-exhausted RSI. Favor pullbacks/
+  retests toward rising moving averages and bases rather than chasing vertical
+  spikes; let winners work while relative strength vs. SPY and macro gates hold.
+- Downward Trend Baseline: Price below falling moving averages (especially 50d
+  SMA), negative 20d momentum, or lagging relative strength vs. SPY / defensives.
+  Treat bounces inside a downtrend as suspect until trend structure stabilizes or
+  Gate 1 is clear; keep initial sizing modest.
+
+Step 2 -- Layering News on Top of the Trend Baseline:
+- Bullish news matching Up Drivers in an Upward Trend: Confirms continuation.
+- Bearish news matching Down Drivers in an Upward Trend (especially when price/RSI
+  is stretched): Signals trimming exposure or tightening stops.
+- Bearish news matching Down Drivers in a Downward Trend: Reinforces caution /
+  downside risk.
+- Bullish news matching Up Drivers in a Downward Trend: Treat first reaction as
+  a relief / mean-reversion bounce until price reclaims key trend levels.
+
+PART 4: HIGH-LEVERAGE EXECUTION UPGRADES
+--------------------------------------------------------------------------------
+1. Rotation Pair & Relative-Strength Signals (ETF A / ETF B):
+   Track key rotation pairs (XLY / XLP, XLK / XLU, XLI / SPY, XLF / XLRE) and
+   20d/63d relative performance to spot whether capital favors growth/cyclicals or
+   defensives/rate hedges.
+2. Regime x Stance Action Matrix:
+   - Tailwind + Clear Gate 1: Standard sizing; buy pullbacks toward rising moving
+     averages when RSI is not overextended.
+   - Neutral: Selective sizing only; favor leaders with strong margins/keywords
+     and avoid chasing extended moves.
+   - Headwind (or Gate 1 Veto Active): Reduce sizing, cap new cyclical risk, and
+     wait for spread, claims, or trend stabilization.
+3. Phase 2 etf_top10 Keyword & Catalyst Enrichment:
+   Attach matched sector keywords and a one-line "What Moves This Stock/ETF Next"
+   summary to each holding row in the etf_top10 table.
+4. Catalyst Checklist per ETF:
+   Surface the #1 Up Trigger to Watch and #1 Down Trigger to Watch right next to
+   % vs 50d SMA and RSI 14d for pre-trade verification.

@@ -1,0 +1,270 @@
+{
+  "fetched_at": "2026-11-27T00:57:50.433723+00:00",
+  "fetched_epoch": 1795741070.43373,
+  "etfs": {
+    "SPY": {
+      "etf": "SPY",
+      "headline": null,
+      "summary": null,
+      "pub_date": null,
+      "sentiment": "neutral",
+      "digest_summary": "No recent SPY news headlines parsed; defaulting to neutral news signal.",
+      "analysis": {
+        "article_count": 0,
+        "bullish_count": 0,
+        "bearish_count": 0,
+        "neutral_count": 0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.0,
+        "net_sentiment_score": 0,
+        "dominant_sentiment": "neutral",
+        "matched_bull_catalysts": [],
+        "matched_bear_catalysts": [],
+        "matched_keywords": []
+      },
+      "articles": []
+    },
+    "XLB": {
+      "etf": "XLB",
+      "headline": null,
+      "summary": null,
+      "pub_date": null,
+      "sentiment": "neutral",
+      "digest_summary": "No recent XLB news headlines parsed; defaulting to neutral news signal.",
+      "analysis": {
+        "article_count": 0,
+        "bullish_count": 0,
+        "bearish_count": 0,
+        "neutral_count": 0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.0,
+        "net_sentiment_score": 0,
+        "dominant_sentiment": "neutral",
+        "matched_bull_catalysts": [],
+        "matched_bear_catalysts": [],
+        "matched_keywords": []
+      },
+      "articles": []
+    },
+    "XLC": {
+      "etf": "XLC",
+      "headline": null,
+      "summary": null,
+      "pub_date": null,
+      "sentiment": "neutral",
+      "digest_summary": "No recent XLC news headlines parsed; defaulting to neutral news signal.",
+      "analysis": {
+        "article_count": 0,
+        "bullish_count": 0,
+        "bearish_count": 0,
+        "neutral_count": 0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.0,
+        "net_sentiment_score": 0,
+        "dominant_sentiment": "neutral",
+        "matched_bull_catalysts": [],
+        "matched_bear_catalysts": [],
+        "matched_keywords": []
+      },
+      "articles": []
+    },
+    "XLE": {
+      "etf": "XLE",
+      "headline": null,
+      "summary": null,
+      "pub_date": null,
+      "sentiment": "neutral",
+      "digest_summary": "No recent XLE news headlines parsed; defaulting to neutral news signal.",
+      "analysis": {
+        "article_count": 0,
+        "bullish_count": 0,
+        "bearish_count": 0,
+        "neutral_count": 0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.0,
+        "net_sentiment_score": 0,
+        "dominant_sentiment": "neutral",
+        "matched_bull_catalysts": [],
+        "matched_bear_catalysts": [],
+        "matched_keywords": []
+      },
+      "articles": []
+    },
+    "XLF": {
+      "etf": "XLF",
+      "headline": null,
+      "summary": null,
+      "pub_date": null,
+      "sentiment": "neutral",
+      "digest_summary": "No recent XLF news headlines parsed; defaulting to neutral news signal.",
+      "analysis": {
+        "article_count": 0,
+        "bullish_count": 0,
+        "bearish_count": 0,
+        "neutral_count": 0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.0,
+        "net_sentiment_score": 0,
+        "dominant_sentiment": "neutral",
+        "matched_bull_catalysts": [],
+        "matched_bear_catalysts": [],
+        "matched_keywords": []
+      },
+      "articles": []
+    },
+    "XLI": {
+      "etf": "XLI",
+      "headline": null,
+      "summary": null,
+      "pub_date": null,
+      "sentiment": "neutral",
+      "digest_summary": "No recent XLI news headlines parsed; defaulting to neutral news signal.",
+      "analysis": {
+        "article_count": 0,
+        "bullish_count": 0,
+        "bearish_count": 0,
+        "neutral_count": 0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.0,
+        "net_sentiment_score": 0,
+        "dominant_sentiment": "neutral",
+        "matched_bull_catalysts": [],
+        "matched_bear_catalysts": [],
+        "matched_keywords": []
+      },
+      "articles": []
+    },
+    "XLK": {
+      "etf": "XLK",
+      "headline": null,
+      "summary": null,
+      "pub_date": null,
+      "sentiment": "neutral",
+      "digest_summary": "No recent XLK news headlines parsed; defaulting to neutral news signal.",
+      "analysis": {
+        "article_count": 0,
+        "bullish_count": 0,
+        "bearish_count": 0,
+        "neutral_count": 0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.0,
+        "net_sentiment_score": 0,
+        "dominant_sentiment": "neutral",
+        "matched_bull_catalysts": [],
+        "matched_bear_catalysts": [],
+        "matched_keywords": []
+      },
+      "articles": []
+    },
+    "XLP": {
+      "etf": "XLP",
+      "headline": null,
+      "summary": null,
+      "pub_date": null,
+      "sentiment": "neutral",
+      "digest_summary": "No recent XLP news headlines parsed; defaulting to neutral news signal.",
+      "analysis": {
+        "article_count": 0,
+        "bullish_count": 0,
+        "bearish_count": 0,
+        "neutral_count": 0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.0,
+        "net_sentiment_score": 0,
+        "dominant_sentiment": "neutral",
+        "matched_bull_catalysts": [],
+        "matched_bear_catalysts": [],
+        "matched_keywords": []
+      },
+      "articles": []
+    },
+    "XLRE": {
+      "etf": "XLRE",
+      "headline": null,
+      "summary": null,
+      "pub_date": null,
+      "sentiment": "neutral",
+      "digest_summary": "No recent XLRE news headlines parsed; defaulting to neutral news signal.",
+      "analysis": {
+        "article_count": 0,
+        "bullish_count": 0,
+        "bearish_count": 0,
+        "neutral_count": 0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.0,
+        "net_sentiment_score": 0,
+        "dominant_sentiment": "neutral",
+        "matched_bull_catalysts": [],
+        "matched_bear_catalysts": [],
+        "matched_keywords": []
+      },
+      "articles": []
+    },
+    "XLU": {
+      "etf": "XLU",
+      "headline": null,
+      "summary": null,
+      "pub_date": null,
+      "sentiment": "neutral",
+      "digest_summary": "No recent XLU news headlines parsed; defaulting to neutral news signal.",
+      "analysis": {
+        "article_count": 0,
+        "bullish_count": 0,
+        "bearish_count": 0,
+        "neutral_count": 0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.0,
+        "net_sentiment_score": 0,
+        "dominant_sentiment": "neutral",
+        "matched_bull_catalysts": [],
+        "matched_bear_catalysts": [],
+        "matched_keywords": []
+      },
+      "articles": []
+    },
+    "XLV": {
+      "etf": "XLV",
+      "headline": null,
+      "summary": null,
+      "pub_date": null,
+      "sentiment": "neutral",
+      "digest_summary": "No recent XLV news headlines parsed; defaulting to neutral news signal.",
+      "analysis": {
+        "article_count": 0,
+        "bullish_count": 0,
+        "bearish_count": 0,
+        "neutral_count": 0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.0,
+        "net_sentiment_score": 0,
+        "dominant_sentiment": "neutral",
+        "matched_bull_catalysts": [],
+        "matched_bear_catalysts": [],
+        "matched_keywords": []
+      },
+      "articles": []
+    },
+    "XLY": {
+      "etf": "XLY",
+      "headline": null,
+      "summary": null,
+      "pub_date": null,
+      "sentiment": "neutral",
+      "digest_summary": "No recent XLY news headlines parsed; defaulting to neutral news signal.",
+      "analysis": {
+        "article_count": 0,
+        "bullish_count": 0,
+        "bearish_count": 0,
+        "neutral_count": 0,
+        "bull_ratio": 0.0,
+        "bear_ratio": 0.0,
+        "net_sentiment_score": 0,
+        "dominant_sentiment": "neutral",
+        "matched_bull_catalysts": [],
+        "matched_bear_catalysts": [],
+        "matched_keywords": []
+      },
+      "articles": []
+    }
+  }
+}

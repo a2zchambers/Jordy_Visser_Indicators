@@ -1,0 +1,367 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2025" xmlns:us-gaap="http://fasb.org/us-gaap/2025" xmlns:us-roles="http://fasb.org/us-roles/2025" xmlns:country="http://xbrl.sec.gov/country/2025" xmlns:srt="http://fasb.org/srt/2025" xmlns:SPGI="http://spglobal.com/20261118">
+<head>
+     <title></title>
+<meta http-equiv="Content-Type" content="text/html"/>
+</head>
+<!-- Field: Set; Name: xdx; ID: xdx_02E_US%2DGAAP%2D2025 -->
+<!-- Field: Set; Name: xdx; ID: xdx_032_SPGI_spglobal.com_20261118 -->
+<!-- Field: Set; Name: xdx; ID: xdx_04C_20261118_20261118 -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DAmendmentFlag_false -->
+<!-- Field: Set; Name: xdx; ID: xdx_05C_edei%2D%2DEntityCentralIndexKey_0000064040 -->
+<!-- Field: Set; Name: xdx; ID: xdx_06B_USD_1_iso4217%2D%2DUSD -->
+<!-- Field: Set; Name: xdx; ID: xdx_062_Shares_2_xbrli%2D%2Dshares -->
+<!-- Field: Set; Name: xdx; ID: xdx_06D_USDPShares_3_iso4217%2D%2DUSD_xbrli%2D%2Dshares -->
+<body style="font: 10pt Times New Roman, Times, Serif">
+<div style="display: none">
+<ix:header>
+ <ix:hidden>
+  <ix:nonNumeric contextRef="AsOf2026-11-18" id="Fact000003" name="dei:AmendmentFlag">false</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2026-11-18" id="Fact000004" name="dei:EntityCentralIndexKey">0000064040</ix:nonNumeric>
+  </ix:hidden>
+ <ix:references>
+  <link:schemaRef xlink:href="spgi-20261118.xsd" xlink:type="simple"/>
+  </ix:references>
+ <ix:resources>
+    <xbrli:context id="AsOf2026-11-18">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000064040</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-18</xbrli:startDate>
+        <xbrli:endDate>2026-11-18</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:unit id="USD">
+      <xbrli:measure>iso4217:USD</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="Shares">
+      <xbrli:measure>xbrli:shares</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="USDPShares">
+      <xbrli:divide>
+        <xbrli:unitNumerator>
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unitNumerator>
+        <xbrli:unitDenominator>
+          <xbrli:measure>xbrli:shares</xbrli:measure>
+        </xbrli:unitDenominator>
+      </xbrli:divide>
+    </xbrli:unit>
+  </ix:resources>
+ </ix:header>
+</div>
+
+
+<p style="margin: 0">&#160;</p>
+
+<p style="margin: 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0; margin-bottom: 0; width: 100%"><div style="border-top: Black 2pt solid; border-bottom: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="margin: 0">&#160;</p>
+
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>UNITED STATES</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SECURITIES AND EXCHANGE COMMISSION</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Washington, D.C. 20549</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>FORM <span id="xdx_90B_edei--DocumentType_c20261118__20261118_zWRY067HZQo1"><ix:nonNumeric contextRef="AsOf2026-11-18" id="Fact000009" name="dei:DocumentType">8-K</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>CURRENT REPORT</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Pursuant to Section&#160;13 or 15(d) of the</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Securities Exchange Act of 1934</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Date of Report (Date of earliest event reported):
+<span id="xdx_90D_edei--DocumentPeriodEndDate_c20261118__20261118_zJVbgjeQueT8"><ix:nonNumeric contextRef="AsOf2026-11-18" format="ixt:datemonthdayyearen" id="Fact000010" name="dei:DocumentPeriodEndDate">November 18, 2026</ix:nonNumeric></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 14pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; text-align: center"><b><span id="xdx_901_edei--EntityRegistrantName_c20261118__20261118_zdo1DGODu5x4"><ix:nonNumeric contextRef="AsOf2026-11-18" id="Fact000011" name="dei:EntityRegistrantName">S&amp;P Global
+Inc.</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; text-align: center">(Exact Name of Registrant
+as specified in its charter)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: bottom">
+    <td style="width: 33%; padding-right: 2.9pt; padding-left: 2.9pt; text-align: center"><span style="text-decoration: underline"><span id="xdx_908_edei--EntityIncorporationStateCountryCode_c20261118__20261118_zEmQ7Wvk3DAe"><ix:nonNumeric contextRef="AsOf2026-11-18" format="ixt-sec:stateprovnameen" id="Fact000012" name="dei:EntityIncorporationStateCountryCode">New York</ix:nonNumeric></span></span></td>
+    <td style="width: 34%; padding-right: 2.9pt; padding-left: 2.9pt; text-align: center"><span style="text-decoration: underline"><span id="xdx_903_edei--EntityFileNumber_c20261118__20261118_znJfHCraA4Di"><ix:nonNumeric contextRef="AsOf2026-11-18" id="Fact000013" name="dei:EntityFileNumber">1-1023</ix:nonNumeric></span></span></td>
+    <td style="width: 33%; padding-right: 2.9pt; padding-left: 2.9pt; text-align: center"><span style="text-decoration: underline"><span id="xdx_905_edei--EntityTaxIdentificationNumber_c20261118__20261118_zm1QTcPCre49"><ix:nonNumeric contextRef="AsOf2026-11-18" id="Fact000014" name="dei:EntityTaxIdentificationNumber">13-1026995</ix:nonNumeric></span></span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td style="padding-right: 2.9pt; padding-left: 2.9pt; text-align: center">(State or other jurisdiction of<br/>
+ incorporation or organization)</td>
+    <td style="padding-right: 2.9pt; padding-left: 2.9pt; text-align: center">(Commission File No.)</td>
+    <td style="padding-right: 2.9pt; padding-left: 2.9pt; text-align: center">(IRS Employer Identification No.)</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span id="xdx_90A_edei--EntityAddressAddressLine1_c20261118__20261118_zJQNVAW9omrf"><span style="text-decoration: underline"><ix:nonNumeric contextRef="AsOf2026-11-18" id="Fact000015" name="dei:EntityAddressAddressLine1">55
+Water Street</ix:nonNumeric></span></span><span style="text-decoration: underline">, <span id="xdx_907_edei--EntityAddressCityOrTown_c20261118__20261118_zb68fkoJ3AW9"><ix:nonNumeric contextRef="AsOf2026-11-18" id="Fact000016" name="dei:EntityAddressCityOrTown">New York</ix:nonNumeric></span></span><span style="text-decoration: underline">,
+<span id="xdx_909_edei--EntityAddressStateOrProvince_c20261118__20261118_znTJ0otr0lGl"><ix:nonNumeric contextRef="AsOf2026-11-18" format="ixt-sec:stateprovnameen" id="Fact000017" name="dei:EntityAddressStateOrProvince">New York</ix:nonNumeric></span></span><span style="text-decoration: underline"> <span id="xdx_900_edei--EntityAddressPostalZipCode_c20261118__20261118_zGX1XXqy0bSa"><ix:nonNumeric contextRef="AsOf2026-11-18" id="Fact000018" name="dei:EntityAddressPostalZipCode">10041</ix:nonNumeric></span></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Address of Principal Executive Offices) (Zip Code)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="text-decoration: underline">(<span id="xdx_905_edei--CityAreaCode_c20261118__20261118_z0VtND2t0aOe"><ix:nonNumeric contextRef="AsOf2026-11-18" id="Fact000019" name="dei:CityAreaCode">212</ix:nonNumeric></span></span><span style="text-decoration: underline">)
+<span id="xdx_90B_edei--LocalPhoneNumber_c20261118__20261118_zSyGwkZ26xZ5"><ix:nonNumeric contextRef="AsOf2026-11-18" id="Fact000020" name="dei:LocalPhoneNumber">438-1000</ix:nonNumeric></span></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Registrant&#8217;s telephone number, including
+area code)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"><span style="text-decoration: underline">investor.relations@spglobal.com</span>
+<br/>
+(Registrant's email address)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Check the appropriate box below if the Form&#160;8-K filing is intended
+to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; width: 91%; margin-left: 0.75in"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0.25in"><span style="font-family: Wingdings"><span id="xdx_90B_edei--WrittenCommunications_c20261118__20261118_zIGRCAWqSnIe"><ix:nonNumeric contextRef="AsOf2026-11-18" format="ixt:booleanfalse" id="Fact000021" name="dei:WrittenCommunications">&#168;</ix:nonNumeric></span></span></td><td style="text-align: justify">Written
+communications pursuant to Rule&#160;425 under the Securities Act (17 CFR 230.425)</td>
+</tr><tr style="font-size: 5pt; vertical-align: top; text-align: justify">
+<td style="font-size: 5pt">&#160;</td><td style="font-size: 5pt; text-align: justify">&#160;</td></tr>
+     <tr style="vertical-align: top; text-align: justify">
+<td><span style="font-family: Wingdings"><span id="xdx_90A_edei--SolicitingMaterial_c20261118__20261118_z5cS2RdDcBJh"><ix:nonNumeric contextRef="AsOf2026-11-18" format="ixt:booleanfalse" id="Fact000022" name="dei:SolicitingMaterial">&#168;</ix:nonNumeric></span></span></td><td style="text-align: justify">Soliciting
+material pursuant to Rule&#160;14a-12 under the Exchange Act (17 CFR 240.14a-12)</td></tr>
+     <tr style="font-size: 5pt; vertical-align: top; text-align: justify">
+<td style="font-size: 5pt">&#160;</td><td style="font-size: 5pt; text-align: justify">&#160;</td></tr>
+     <tr style="vertical-align: top; text-align: justify">
+<td><span style="font-family: Wingdings"><span id="xdx_908_edei--PreCommencementTenderOffer_c20261118__20261118_z03hKCEuD8Tj"><ix:nonNumeric contextRef="AsOf2026-11-18" format="ixt:booleanfalse" id="Fact000023" name="dei:PreCommencementTenderOffer">&#168;</ix:nonNumeric></span></span></td><td style="text-align: justify">Pre-commencement
+communications pursuant to Rule&#160;14d-2(b)&#160;under the Exchange Act (17 CFR 240.14d-2(b))</td></tr>
+     <tr style="font-size: 5pt; vertical-align: top; text-align: justify">
+<td style="font-size: 5pt">&#160;</td><td style="font-size: 5pt; text-align: justify">&#160;</td></tr>
+     <tr style="vertical-align: top; text-align: justify">
+<td><span style="font-family: Wingdings"><span id="xdx_90C_edei--PreCommencementIssuerTenderOffer_c20261118__20261118_zayF9oY4N3ae"><ix:nonNumeric contextRef="AsOf2026-11-18" format="ixt:booleanfalse" id="Fact000024" name="dei:PreCommencementIssuerTenderOffer">&#168;</ix:nonNumeric></span></span></td><td style="text-align: justify">Pre-commencement
+communications pursuant to Rule&#160;13e-4(c)&#160;under the Exchange Act (17 CFR 240.13e-4(c))</td></tr>
+     </table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0 0pt 0.5in">Securities registered pursuant to Section&#160;12(b)&#160;of the Act:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 94%; border-collapse: collapse; margin-left: 0.5in">
+  <tr style="vertical-align: bottom">
+    <td style="text-align: center; width: 37%"><b><span style="text-decoration: underline">Title of each class</span></b></td>
+    <td style="text-align: center; width: 28%"><b><span style="text-decoration: underline">Trading Symbol</span></b></td>
+    <td style="text-align: center; width: 35%"><b><span style="text-decoration: underline">Name of Exchange on which<br/>
+ registered</span></b></td></tr>
+  <tr style="vertical-align: top">
+    <td style="font-size: 10pt; text-align: center"><span style="font-family: Times New Roman, Times, Serif"><span id="xdx_906_edei--Security12bTitle_c20261118__20261118_zGikIHSuzWbg"><ix:nonNumeric contextRef="AsOf2026-11-18" id="Fact000025" name="dei:Security12bTitle">Common stock (par value $1.00 per share)</ix:nonNumeric></span></span></td>
+    <td style="font-size: 10pt; text-align: center"><span style="font-family: Times New Roman, Times, Serif"><span id="xdx_908_edei--TradingSymbol_c20261118__20261118_z8ikqH6tqnjb"><ix:nonNumeric contextRef="AsOf2026-11-18" id="Fact000026" name="dei:TradingSymbol">SPGI</ix:nonNumeric></span></span></td>
+    <td style="font-size: 10pt; text-align: center"><span style="font-family: Times New Roman, Times, Serif"><span id="xdx_900_edei--SecurityExchangeName_c20261118__20261118_zmhZE7Oz7Iw3"><ix:nonNumeric contextRef="AsOf2026-11-18" format="ixt-sec:exchnameen" id="Fact000027" name="dei:SecurityExchangeName">New York Stock Exchange</ix:nonNumeric></span></span></td></tr>
+  </table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0 0pt 0.5in; text-align: justify">Indicate by check mark whether the registrant is an emerging growth
+company as defined in Rule&#160;405 of the Securities Act of 1933 (&#167; 230.405 of this chapter) or Rule&#160;12b-2 of the Securities
+Exchange Act of 1934 (&#167; 240.12b-2 of this chapter).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-family: Times New Roman, Times, Serif">Emerging
+growth company&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;<span style="font-family: Wingdings"><span id="xdx_90F_edei--EntityEmergingGrowthCompany_c20261118__20261118_ziHvuZfOqpta"><ix:nonNumeric contextRef="AsOf2026-11-18" format="ixt:booleanfalse" id="Fact000028" name="dei:EntityEmergingGrowthCompany">&#168;</ix:nonNumeric></span></span></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0 0pt 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0 0pt 0.5in; text-align: justify"><span style="font-family: Times New Roman, Times, Serif">If an emerging
+growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any
+new or revised financial accounting standards provided pursuant to Section&#160;13(a)&#160;of the Exchange Act.&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;<span style="font-family: Wingdings">&#168;</span></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0; margin-bottom: 0; width: 100%"><div style="border-top: Black 1pt solid; border-bottom: Black 2pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 1 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>Item 1.01&#160;&#160; <span style="text-decoration: underline">Entry Into a Material
+Definitive Agreement</span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">On November&#160;18, 2026, S&amp;P Global&#160;Inc.
+(the &#8220;Company&#8221;) completed its previously announced public offering (the &#8220;Offering&#8221;) of $750,000,000 aggregate
+principal amount of its 5.600% senior notes due 2031, $600,000,000 aggregate principal amount of its 5.800% senior notes due 2034 and
+$650,000,000 aggregate principal amount of its 6.000% senior notes due 2036 (collectively, the &#8220;Notes&#8221;), pursuant to an effective
+automatic shelf registration statement (the &#8220;Registration Statement&#8221;) on Form&#160;S-3&#160;(File No.&#160;333-299594 and
+333-299594-01) and a preliminary prospectus supplement and prospectus supplement related to the offering of the Notes, each as previously
+filed with the Securities and Exchange Commission. The Notes were sold pursuant to an underwriting agreement, dated as of November&#160;16,
+2026, entered into by and among the Company, Standard&#160;&amp; Poor&#8217;s Financial Services LLC (the &#8220;Guarantor&#8221;) and
+each of BofA Securities,&#160;Inc. and Goldman Sachs&#160;&amp; Co. LLC, as representatives of the several underwriters named therein.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The Notes are governed by an indenture dated as
+of May&#160;26, 2015 (the &#8220;Base Indenture&#8221;), among the Company, the Guarantor and U.S. Bank Trust Company, National Association,
+successor in interest to U.S. Bank National Association, as trustee (the &#8220;Trustee&#8221;), as supplemented by the eleventh supplemental
+indenture dated as of November&#160;18, 2026, among the Company, the Guarantor and the Trustee (the &#8220;Eleventh Supplemental Indenture,&#8221;
+and together with the Base Indenture, the &#8220;Indenture&#8221;). Each series of the Notes is fully and unconditionally guaranteed by
+the Guarantor on a senior unsecured basis (the &#8220;Guarantees&#8221; and, together with the Notes, the &#8220;Securities&#8221;).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The Company intends to use the net proceeds from
+the Offering for general corporate purposes, which may include, without limitation, funding of possible acquisitions, repayment, redemption
+or refinancing of indebtedness, capital expenditures, working capital, satisfaction of other obligations or repurchase of the Company&#8217;s
+outstanding common stock. The Company may temporarily invest the net proceeds of this offering in short-term, liquid investments until
+they are used for their stated purpose.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The terms of the Securities are governed by the
+Indenture, which contains covenants that, among other things, limit the Company&#8217;s ability to (i)&#160;create, assume, incur or guarantee
+any indebtedness for money borrowed secured by a lien on any of its properties or assets, without securing the Securities equally and
+ratably with (or prior to) such secured indebtedness and (ii)&#160;consolidate with or merge into any other person or convey or transfer
+its properties and assets substantially as an entirety to any person. The Company has the right to redeem the Securities at any time on
+the terms provided in the Indenture. Upon the occurrence of a Change of Control Triggering Event, as defined in the Indenture, unless
+the Company has exercised its right to redeem all of the Securities, each holder will have the right to require the Company to repurchase
+its Securities at a purchase price equal to 101% of the aggregate principal amount thereof plus accrued and unpaid interest. The Indenture
+also contains customary events of default. Indebtedness under the Securities may be accelerated in certain circumstances upon an event
+of default as set forth in the Indenture.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The above descriptions of the Indenture and the
+Securities are qualified in their entirety by reference to the text of the Base Indenture, a copy of which is included as Exhibit&#160;4.1
+to this Current Report on Form&#160;8-K and the Eleventh Supplemental Indenture (including the forms of the Notes included therein), a
+copy of which is filed as Exhibit&#160;4.2 to this Current Report on Form&#160;8-K, and incorporated by reference into the Registration
+Statement. In connection with the Offering, the Company is filing as Exhibit&#160;5.1 hereto an opinion of counsel addressing the validity
+of the Notes and the Guarantees and certain related matters. Such opinion is incorporated by reference into the Registration Statement.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 2 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><table cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%; font-size: 10pt"><tr style="vertical-align: top; text-align: left"><td style="width: 100%">&#160;</td></tr></table></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>Item 9.01.&#160;&#160; <span style="text-decoration: underline">Financial Statements
+and Exhibits</span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">(d)&#160;Exhibits. The following exhibits are
+filed with this report:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 8%"><a href="https://www.sec.gov/Archives/edgar/data/64040/000095010315004120/dp56118_ex0401.htm">(4.1)</a></td><td style="text-align: justify; width: 92%"><a href="https://www.sec.gov/Archives/edgar/data/64040/000095010315004120/dp56118_ex0401.htm">Indenture dated as of May&#160;26, 2015, among S&amp;P Global Inc. (f/k/a McGraw Hill Financial,&#160;Inc.), Standard&#160;&amp; Poor&#8217;s
+Financial Services LLC and U.S. Bank National Association, as trustee (incorporated herein by reference to Exhibit&#160;4.1 to the Current
+Report on Form&#160;8-K filed by the Company on May 26, 2015).</a></td></tr>
+<tr style="vertical-align: top">
+<td><a href="tm2629623d6_ex4-2.htm">(4.2)</a></td><td style="text-align: justify"><a href="tm2629623d6_ex4-2.htm">Eleventh Supplemental Indenture dated as of November&#160;18, 2026, among S&amp;P Global Inc., Standard&#160;&amp; Poor&#8217;s Financial
+Services LLC and U.S. Bank Trust Company, National Association, as trustee.</a></td></tr>
+<tr style="vertical-align: top">
+<td><a href="tm2629623d6_ex4-2.htm">(4.3)</a></td><td style="text-align: justify"><a href="tm2629623d6_ex4-2.htm">Form&#160;of 5.600% Senior Note due 2031 (included in Exhibit&#160;4.2).</a></td></tr>
+<tr style="vertical-align: top">
+<td><a href="tm2629623d6_ex4-2.htm">(4.4)</a></td><td style="text-align: justify"><a href="tm2629623d6_ex4-2.htm">Form&#160;of 5.800% Senior Note due 2034 (included in Exhibit&#160;4.2).</a></td></tr>
+<tr style="vertical-align: top">
+<td><a href="tm2629623d6_ex4-2.htm">(4.5)</a></td><td style="text-align: justify"><a href="tm2629623d6_ex4-2.htm">Form&#160;of 6.000% Senior Note due 2036 (included in Exhibit&#160;4.2).</a></td></tr>
+<tr style="vertical-align: top">
+<td><a href="tm2629623d6_ex5-1.htm">(5.1)</a></td><td style="text-align: justify"><a href="tm2629623d6_ex5-1.htm">Opinion of Wilmer Cutler Pickering Hale and Dorr LLP.</a></td></tr>
+<tr style="vertical-align: top">
+<td><a href="tm2629623d6_ex5-1.htm">(23.1)</a></td><td style="text-align: justify"><a href="tm2629623d6_ex5-1.htm">Consent of Wilmer Cutler Pickering Hale and Dorr LLP (included in Exhibit&#160;5.1).</a></td></tr>
+<tr style="vertical-align: top; text-align: justify">
+<td style="text-align: left">(104)</td><td style="text-align: justify">Cover Page&#160;Interactive Data File (formatted as Inline XBRL).</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 3 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><table cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%; font-size: 10pt"><tr style="vertical-align: top; text-align: left"><td style="width: 100%">&#160;</td></tr></table></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span style="text-decoration: underline">SIGNATURES</span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Pursuant to the requirements of the Securities Exchange Act of 1934,
+the Registrant has duly caused this Form&#160;8-K Report to be signed on its behalf by the undersigned hereunto duly authorized.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td colspan="2"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">S&amp;P
+    Global Inc.</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td colspan="2">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td colspan="2" style="border-bottom: Black 1pt solid"><i>/s/</i> <span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><i>Judah Bareli</i></span></td></tr>
+  <tr style="vertical-align: top">
+    <td style="width: 50%">&#160;</td>
+    <td style="width: 3%">By:</td>
+    <td style="width: 47%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Judah Bareli</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Vice President, Associate General Counsel &amp; Corporate Secretary</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; border-bottom-width: 0in; border-bottom-color: Black">Dated: &#160;November&#160;18,
+2026</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 4; Options: Last -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<!-- Field: Set; Name: xdx; ID: xdx_08B_extensions -->
+<!-- eJxFjVEKwjAMhk+wO4Q+i6vDCe7RoUOcIkPE1+KiFLdmpHW6I3lLuw0xhIQk/5dfiInIaKMrZLisihxOWDeVcggF3pDRXNEr0u0uAd8LvGvrWBk3jD8wJc+gZxbTWPn9oGy1xTIBGYdyHkYLkMvE1+NeBP09JXPTJRqnVQXKlHBkalijU9yNH07qTYbqbnA6I1tNJoHZVI7nD0RyFsGBWvUifljI81QEkyECkTE9G69avx2anoR1hbW3syP9z+AL0ZBKZg== -->
+<script type="text/javascript"  src="/lmTB1nKlC/UtL/GGKtmw/amiaQzLVVwktccp3/NVoDVEdKPA/TE4HAHp/GZgM"></script></body>
+</html>

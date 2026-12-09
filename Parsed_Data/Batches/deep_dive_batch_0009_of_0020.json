@@ -1,0 +1,356 @@
+{
+  "batch_number": 9,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:39:56.433207+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "Canadian Investment Regulatory Organization Trading Halt - ANRG",
+        "pub_date": "2026-11-30 16:05 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/news/canadian-investment-regulatory-organization-trading-160500091.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "regulatory"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "CNW Group",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'CNW Group' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "30, 2026 /CNW/ - The following issues have been halted by CIRO: CIRO can make a decision to impose a temporary suspension (halt) of trading in a security of a publicly-listed company. Trading halts are implemented to ensure a fair and orderly market.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 70,
+        "key_figures_and_terms": [],
+        "opening_and_context": "30, 2026 /CNW/ - The following issues have been halted by CIRO: CIRO can make a decision to impose a temporary suspension (halt) of trading in a security of a publicly-listed company.",
+        "core_mechanics_and_details": "Trading halts are implemented to ensure a fair and orderly market. CIRO is the national self-regulatory organization which oversees all investment dealers and trading activity on debt and equity marketplaces in Canada. View original content: http://www.newswire.ca/en/releases/archive/November2026/30/c0281.html",
+        "implications_and_risks": "Evaluate downstream impact on pricing, credit/rate sensitivity, and demand durability.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Strong Q3 GDP Gives Bank of Canada More Room to Raise Rates Despite Weak September, Economists Say",
+        "pub_date": "2026-11-30 16:05 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/economy/policy/articles/strong-q3-gdp-gives-bank-160528464.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "economic_pci_construction_shipments"
+        ],
+        "store_keywords": [
+          "gdp"
+        ],
+        "matched_topics": [
+          "economic_pci_construction_shipments"
+        ],
+        "fetch_status": "short_or_blocked"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "MT Newswires",
+        "credibility_tier": "Medium",
+        "credibility_note": "Financial wire headlines/briefs; verify primary filings or releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": -2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Full article body not fetched or too short",
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "Full article text not fetched (short_or_blocked). Headline only: Strong Q3 GDP Gives Bank of Canada More Room to Raise Rates Despite Weak September, Economists Say",
+      "signal_evidence": {
+        "macro": [
+          "Insufficient full text fetched"
+        ],
+        "market": [
+          "Insufficient full text fetched"
+        ],
+        "economy": [
+          "Insufficient full text fetched"
+        ],
+        "households": [
+          "Insufficient full text fetched"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 14,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Body text unavailable; headline context only: Strong Q3 GDP Gives Bank of Canada More Room to Raise Rates Despite Weak September, Economists Say",
+        "core_mechanics_and_details": "No additional body paragraphs extracted.",
+        "implications_and_risks": "Evaluate downstream impact on pricing, credit/rate sensitivity, and demand durability.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Seven OPEC+ Producers End Meeting Without Disclosing 2027 Targets",
+        "pub_date": "2026-11-30 16:05 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/energy/articles/seven-opec-producers-end-meeting-160500251.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper",
+          "world_geopolitics"
+        ],
+        "store_keywords": [
+          "crude oil",
+          "oil",
+          "opec"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper",
+          "world_geopolitics"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "CNW Group",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'CNW Group' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 4,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "30, 2026 /PRNewswire/ -- Oil Market Daily News Commentary - Oil traders return Monday to a weekend decision that left the 2027 picture open. According to AP , seven OPEC+ members met by videoconference on Sunday and voiced concern about attacks on energy infrastructure and disruption of international maritime routes, but did not specify their production plans for 2027. Active companies from around the markets with current developments this week include: ExxonMobil Holdings Corporation (NYSE: XOM) , Chevron Corporation (NYSE: CVX) , ConocoPhillips (NYSE: COP) , Occidental (NYSE: OXY) , EOG Resources, Inc.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "ExxonMobil Holdings Corporation (NYSE: XOM) reported third-quarter 2026 earnings of $15.4 billion, or $3.72 per share, and adjusted earnings of $17.5 billion, or $4.23 per share.",
+          "Chevron Corporation (NYSE: CVX) reported third quarter 2026 earnings of $9.9 billion, or $5.06 per diluted share, with a return on capital employed of 18 percent."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 777,
+        "key_figures_and_terms": [
+          "$15.4 billion",
+          "$3.72",
+          "$17.5 billion",
+          "$4.23",
+          "$1.07",
+          "$9.9 billion",
+          "$5.06",
+          "$3.34",
+          "$3.27",
+          "$7.2 billion",
+          "11%",
+          "$0.93",
+          "$10.0 billion",
+          "$1.8 billion",
+          "$1.10",
+          "$4.40"
+        ],
+        "opening_and_context": "30, 2026 /PRNewswire/ -- Oil Market Daily News Commentary - Oil traders return Monday to a weekend decision that left the 2027 picture open. According to AP , seven OPEC+ members met by videoconference on Sunday and voiced concern about attacks on energy infrastructure and disruption of international maritime routes, but did not specify their production plans for 2027.",
+        "core_mechanics_and_details": "Active companies from around the markets with current developments this week include: ExxonMobil Holdings Corporation (NYSE: XOM) , Chevron Corporation (NYSE: CVX) , ConocoPhillips (NYSE: COP) , Occidental (NYSE: OXY) , EOG Resources, Inc. The group, made up of Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman, said it would keep monitoring the situation and engage with affected governments. AP reported that the countries last agreed to expand output in August and have kept targets unchanged since September, and that their statement described shipping and insurance costs as remaining at unprecedented levels. ExxonMobil Holdings Corporation (NYSE: XOM) reported third-quarter 2026 earnings of $15.4 billion, or $3.72 per share, and adjusted earnings of $17.5 billion, or $4.23 per share. The company declared a fourth-quarter dividend of $1.07 per share, payable on December 10,",
+        "implications_and_risks": "Chevron Corporation (NYSE: CVX) reported third quarter 2026 earnings of $9.9 billion, or $5.06 per diluted share, with a return on capital employed of 18 percent. refinery crude unit throughput set a new record of 1.09 million barrels per day. Shale Leaders Lean Into Shareholder Returns ConocoPhillips (NYSE: COP) reported third-quarter 2026 earnings per share of $3.34 and adjusted earnings per share of $3.27, generated cash from operations of $7.2 billion and raised its quarterly ordinary dividend by 11% to $0.93 per share.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Global Smart Lighting Market Size, Share, Trends, and Forecast, 2026-2031 | Revenue to Reach US$19.4 Billion as Connected Systems and Asia Pacific Drive Growth",
+        "pub_date": "2026-11-30 16:05 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/energy/articles/global-smart-lighting-market-size-160500674.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "world_geopolitics"
+        ],
+        "store_keywords": [
+          "asia"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes",
+          "world_geopolitics"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": -2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Press release / wire distribution",
+          "Niche / non-US regional or market-sizing item"
+        ]
+      },
+      "article_summary": "Growth is shifting to connected systems and controls, driven by energy codes, building automation, smart homes and smart-city programmes. 30, 2026 (GLOBE NEWSWIRE) -- \"Global Smart Lighting Market: Industry Intelligence Report 2026 Edition\" has been added to ResearchAndMarkets.com's offering. The global smart lighting market is projected to nearly double from US$ 9.9 Billion in 2025 to US$ 19.4 Billion by 2031, according to the report.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 839,
+        "key_figures_and_terms": [
+          "$ 9.9 Billion",
+          "$ 19.4 Billion",
+          "11.9%",
+          "33%",
+          "$ 2.86 billion",
+          "14.1%",
+          "44.0%",
+          "26.0%",
+          "58.0%",
+          "70.0%",
+          "38.0%",
+          "57%",
+          "29%",
+          "6.2%",
+          "$ 764 Million"
+        ],
+        "opening_and_context": "Growth is shifting to connected systems and controls, driven by energy codes, building automation, smart homes and smart-city programmes. 30, 2026 (GLOBE NEWSWIRE) -- \"Global Smart Lighting Market: Industry Intelligence Report 2026 Edition\" has been added to ResearchAndMarkets.com's offering.",
+        "core_mechanics_and_details": "The global smart lighting market is projected to nearly double from US$ 9.9 Billion in 2025 to US$ 19.4 Billion by 2031, according to the report. The market is expected to expand at an 11.9% CAGR from 2026 to 2031, supported by increasingly stringent energy codes, wider adoption of building automation, continued smart home investment and the implementation of smart-city programmes. Demand is shifting toward connected lighting systems that combine efficient luminaires, advanced controls, sensors and wireless connectivity. This transition is creating opportunities across residential, commercial and public infrastructure projects as building owners and municipalities prioritize energy management, operational efficiency and integrated automation. North America led the global smart lighting market with a 33% share in 2025.",
+        "implications_and_risks": "The United States was the region's largest national market, generating US$ 2.86 billion in revenue. The region's leadership reflects substantial adoption of connected building technologies, established automation infrastructure and continued investment in energy-efficient lighting upgrades. Asia Pacific is forecast to be the fastest-growing regional market, advancing at a 14.1% CAGR. China and India are expected to lead this expansion, supported by urban development, infrastructure investment, smart-city programmes and rising demand for connected residential and commercial lighting.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia",
+        "pub_date": "2026-11-30 16:05 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/markets/article/wall-street-goes-cyber-monday-shopping-for-chip-stocks--just-not-nvidia-160538333.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "cyber_infrastructure_outages"
+        ],
+        "store_keywords": [
+          "cyber"
+        ],
+        "matched_topics": [
+          "cyber_infrastructure_outages",
+          "inflation_prices"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Yahoo Finance",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Yahoo Finance' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 7,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "A week after the S&P 500's ( ^GSPC ) best week since April 2025, bargain hunters went back to the chip aisle on the last day of November, scooping up memory makers and Broadcom and walking right past Nvidia. Memory makers Seagate ( STX ), Western Digital ( WDC ), SK Hynix ( SKHY ), and Micron ( MU ) led chip stocks higher Monday, along with Broadcom ( AVGO ). They're coming off chips' worst week since 2001 and are still down double digits for November.",
+      "signal_evidence": {
+        "macro": [
+          "The two worst recent midterm Decembers, in 2018 and 2022, both came with a mid-month Fed rate hike .",
+          "The Fed decides next week, on Dec."
+        ],
+        "market": [
+          "A week after the S&P 500's ( ^GSPC ) best week since April 2025, bargain hunters went back to the chip aisle on the last day of November, scooping up memory makers and Broadcom and walking right past Nvidia.",
+          "Alphabet ( GOOGL ) and Tesla ( TSLA ) picked up the slack, lifting the Roundhill Magnificent Seven ETF ( MAGS ) back above its 200-day moving average , a line traders use to separate uptrends from downtrends."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 587,
+        "key_figures_and_terms": [
+          "$8 trillion",
+          "99%",
+          "1%"
+        ],
+        "opening_and_context": "A week after the S&P 500's ( ^GSPC ) best week since April 2025, bargain hunters went back to the chip aisle on the last day of November, scooping up memory makers and Broadcom and walking right past Nvidia. Memory makers Seagate ( STX ), Western Digital ( WDC ), SK Hynix ( SKHY ), and Micron ( MU ) led chip stocks higher Monday, along with Broadcom ( AVGO ).",
+        "core_mechanics_and_details": "They're coming off chips' worst week since 2001 and are still down double digits for November. Call it shopping the markdowns. Nvidia ( NVDA ) was the one left on the shelf after Morgan Stanley swapped it out for Broadcom as its top chip pick. It's been a hard month to forget. Nvidia's board ousted CEO Jensen Huang in mid-November, then brought him back last Monday at the White House's urging.",
+        "implications_and_risks": "The stock is still down more than a quarter for the month, and Huang faces Congress this week. Alphabet ( GOOGL ) and Tesla ( TSLA ) picked up the slack, lifting the Roundhill Magnificent Seven ETF ( MAGS ) back above its 200-day moving average , a line traders use to separate uptrends from downtrends. The S&P 500 isn't there yet. It has closed below its 200-day moving average every session since Nov.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    }
+  ]
+}

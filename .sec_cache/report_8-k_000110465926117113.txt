@@ -1,0 +1,374 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2025" xmlns:us-gaap="http://fasb.org/us-gaap/2025" xmlns:us-roles="http://fasb.org/us-roles/2025" xmlns:country="http://xbrl.sec.gov/country/2025" xmlns:srt="http://fasb.org/srt/2025" xmlns:ucb="http://ucbi.com/20261020">
+<head>
+     <title></title>
+<meta http-equiv="Content-Type" content="text/html"/>
+</head>
+<!-- Field: Set; Name: xdx; ID: xdx_02E_US%2DGAAP%2D2025 -->
+<!-- Field: Set; Name: xdx; ID: xdx_039_ucb_ucbi.com_20261020 -->
+<!-- Field: Set; Name: xdx; ID: xdx_04D_20261020_20261020 -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DAmendmentFlag_false -->
+<!-- Field: Set; Name: xdx; ID: xdx_056_edei%2D%2DEntityCentralIndexKey_0000857855 -->
+<!-- Field: Set; Name: xdx; ID: xdx_072_SO_T%2D%2D\DeptFiles%2DiXBRL 8%2DK Covers Templates\+++%2DROOT%2DElement%2D+++\DocumentInformationLineItems.xdxs -->
+<!-- Field: Set; Name: xdx; ID: xdx_06B_USD_1_iso4217%2D%2DUSD -->
+<!-- Field: Set; Name: xdx; ID: xdx_062_Shares_2_xbrli%2D%2Dshares -->
+<!-- Field: Set; Name: xdx; ID: xdx_06D_USDPShares_3_iso4217%2D%2DUSD_xbrli%2D%2Dshares -->
+<body style="font: 10pt Times New Roman, Times, Serif">
+<div style="display: none">
+<ix:header>
+ <ix:hidden>
+  <ix:nonNumeric contextRef="AsOf2026-10-20" id="Fact000003" name="dei:AmendmentFlag">false</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2026-10-20" id="Fact000004" name="dei:EntityCentralIndexKey">0000857855</ix:nonNumeric>
+  </ix:hidden>
+ <ix:references>
+  <link:schemaRef xlink:href="ucb-20261020.xsd" xlink:type="simple"/>
+  </ix:references>
+ <ix:resources>
+    <xbrli:context id="AsOf2026-10-20">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000857855</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-10-20</xbrli:startDate>
+        <xbrli:endDate>2026-10-20</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:unit id="USD">
+      <xbrli:measure>iso4217:USD</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="Shares">
+      <xbrli:measure>xbrli:shares</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="USDPShares">
+      <xbrli:divide>
+        <xbrli:unitNumerator>
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unitNumerator>
+        <xbrli:unitDenominator>
+          <xbrli:measure>xbrli:shares</xbrli:measure>
+        </xbrli:unitDenominator>
+      </xbrli:divide>
+    </xbrli:unit>
+  </ix:resources>
+ </ix:header>
+</div>
+
+
+<p style="margin: 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 12pt; margin-bottom: 3pt; width: 100%"><div style="border-top: Black 2pt solid; border-bottom: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="margin: 0"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>UNITED STATES</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SECURITIES AND EXCHANGE COMMISSION<br/>
+</b>Washington, D.C. 20549</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt; text-align: center">&#160;</p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>FORM <span id="xdx_908_edei--DocumentType_c20261020__20261020_zBt9XWmTX6Tf"><ix:nonNumeric contextRef="AsOf2026-10-20" id="Fact000010" name="dei:DocumentType">8-K</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>CURRENT REPORT</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES
+EXCHANGE ACT OF 1934</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Date of Report (Date of earliest event reported):
+<span id="xdx_90B_edei--DocumentPeriodEndDate_c20261020__20261020_z2lbHlWahlfl"><ix:nonNumeric contextRef="AsOf2026-10-20" format="ixt:datemonthdayyearen" id="Fact000011" name="dei:DocumentPeriodEndDate">October 20, 2026</ix:nonNumeric></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 16pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span id="xdx_901_edei--EntityRegistrantName_c20261020__20261020_zl4ZbEWbynif"><b><ix:nonNumeric contextRef="AsOf2026-10-20" id="Fact000012" name="dei:EntityRegistrantName">UNITED
+COMMUNITY BANKS, INC.</ix:nonNumeric></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Exact name of registrant as specified in its
+charter)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+<tr>
+    <td style="width: 33%; font-weight: normal; text-align: center"><span id="xdx_90A_edei--EntityIncorporationStateCountryCode_c20261020__20261020_zdfETsyu6LCd"><ix:nonNumeric contextRef="AsOf2026-10-20" format="ixt-sec:stateprovnameen" id="Fact000013" name="dei:EntityIncorporationStateCountryCode">Georgia</ix:nonNumeric></span></td>
+    <td style="width: 34%; text-align: center"><span id="xdx_904_edei--EntityFileNumber_c20261020__20261020_zBAx4SqeRXod" style="font-size: 10pt"><ix:nonNumeric contextRef="AsOf2026-10-20" id="Fact000014" name="dei:EntityFileNumber">001-35095</ix:nonNumeric></span></td>
+    <td style="width: 33%; text-align: center"><span id="xdx_906_edei--EntityTaxIdentificationNumber_c20261020__20261020_zN7Van4f81Tk" style="font-size: 10pt"><ix:nonNumeric contextRef="AsOf2026-10-20" id="Fact000015" name="dei:EntityTaxIdentificationNumber">58-1807304</ix:nonNumeric></span></td></tr>
+<tr>
+    <td style="text-align: center"><span style="font-size: 10pt">(State or other jurisdiction of incorporation)</span></td>
+    <td style="text-align: center"><span style="font-size: 10pt">(Commission file number)</span></td>
+    <td style="text-align: center"><span style="font-size: 10pt">(IRS Employer Identification No.)</span></td></tr>
+</table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span id="xdx_904_edei--EntityAddressAddressLine1_c20261020__20261020_zCaBvKdRMlSd"><ix:nonNumeric contextRef="AsOf2026-10-20" id="Fact000016" name="dei:EntityAddressAddressLine1">200
+East Camperdown Way</ix:nonNumeric></span><br/>
+<span id="xdx_908_edei--EntityAddressCityOrTown_c20261020__20261020_zVoht9Z6Ye0a"><ix:nonNumeric contextRef="AsOf2026-10-20" id="Fact000017" name="dei:EntityAddressCityOrTown">Greenville</ix:nonNumeric></span>, <span id="xdx_901_edei--EntityAddressStateOrProvince_c20261020__20261020_zWdoj9po0103"><ix:nonNumeric contextRef="AsOf2026-10-20" format="ixt-sec:stateprovnameen" id="Fact000018" name="dei:EntityAddressStateOrProvince">South
+Carolina</ix:nonNumeric></span> <span id="xdx_908_edei--EntityAddressPostalZipCode_c20261020__20261020_zeE2GeDrk6Rb"><ix:nonNumeric contextRef="AsOf2026-10-20" id="Fact000019" name="dei:EntityAddressPostalZipCode">29601</ix:nonNumeric></span><br/>
+(Address of principal executive offices)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Registrant&#8217;s telephone number, including
+area code:<br/> (<span id="xdx_90A_edei--CityAreaCode_c20261020__20261020_zdf07CB4yws8"><ix:nonNumeric contextRef="AsOf2026-10-20" id="Fact000020" name="dei:CityAreaCode">800</ix:nonNumeric></span>) <span id="xdx_90B_edei--LocalPhoneNumber_c20261020__20261020_zGIqBrt7Noi7"><ix:nonNumeric contextRef="AsOf2026-10-20" id="Fact000021" name="dei:LocalPhoneNumber">822-2651</ix:nonNumeric></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Not applicable<br/>
+(Former name or former address, if changed since last report)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Check the appropriate box below if the Form 8-K
+filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0.25in"/><td style="width: 0.25in; text-align: left"><span id="xdx_903_edei--WrittenCommunications_c20261020__20261020_zKwoHHE14V9f" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-10-20" format="ixt:booleanfalse" id="Fact000022" name="dei:WrittenCommunications">&#168;</ix:nonNumeric></span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif">Written
+                                            communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)</span></td>
+</tr>
+<tr style="vertical-align: top; text-align: justify">
+<td>&#160;</td><td style="text-align: left">&#160;</td><td style="text-align: justify">&#160;</td></tr>
+<tr style="vertical-align: top; text-align: justify">
+<td style="width: 0.25in"/><td style="width: 0.25in; text-align: left"><span id="xdx_909_edei--SolicitingMaterial_c20261020__20261020_zy3uakg2zkR6" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-10-20" format="ixt:booleanfalse" id="Fact000023" name="dei:SolicitingMaterial">&#168;</ix:nonNumeric></span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif">Soliciting
+                                            material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12)</span></td>
+</tr>
+<tr style="vertical-align: top; text-align: justify">
+<td>&#160;</td><td style="text-align: left">&#160;</td><td style="text-align: justify">&#160;</td></tr>
+<tr style="vertical-align: top; text-align: justify">
+<td style="width: 0.25in"/><td style="width: 0.25in; text-align: left"><span id="xdx_905_edei--PreCommencementTenderOffer_c20261020__20261020_zL6XxjMweJE2" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-10-20" format="ixt:booleanfalse" id="Fact000024" name="dei:PreCommencementTenderOffer">&#168;</ix:nonNumeric></span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif">Pre-commencement
+                                            communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b))</span></td>
+</tr>
+<tr style="vertical-align: top; text-align: justify">
+<td>&#160;</td><td style="text-align: left">&#160;</td><td style="text-align: justify">&#160;</td></tr>
+<tr style="vertical-align: top; text-align: justify">
+<td style="width: 0.25in"/><td style="width: 0.25in; text-align: left"><span id="xdx_907_edei--PreCommencementIssuerTenderOffer_c20261020__20261020_zY1qSS76iYF7" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-10-20" format="ixt:booleanfalse" id="Fact000025" name="dei:PreCommencementIssuerTenderOffer">&#168;</ix:nonNumeric></span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif">Pre-commencement
+                                            communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c))</span></td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Securities registered pursuant to Section 12(b)
+of the Act:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+<tr style="vertical-align: bottom">
+    <td style="text-align: center; width: 38%"><span style="font-size: 10pt"><span style="text-decoration: underline">Title of Each Class</span></span></td>
+    <td style="text-align: center; width: 2%">&#160;</td>
+    <td style="text-align: center; width: 20%"><span style="font-size: 10pt"><span style="text-decoration: underline">Trading Symbol(s)</span></span></td>
+    <td style="text-align: center; width: 2%">&#160;</td>
+    <td style="text-align: center; width: 38%"><span style="font-size: 10pt"><span style="text-decoration: underline">Name of Each Exchange on Which Registered</span></span></td></tr>
+<tr style="vertical-align: top">
+    <td style="vertical-align: bottom; padding-top: 3pt; text-align: center"><span id="xdx_90D_edei--Security12bTitle_c20261020__20261020_zb1mBJleauUj"><ix:nonNumeric contextRef="AsOf2026-10-20" id="Fact000026" name="dei:Security12bTitle">Common
+    stock, par value $1 per share</ix:nonNumeric></span></td>
+    <td style="vertical-align: bottom; padding-top: 3pt; text-align: center">&#160;</td>
+    <td style="vertical-align: bottom; padding-top: 3pt; text-align: center"><span id="xdx_900_edei--TradingSymbol_c20261020__20261020_z84mH0UL0Tn8"><ix:nonNumeric contextRef="AsOf2026-10-20" id="Fact000027" name="dei:TradingSymbol">UCB</ix:nonNumeric></span></td>
+    <td style="vertical-align: bottom; padding-top: 3pt; text-align: center">&#160;</td>
+    <td style="vertical-align: bottom; padding-top: 3pt; text-align: center"><span id="xdx_909_edei--SecurityExchangeName_c20261020__20261020_zqTTcJR4Aauc"><ix:nonNumeric contextRef="AsOf2026-10-20" format="ixt-sec:exchnameen" id="Fact000028" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+</table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Indicate by check mark whether the registrant
+is an emerging growth company as defined in as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule
+12b-2 of the Securities Exchange Act of 1934 (&#167;240.12b-2 of this chapter).</p>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Emerging growth company <span id="xdx_909_edei--EntityEmergingGrowthCompany_c20261020__20261020_zUIOLArxzFR1" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-10-20" format="ixt:booleanfalse" id="Fact000029" name="dei:EntityEmergingGrowthCompany">&#168;</ix:nonNumeric></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">If an emerging growth company, indicate by check
+mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting
+standards provided pursuant to Section 13(a) of the Exchange Act. <span style="font-family: Wingdings">&#168;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0; margin-bottom: 0; width: 100%"><div style="border-top: Black 1pt solid; border-bottom: Black 2pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<!-- Field: Page; Sequence: 1 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0in"/><td style="width: 0.75in"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Item
+                            2.02</b></span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Results
+                                            of Operations and Financial Condition.</b></span></td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; margin-left: 0in; text-indent: 0in; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; margin-left: 0.75in; text-indent: 0in; text-align: justify">On
+October&#160;20, 2026, United Community Banks,&#160;Inc. (&#8220;United Community&#8221;) issued a press release announcing financial
+results for its third fiscal quarter of 2026. The press release is furnished as Exhibit&#160;99.1 to this Current Report on Form&#160;8-K.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; margin-left: 0.75in; text-indent: 0in; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; margin-left: 0.75in; text-indent: 0in; text-align: justify">The
+information furnished pursuant to this Item 2.02, including Exhibit&#160;99.1, shall not be deemed &#8220;filed&#8221; for purposes of
+Section&#160;18 of the Securities Exchange Act of 1934 (the &#8220;Exchange Act&#8221;) or otherwise subject to the liabilities under
+Section&#160;18 of the Exchange Act and shall not be deemed to be incorporated by reference into any filing of the Company under the
+Securities Act of 1933 or the Exchange Act.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0 0pt 2.65pt; text-align: justify">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0in"/><td style="width: 0.75in"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Item
+                            7.01</b></span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Regulation
+                                            FD Disclosure.</b></span></td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; margin-left: 0in; text-indent: 0in; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; margin-left: 0.75in; text-indent: 0in; text-align: justify">On
+October&#160;20, 2026, United Community will hold an earnings conference call and webcast at 8:30 a.m.&#160;(Eastern Time) to discuss
+financial results for its third fiscal quarter of 2026. The press release referenced above in Item 2.02 contains information about how
+to access the conference call and webcast. A copy of the slide presentation to be used during the earnings call and webcast is furnished
+as Exhibit&#160;99.2 to this Current Report on Form&#160;8-K. The slide presentation also will be available on our website, <span style="text-decoration: underline">www.ucbi.com</span>,
+under the &#8220;Investor Relations &#8211; Events and Presentations&#8221; section.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; margin-left: 0.75in; text-indent: 0in; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; margin-left: 0.75in; text-indent: 0in; text-align: justify">The
+information furnished pursuant to this Item 7.01, including Exhibit&#160;99.2, shall not be deemed &#8220;filed&#8221; for purposes of
+Section&#160;18 of the Exchange Act or otherwise subject to the liabilities under Section&#160;18 of the Exchange Act and shall not be
+deemed to be incorporated by reference into any filing of the Company under the Securities Act of 1933 or the Exchange Act.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 0in"/><td style="width: 0.75in"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Item
+                            9.01</b></span></td><td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Financial
+                                            Statements and Exhibits.</b></span></td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; margin-left: 0in; text-indent: 0in; text-align: justify"><b>(d)&#160;Exhibits</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; margin-left: 0in; text-indent: 0in; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 2 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"><b>EXHIBIT&#160;INDEX</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: bottom">
+    <td style="border-bottom: Black 1pt solid; text-align: left; width: 8%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Exhibit&#160;No.</b></span></td>
+    <td style="border-bottom: Black 1pt solid; text-align: left; width: 2%">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; text-align: left; width: 90%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Description</b></span></td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: right"><a href="tm2627820d1_ex99-1.htm"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">99.1</span></a></td>
+    <td style="text-align: center">&#160;</td>
+    <td style="text-align: justify"><a href="tm2627820d1_ex99-1.htm"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">United
+    Community Banks,&#160;Inc. Press Release, dated October&#160;20, 2026.</span></a></td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: right">&#160;</td>
+    <td style="text-align: center">&#160;</td>
+    <td style="text-align: justify">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: right"><a href="tm2627820d1_ex99-2.htm"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">99.2</span></a></td>
+    <td style="text-align: center">&#160;</td>
+    <td style="text-align: justify"><a href="tm2627820d1_ex99-2.htm"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Slide
+    presentation to be used during October&#160;20, 2026 earnings call.</span></a></td></tr>
+  <tr style="vertical-align: bottom">
+    <td style="text-align: right">&#160;</td>
+    <td style="text-align: center">&#160;</td>
+    <td style="text-align: justify">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: right"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">104</span></td>
+    <td style="text-align: center">&#160;</td>
+    <td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">The cover page&#160;from
+    this Current Report on Form&#160;8-K, formatted in Inline XBRL.</span></td></tr>
+  </table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 3 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SIGNATURES</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Pursuant to the requirements of the Securities
+Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td colspan="2"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>UNITED COMMUNITY BANKS,&#160;INC.</b></span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td colspan="2">&#160;</td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td colspan="2">&#160;</td></tr>
+  <tr style="vertical-align: bottom">
+    <td style="width: 50%">&#160;</td>
+    <td style="width: 4%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">By:</span></td>
+    <td style="border-bottom: Black 1pt solid; width: 46%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><i>/</i></b><i>s<b>/</b></i> Tom Speir</span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Tom Speir</span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Executive Vice President and</span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Chief Financial Officer</span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td colspan="2">&#160;</td></tr>
+  <tr style="vertical-align: bottom">
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Date:&#160;October&#160;20, 2026</span></td>
+    <td colspan="2">&#160;</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 4; Options: Last -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+
+
+
+<!-- Field: Set; Name: xdx; ID: xdx_08B_extensions -->
+<!-- eJxFjdEKgkAQRb/Afxj2Oco2I/AxKYksQiR6XXSKJd2R2a30k/rLNiUaBobh3nOvEBOR0lbXyHBZ5xkU2LS1cgg5XpHRlOgdyW4fg7853rR1rIwb3h+YkGfQM8uplKUXButTW6xiCFczuZjJCEIZLyM4HUTw1RMyV12hcVrVoEwFJ6aWNTrF/ZhQqI4MNf1QdUa2mkwM82k4ym+Q4VzCkZ7qRXy3kGWJCCbDBCJlerTetekcmi8JmxobX2dH+r/BBwluSpE= -->
+<script type="text/javascript"  src="/lmTB1nKlC/UtL/GGKtmw/amiaQzLVVwktccp3/NVoDVEdKPA/TE4HAHp/GZgM"></script></body>
+</html>

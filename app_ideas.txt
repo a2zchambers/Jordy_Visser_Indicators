@@ -1,0 +1,297 @@
+#Okay I made this into a spot where I can write ideas for app.py
+
+#Good idea. It turns the table from a data dump into a decision-support tool. At 4:05 PM you're not going to scroll back to the framework doc to remember why LITE is in the buy list — you just want to see it next to the price.
+
+#Two layers I'd suggest:
+
+#Column	Content	Example
+#Thesis (static)	Why it's in the list at all	"AI optical interconnect", "Hyperscaler capex = 492 bonds"
+#Signal (dynamic)	Why it's green/yellow/red today	"RSI 22 = oversold", "Below 200d MA = not yet entry", "W+M RSI > 70 = momentum stretched"
+
+#The static thesis is just a dict you define once:
+
+TICKER_THESIS = {
+    "NVDA": "AI compute (call option)",
+    "MU": "AI memory (HBM)",
+    "MRVL": "AI networking/custom silicon",
+    "COHR": "AI optical interconnect",
+    "LITE": "AI optical interconnect",
+    "VST": "AI power demand (nuclear)",
+    "CEG": "AI power demand (nuclear)",
+    "AVGO": "AI networking (call option)",
+    "AMD": "AI compute (secondary)",
+    "TSM": "AI foundry (bottleneck)",
+    "AMZN": "Hyperscaler (492 bonds)",
+    "MSFT": "Hyperscaler (492 bonds)",
+    "GOOGL": "Hyperscaler (492 bonds)",
+    "META": "Hyperscaler (492 bonds)",
+    "CRM": "SaaS (don't give me this garbage)",
+    "ADBE": "SaaS (don't give me this garbage)",
+}
+
+#The dynamic signal auto-generates from the data already in the row:
+
+def get_signal(row):
+    reasons = []
+    if row.get("RSI 14d") is not None and row["RSI 14d"] < 25:
+        reasons.append("Oversold (RSI<25)")
+    if row.get("vs 200d %") is not None:
+        if -2 <= row["vs 200d %"] <= 2:
+            reasons.append("At 200d MA (entry zone)")
+        elif row["vs 200d %"] < -2:
+            reasons.append("Below 200d MA (wait)")
+        elif row["vs 200d %"] > 10:
+            reasons.append("Extended above MA")
+    if row.get("RSI Wk") is not None and row.get("RSI Mo") is not None:
+        if row["RSI Wk"] > 70 and row["RSI Mo"] > 70:
+            reasons.append("Momentum stretched (CP10)")
+    if row.get("20>50") == "❌" and row.get("200d dir") == "↓":
+        reasons.append("MECHANICAL STOP")
+    return " · ".join(reasons) if reasons else "—"
+
+#Then in the table you just add two columns:
+
+#full_df["Thesis"] = full_df["Ticker"].map(TICKER_THESIS).fillna("—")
+#full_df["Signal"] = full_df.apply(get_signal, axis=1)
+
+#Why this is better than a single "Reason" column: the thesis doesn't change (you don't re-decide why NVDA is a call option every day), but the signal changes daily. Keeping them separate means you only have to update the thesis dict when you add/remove tickers, and the signal column is always fresh.
+
+
+
+
+
+Factor V = (Momentum + Value + Quality + BAB)/4
+
+
+
+
+
+Step 1: Get the S&P 500 constituent list — The SEC doesn't publish index membership. You need the current list from S&P Dow Jones Indices (free CSV download) or scrape it. This gives you ~503 tickers.
+
+Step 2: Ticker → CIK
+
+GET https://www.sec.gov/files/company_tickers.json
+
+One JSON file maps every listed ticker to its 10-digit CIK.
+
+Step 3: Pull financials per company
+
+GET https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json
+
+This returns all XBRL facts for that company in one call.  You extract two concepts from facts["us-gaap"]:
+
+Concept tag	What it is
+NetIncomeLoss	Net income (TTM = sum of last 4 quarters)
+RevenueFromContractWithCustomerExcludingAssessedTax	Revenue under ASC 606 (fallback: Revenues)
+
+Each fact has fy, fp, val, end — you filter for the last 4 Q periods to get TTM.
+
+Step 4: Aggregate
+
+total_ni   = sum of all companies' TTM NetIncomeLoss
+total_rev  = sum of all companies' TTM Revenue
+margin     = total_ni / total_rev
+
+Practical constraints:
+
+User-Agent header required — e.g. User-Agent: MyScript admin@myemail.com or you get 403. 
+Rate limit: 10 req/sec — 503 companies at 1/sec ≈ 5 minutes.
+companyfacts is heavy (~2–4 MB per company) because it returns all facts. The lighter alternative is the companyconcept endpoint:
+GET https://data.sec.gov/api/xbrl/companyconcept/CIK{cik}/us-gaap/NetIncomeLoss.json
+
+Same for revenue. Two smaller calls per company instead of one large one.
+
+
+
+
+
+
+
+
+
+Jordy Visser Outline and in the project folder
+Jordy Visser/
+│
+├── app.py
+├── config.py
+|── app_ideas.txt
+|── position.csv
+|── test_app.py
+|── visser_decision_tree.png
+│
+├── ── PARSERS (source scripts) ──
+├── parse_empsit.py
+├── parse_baa10y.py
+├── parse_lsta_loan.py
+├── parse_lsta_timeseries.py
+├── parse_vix6m.py
+├── breadth_rsi.py
+├── Factor_V.py
+├── Individual_Stock_RSI.py
+├── sp500_margin.py
+│
+├── ── SOURCE DATA (inputs to parsers) ──
+├── download.pdf                          ← LSTA fact sheet PDF
+├── Quality Minus Junk Factors Monthly.xlsx  ← QMJ Excel file
+├── sp500_constituents.csv                ← S&P 500 ticker list
+├── Betting_Against_Beta_Equity_Factors_Monthly.xlsx
+├── Value and Momentum Everywhere Factors Monthly.xlsx
+│
+├── ── PARSED DATA (JSON outputs) ──
+├── empsit_data.json
+├── baa10y_data.json
+├── lsta_loan_data.json
+├── lsta_timeseries.json
+├── vix6m_data.json
+|── breadth_rsi.json
+│── sp500_rsi.json
+│── sp500_margin.json
+├── ─── OTHER JSON SOURCES ──
+├── bloomberg_data.json
+├── fundamentals_cache.json
+├── test_data.json
+│
+├── ── RUNTIME FILES (generated by app) ──
+├── daily_log.csv
+├── position.csv
+│
+├── ── CODE MODULES ──
+├── utils/
+│   └── helpers.py
+├── logic/
+│   ├── scoring.py
+│   └── signals.py
+├── data/
+│   └── fetchers.py
+├── ui/
+│   ├── gates.py
+│   ├── dashboard.py
+│   ├── charts.py
+│   └── tree.py
+│
+└── ── VENV / DEPS ──
+└── requirements.txt   
+
+
+
+
+
+
+Last part of config.py
+# ═══════════════════════════════════════════════════════════════
+# 20. GENERATED LISTS (Stage 1 at import; full via function call)
+# ═══════════════════════════════════════════════════════════════
+
+def _load_constituents() -> pd.DataFrame:
+    if not CONSTITUENTS_FILE.exists():
+        raise FileNotFoundError(
+            f"Missing: {CONSTITUENTS_FILE}\n"
+            "Download: curl -o sp500_constituents.csv "
+            '"https://raw.githubusercontent.com/datasets/s-and-p-500-companies/'
+            'refs/heads/main/data/constituents.csv"'
+        )
+    df = pd.read_csv(CONSTITUENTS_FILE)
+    return df[~df["Symbol"].isin(EXCLUDE_TICKERS)]
+
+
+def generate_universe(fundamentals: dict | None = None, indicators: dict | None = None) -> dict:
+    """Full 4-stage classification.
+
+    Args:
+        fundamentals: {ticker: {op_margin, rev_growth, debt_to_equity, mcap_b}}
+                      None = Stage 1 only (AI filter).
+        indicators: {baa_bps, vix6m, lsta_trend, qmj_signal, breadth_rsi}
+                    None = no regime filter.
+
+    Returns:
+        {buy, avoid, watch, regime, classifications, size_multiplier, total}
+    """
+    df = _load_constituents()
+
+    if indicators:
+        regime_info = get_regime(indicators)
+        mods = regime_info["modifiers"]
+    else:
+        regime_info = {"regime": "risk_on", "description": "No indicators provided",
+                       "stress_score": 0, "modifiers": REGIME_MODIFIERS["risk_on"]}
+        mods = regime_info["modifiers"]
+
+    min_ai_rank = AI_LEVELS[mods["min_ai"]]
+
+    buy, avoid, watch = [], [], []
+    classifications = {}
+
+    for _, row in df.iterrows():
+        ticker = row["Symbol"]
+        sub_ind = row.get("GICS_Sub_Industry", "")
+        sector = row.get("GICS_Sector", "")
+        name = row.get("Security", "")
+
+        ai = _get_ai_exposure(ticker, sub_ind)
+        ai_rank = AI_LEVELS.get(ai, 0)
+
+        f = (fundamentals or {}).get(ticker, {})
+        bond = _classify_bond(f.get("debt_to_equity"), f.get("mcap_b"))
+        margin = _classify_margin(f.get("op_margin"), f.get("rev_growth"))
+
+        # Classify
+        if ticker in FORCE_AVOID:
+            group, reason = "avoid", "force_avoid"
+        elif ticker in FORCE_BUY:
+            group, reason = "buy", "force_buy"
+        elif ai_rank < min_ai_rank:
+            group, reason = "avoid", f"ai_{ai} < {mods['min_ai']}"
+        elif bond == "heavy":
+            group, reason = "avoid", "heavy_bonds"
+        elif bond == "moderate" and not mods["allow_moderate_bonds"]:
+            group, reason = "avoid", f"moderate_bonds ({regime_info['regime']})"
+        elif margin == "compressing":
+            group, reason = "avoid", "margin_compressing"
+        elif mods["require_expanding_margin"] and margin != "expanding":
+            group, reason = "watch", f"margin_{margin} (regime requires expanding)"
+        else:
+            group, reason = "buy", f"ai_{ai}, bond_{bond}, margin_{margin}"
+
+        classifications[ticker] = {
+            "name": name,
+            "sector": sector,
+            "sub_industry": sub_ind,
+            "ai_exposure": ai,
+            "bond_risk": bond,
+            "margin_quality": margin,
+            "group": group,
+            "reason": reason,
+        }
+
+        if group == "buy":
+            buy.append(ticker)
+        elif group == "avoid":
+            avoid.append(ticker)
+        else:
+            watch.append(ticker)
+
+    return {
+        "buy": buy,
+        "avoid": avoid,
+        "watch": watch,
+        "regime": regime_info,
+        "classifications": classifications,
+        "size_multiplier": mods["size_multiplier"],
+        "total": len(df),
+    }
+
+
+# ─── Stage 1 at import (no API call, instant) ─────────────────
+_UNIV = generate_universe(fundamentals=None, indicators=None)
+
+BUY_LIST = _UNIV["buy"]
+AVOID_LIST = _UNIV["avoid"]
+WATCH_LIST = _UNIV["watch"]
+UNIVERSE = _UNIV["classifications"]
+TOTAL_TICKERS = _UNIV["total"]
+
+TICKER_THESIS = {
+    t: f"{c['sub_industry']} ({c['ai_exposure']} AI, {c['bond_risk']} bonds, {c['margin_quality']} margin)"
+    for t, c in UNIVERSE.items()
+    if c["group"] in ("buy", "watch")
+}

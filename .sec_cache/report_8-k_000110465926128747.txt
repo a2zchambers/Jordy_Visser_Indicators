@@ -1,0 +1,549 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2025" xmlns:us-gaap="http://fasb.org/us-gaap/2025" xmlns:us-roles="http://fasb.org/us-roles/2025" xmlns:dtr-types="http://www.xbrl.org/dtr/type/2024-01-31" xmlns:country="http://xbrl.sec.gov/country/2025" xmlns:srt="http://fasb.org/srt/2025" xmlns:duk="http://dukeenergy.com/20261116">
+<head>
+     <title></title>
+<meta http-equiv="Content-Type" content="text/html"/>
+</head>
+<!-- Field: Set; Name: xdx; ID: xdx_02E_US%2DGAAP%2D2025 -->
+<!-- Field: Set; Name: xdx; ID: xdx_036_duk_dukeenergy.com_20261116 -->
+<!-- Field: Set; Name: xdx; ID: xdx_048_20261116_20261116 -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DAmendmentFlag_false -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DEntityCentralIndexKey_0001326160 -->
+<!-- Field: Set; Name: xdx; ID: xdx_072_SO_T%2D%2D\DeptFiles%2DiXBRL 8%2DK Covers Templates\+++%2DROOT%2DElement%2D+++\DocumentInformationLineItems.xdxs -->
+<!-- Field: Set; Name: xdx; ID: xdx_06B_USD_1_iso4217%2D%2DUSD -->
+<!-- Field: Set; Name: xdx; ID: xdx_062_Shares_2_xbrli%2D%2Dshares -->
+<!-- Field: Set; Name: xdx; ID: xdx_06D_USDPShares_3_iso4217%2D%2DUSD_xbrli%2D%2Dshares -->
+<body style="font: 10pt Times New Roman, Times, Serif">
+<div style="display: none">
+<ix:header>
+ <ix:hidden>
+  <ix:nonNumeric contextRef="AsOf2026-11-16" id="Fact000003" name="dei:AmendmentFlag">false</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2026-11-16" id="Fact000004" name="dei:EntityCentralIndexKey">0001326160</ix:nonNumeric>
+  </ix:hidden>
+ <ix:references>
+  <link:schemaRef xlink:href="duk-20261116.xsd" xlink:type="simple"/>
+  </ix:references>
+ <ix:resources>
+    <xbrli:context id="AsOf2026-11-16">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001326160</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-16</xbrli:startDate>
+        <xbrli:endDate>2026-11-16</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-162026-11-16_custom_DukeEnergyCarolinasMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001326160</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">duk:DukeEnergyCarolinasMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-16</xbrli:startDate>
+        <xbrli:endDate>2026-11-16</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-162026-11-16_custom_DukeEnergyProgressMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001326160</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">duk:DukeEnergyProgressMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-16</xbrli:startDate>
+        <xbrli:endDate>2026-11-16</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-162026-11-16_us-gaap_CommonStockMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001326160</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">us-gaap:CommonStockMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-16</xbrli:startDate>
+        <xbrli:endDate>2026-11-16</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-162026-11-16_custom_JuniorSubordinatedDebentures5.625CouponDueSeptember2078Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001326160</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">duk:JuniorSubordinatedDebentures5.625CouponDueSeptember2078Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-16</xbrli:startDate>
+        <xbrli:endDate>2026-11-16</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-162026-11-16_custom_DepositoryShareMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001326160</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">duk:DepositoryShareMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-16</xbrli:startDate>
+        <xbrli:endDate>2026-11-16</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-162026-11-16_custom_Percentage310seniornotesdue2028Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001326160</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">duk:Percentage310seniornotesdue2028Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-16</xbrli:startDate>
+        <xbrli:endDate>2026-11-16</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-162026-11-16_custom_Percentage385seniornotesdue2034Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001326160</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">duk:Percentage385seniornotesdue2034Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-16</xbrli:startDate>
+        <xbrli:endDate>2026-11-16</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-162026-11-16_custom_Percentage375seniornotesdue2031Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001326160</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">duk:Percentage375seniornotesdue2031Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-16</xbrli:startDate>
+        <xbrli:endDate>2026-11-16</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-162026-11-16_custom_CorporateUnitsMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001326160</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">duk:CorporateUnitsMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-16</xbrli:startDate>
+        <xbrli:endDate>2026-11-16</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:unit id="USD">
+      <xbrli:measure>iso4217:USD</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="Shares">
+      <xbrli:measure>xbrli:shares</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="USDPShares">
+      <xbrli:divide>
+        <xbrli:unitNumerator>
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unitNumerator>
+        <xbrli:unitDenominator>
+          <xbrli:measure>xbrli:shares</xbrli:measure>
+        </xbrli:unitDenominator>
+      </xbrli:divide>
+    </xbrli:unit>
+  </ix:resources>
+ </ix:header>
+</div>
+
+
+<p style="margin: 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 12pt; margin-bottom: 3pt; width: 100%"><div style="border-top: Black 2pt solid; border-bottom: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="margin: 0">&#160;</p>
+
+<p style="margin: 0pt 0"></p>
+
+<p style="font: 16pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>UNITED STATES</b></p>
+
+<p style="font: 16pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SECURITIES AND EXCHANGE COMMISSION</b></p>
+
+<p style="font: 16pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Washington, D.C. 20549</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 16pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>FORM&#160;<span id="xdx_90B_edei--DocumentType_c20261116__20261116_zCpgASOYD821"><ix:nonNumeric contextRef="AsOf2026-11-16" id="Fact000010" name="dei:DocumentType">8-K</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>CURRENT REPORT</b></p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Pursuant to Section&#160;13 or 15(d)&#160;of
+the</b></p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Securities Exchange Act of 1934</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Date of Report (Date of earliest event reported):
+<span id="xdx_906_edei--DocumentPeriodEndDate_c20261116__20261116_z2J12nSga3aa"><ix:nonNumeric contextRef="AsOf2026-11-16" format="ixt:datemonthdayyearen" id="Fact000011" name="dei:DocumentPeriodEndDate">November 16, 2026</ix:nonNumeric></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+<tr>
+    <td style="border-bottom: Black 1pt solid; vertical-align: bottom; width: 18%; text-align: center; font-size: 10pt"><span style="font: 10pt Times New Roman, Times, Serif"><b>Commission
+    file number</b></span></td>
+    <td style="border-bottom: Black 1pt solid; vertical-align: top; width: 64%; text-align: center"><p style="margin-top: 0; margin-bottom: 0"><b>Registrant,
+                                            State of Incorporation or Organization, <br/>
+Address of Principal Executive Offices and Telephone
+                                            Number</b></p></td>
+    <td style="border-bottom: Black 1pt solid; vertical-align: bottom; width: 18%; text-align: center; font-size: 10pt"><span style="font: 10pt Times New Roman, Times, Serif"><b>IRS Employer<br/>
+ Identification No.</b></span></td></tr>
+<tr>
+    <td style="border-bottom: Black 1pt solid; padding-top: 3pt; vertical-align: bottom; text-align: center; font-size: 10pt; padding-bottom: 3pt">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; padding-top: 3pt; vertical-align: top; text-align: center; padding-bottom: 3pt"><img src="tm2629986d1_8kimg01.jpg" alt="" style="height: 82px; width: 230px"/></td>
+    <td style="border-bottom: Black 1pt solid; padding-top: 3pt; vertical-align: bottom; text-align: center; font-size: 10pt; padding-bottom: 3pt">&#160;</td></tr>
+<tr style="vertical-align: top">
+    <td style="border-bottom: Black 1pt solid; padding-top: 2pt; vertical-align: top; text-align: center; padding-bottom: 2pt"><b><span id="xdx_908_edei--EntityFileNumber_c20261116__20261116_zZeZHkOCQuD4"><ix:nonNumeric contextRef="AsOf2026-11-16" id="Fact000012" name="dei:EntityFileNumber">1-32853</ix:nonNumeric></span></b></td>
+    <td style="border-bottom: Black 1pt solid; padding-top: 2pt; text-align: center; padding-bottom: 2pt">
+        <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+	<p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_908_edei--EntityRegistrantName_c20261116__20261116_z0AtEWQXzqHd"><ix:nonNumeric contextRef="AsOf2026-11-16" id="Fact000013" name="dei:EntityRegistrantName">DUKE ENERGY CORPORATION</ix:nonNumeric></span></b></p>
+        <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(a <span id="xdx_906_edei--EntityIncorporationStateCountryCode_c20261116__20261116_zrcjyxLzC7p9"><ix:nonNumeric contextRef="AsOf2026-11-16" format="ixt-sec:stateprovnameen" id="Fact000014" name="dei:EntityIncorporationStateCountryCode">Delaware</ix:nonNumeric></span> corporation)</p>
+        <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span id="xdx_90A_edei--EntityAddressAddressLine1_c20261116__20261116_z6u2GV3DIevf"><ix:nonNumeric contextRef="AsOf2026-11-16" id="Fact000015" name="dei:EntityAddressAddressLine1">525 South Tryon Street</ix:nonNumeric></span></p>
+        <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span id="xdx_908_edei--EntityAddressCityOrTown_c20261116__20261116_zAEaGmagulIi"><ix:nonNumeric contextRef="AsOf2026-11-16" id="Fact000016" name="dei:EntityAddressCityOrTown">Charlotte</ix:nonNumeric></span>, <span id="xdx_90C_edei--EntityAddressStateOrProvince_c20261116__20261116_zr0xwqymrwTj"><ix:nonNumeric contextRef="AsOf2026-11-16" format="ixt-sec:stateprovnameen" id="Fact000017" name="dei:EntityAddressStateOrProvince">North Carolina</ix:nonNumeric></span> <span id="xdx_906_edei--EntityAddressPostalZipCode_c20261116__20261116_zzBFKkLyyDWe"><ix:nonNumeric contextRef="AsOf2026-11-16" id="Fact000018" name="dei:EntityAddressPostalZipCode">28202</ix:nonNumeric></span></p>
+        <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span id="xdx_902_edei--CityAreaCode_c20261116__20261116_z5EfojjTAGPf"><ix:nonNumeric contextRef="AsOf2026-11-16" id="Fact000019" name="dei:CityAreaCode">800</ix:nonNumeric></span>-<span id="xdx_904_edei--LocalPhoneNumber_c20261116__20261116_zd77FgBbCObd"><ix:nonNumeric contextRef="AsOf2026-11-16" id="Fact000020" name="dei:LocalPhoneNumber">488-3853</ix:nonNumeric></span></p></td>
+    <td style="border-bottom: Black 1pt solid; padding-top: 2pt; vertical-align: top; text-align: center; padding-bottom: 2pt"><b><span id="xdx_907_edei--EntityTaxIdentificationNumber_c20261116__20261116_zB7qs0yChgz8"><ix:nonNumeric contextRef="AsOf2026-11-16" id="Fact000021" name="dei:EntityTaxIdentificationNumber">20-2777218</ix:nonNumeric></span></b></td></tr>
+<tr style="vertical-align: top">
+    <td style="padding-top: 2pt; vertical-align: top; text-align: center; padding-bottom: 2pt"><b><span id="xdx_90A_edei--EntityFileNumber_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyCarolinasMember_zks89Jg6Vope"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyCarolinasMember" id="Fact000022" name="dei:EntityFileNumber">1-04928</ix:nonNumeric></span></b>
+
+
+</td>
+    <td style="padding-top: 2pt; text-align: center; padding-bottom: 2pt"><p style="font: 14pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-size: 14pt"><b><span id="xdx_906_edei--EntityRegistrantName_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyCarolinasMember_zDwPedLKKrL5"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyCarolinasMember" id="Fact000023" name="dei:EntityRegistrantName">DUKE ENERGY CAROLINAS, LLC</ix:nonNumeric></span></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(a <span id="xdx_905_edei--EntityIncorporationStateCountryCode_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyCarolinasMember_zkiXnxIIhvXk"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyCarolinasMember" format="ixt-sec:stateprovnameen" id="Fact000024" name="dei:EntityIncorporationStateCountryCode">North Carolina</ix:nonNumeric></span> limited liability company)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span id="xdx_907_edei--EntityAddressAddressLine1_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyCarolinasMember_zErhFxzBJRw1"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyCarolinasMember" id="Fact000025" name="dei:EntityAddressAddressLine1">525 South Tryon Street</ix:nonNumeric></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span id="xdx_90B_edei--EntityAddressCityOrTown_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyCarolinasMember_zvx7bGEDLSsg"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyCarolinasMember" id="Fact000026" name="dei:EntityAddressCityOrTown">Charlotte</ix:nonNumeric></span>,
+<span id="xdx_90E_edei--EntityAddressStateOrProvince_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyCarolinasMember_zUHrLulZf82a"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyCarolinasMember" format="ixt-sec:stateprovnameen" id="Fact000027" name="dei:EntityAddressStateOrProvince">North
+Carolina</ix:nonNumeric></span> <span id="xdx_901_edei--EntityAddressPostalZipCode_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyCarolinasMember_zwGIfunPE62i"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyCarolinasMember" id="Fact000028" name="dei:EntityAddressPostalZipCode">28202</ix:nonNumeric></span></p>
+
+<p style="margin: 0pt 0"><span id="xdx_90D_edei--CityAreaCode_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyCarolinasMember_zY25lI5gvUkg"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyCarolinasMember" id="Fact000029" name="dei:CityAreaCode">800</ix:nonNumeric></span>-<span id="xdx_901_edei--LocalPhoneNumber_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyCarolinasMember_z28hiOfs8eR3"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyCarolinasMember" id="Fact000030" name="dei:LocalPhoneNumber">488-3853</ix:nonNumeric></span></p>
+
+</td>
+    <td style="padding-top: 2pt; vertical-align: top; text-align: center; padding-bottom: 2pt"><b><span id="xdx_906_edei--EntityTaxIdentificationNumber_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyCarolinasMember_ziVfeqWBFiub"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyCarolinasMember" id="Fact000031" name="dei:EntityTaxIdentificationNumber">56-0205520</ix:nonNumeric></span></b>
+
+
+</td></tr>
+
+<tr style="vertical-align: bottom">
+    <td style="border-top: black 1pt solid; padding-top: 2pt; vertical-align: top; font-size: 10pt; text-align: center; padding-bottom: 2pt"><b><span id="xdx_906_edei--EntityFileNumber_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyProgressMember_zWfjdNcJmtxg"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyProgressMember" id="Fact000032" name="dei:EntityFileNumber">1-3382</ix:nonNumeric></span></b></td>
+    <td style="border-top: black 1pt solid; padding-top: 2pt; vertical-align: top; font-size: 10pt; text-align: center; padding-bottom: 2pt"><p style="margin-top: 0; margin-bottom: 0"><span style="font-size: 14pt"><b><span id="xdx_90C_edei--EntityRegistrantName_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyProgressMember_z0mqywO7bTYh"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyProgressMember" id="Fact000033" name="dei:EntityRegistrantName">DUKE
+ENERGY PROGRESS, LLC</ix:nonNumeric></span></b></span></p>
+                                                                                                                  <p style="margin-top: 0; margin-bottom: 0"><span style="font-size: 14pt"><b></b></span>(a <span id="xdx_900_edei--EntityIncorporationStateCountryCode_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyProgressMember_zGw7KXFZPNSj"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyProgressMember" format="ixt-sec:stateprovnameen" id="Fact000034" name="dei:EntityIncorporationStateCountryCode">North Carolina</ix:nonNumeric></span> limited liability company)</p>
+                                                                                                                   <p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"><span id="xdx_90B_edei--EntityAddressAddressLine1_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyProgressMember_z4HVTdfxENne"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyProgressMember" id="Fact000035" name="dei:EntityAddressAddressLine1">411 Fayetteville Street</ix:nonNumeric></span></p>
+                              <p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"><span id="xdx_90B_edei--EntityAddressCityOrTown_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyProgressMember_zm2LVfiPkWi7"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyProgressMember" id="Fact000036" name="dei:EntityAddressCityOrTown">Raleigh</ix:nonNumeric></span>, <span id="xdx_90E_edei--EntityAddressStateOrProvince_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyProgressMember_znoM4CjDHFS5"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyProgressMember" format="ixt-sec:stateprovnameen" id="Fact000037" name="dei:EntityAddressStateOrProvince">North Carolina</ix:nonNumeric></span> <span id="xdx_909_edei--EntityAddressPostalZipCode_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyProgressMember_zXyfpgKGhSx5"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyProgressMember" id="Fact000038" name="dei:EntityAddressPostalZipCode">27601</ix:nonNumeric></span></p>
+                              <p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"><span id="xdx_909_edei--CityAreaCode_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyProgressMember_zxanMjkw3kI6"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyProgressMember" id="Fact000039" name="dei:CityAreaCode">800</ix:nonNumeric></span>-<span id="xdx_90B_edei--LocalPhoneNumber_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyProgressMember_zT0Mgl8plvgl"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyProgressMember" id="Fact000040" name="dei:LocalPhoneNumber">488-3853</ix:nonNumeric></span></p></td>
+    <td style="border-top: black 1pt solid; padding-top: 2pt; vertical-align: top; font-size: 10pt; text-align: center; padding-bottom: 2pt"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_90A_edei--EntityTaxIdentificationNumber_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DukeEnergyProgressMember_zPXxp0DMlcog"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DukeEnergyProgressMember" id="Fact000041" name="dei:EntityTaxIdentificationNumber">56-0165465</ix:nonNumeric></span></b></span></td></tr>
+
+</table>
+
+<p style="margin: 0">&#160;</p>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: left">Check the appropriate box below if the Form&#160;8-K filing
+is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.55in">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="padding-bottom: 5pt; width: 0.25in"/><td style="padding-bottom: 5pt; width: 0.25in; text-align: left"><span style="font-family: Wingdings"><span id="xdx_901_edei--WrittenCommunications_c20261116__20261116_zVCfxXG6xphj"><ix:nonNumeric contextRef="AsOf2026-11-16" format="ixt:booleanfalse" id="Fact000042" name="dei:WrittenCommunications">&#168;</ix:nonNumeric></span></span></td><td style="padding-bottom: 5pt; vertical-align: middle; text-align: left"><span style="font-family: Times New Roman, Times, Serif">Written
+communications pursuant to Rule&#160;425 under the Securities Act (17 CFR 230.425)</span></td>
+</tr>
+<tr style="vertical-align: top; text-align: justify">
+<td style="padding-bottom: 5pt; width: 0.25in"/><td style="padding-bottom: 5pt; width: 0.25in; text-align: left"><span style="font-family: Wingdings"><span id="xdx_900_edei--SolicitingMaterial_c20261116__20261116_zOvjLREOQeoj"><ix:nonNumeric contextRef="AsOf2026-11-16" format="ixt:booleanfalse" id="Fact000043" name="dei:SolicitingMaterial">&#168;</ix:nonNumeric></span></span></td><td style="padding-bottom: 5pt; vertical-align: middle; text-align: left"><span style="font-family: Times New Roman, Times, Serif">Soliciting
+material pursuant to Rule&#160;14a-12 under the Exchange Act (17 CFR 240.14a-12)</span></td>
+</tr>
+<tr style="vertical-align: top; text-align: justify">
+<td style="padding-bottom: 5pt; width: 0.25in"/><td style="padding-bottom: 5pt; width: 0.25in; text-align: left"><span style="font-family: Wingdings"><span id="xdx_900_edei--PreCommencementTenderOffer_c20261116__20261116_z0gHupFOGAZ1"><ix:nonNumeric contextRef="AsOf2026-11-16" format="ixt:booleanfalse" id="Fact000044" name="dei:PreCommencementTenderOffer">&#168;</ix:nonNumeric></span></span></td><td style="padding-bottom: 5pt; vertical-align: middle; text-align: left"><span style="font-family: Times New Roman, Times, Serif">Pre-commencement
+communications pursuant to Rule&#160;14d-2(b)&#160;under the Exchange Act (17 CFR 240.14d-2(b))</span></td>
+</tr>
+<tr style="vertical-align: top; text-align: justify">
+<td style="width: 0.25in"/><td style="width: 0.25in; text-align: left"><span style="font-family: Wingdings"><span id="xdx_906_edei--PreCommencementIssuerTenderOffer_c20261116__20261116_zx9QdkIOqoR7"><ix:nonNumeric contextRef="AsOf2026-11-16" format="ixt:booleanfalse" id="Fact000045" name="dei:PreCommencementIssuerTenderOffer">&#168;</ix:nonNumeric></span></span></td><td style="vertical-align: middle; text-align: left"><span style="font-family: Times New Roman, Times, Serif">Pre-commencement
+communications pursuant to Rule&#160;13e-4(c)&#160;under the Exchange Act (17 CFR 240.13e-4(c))</span></td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">SECURITIES REGISTERED
+PURSUANT TO SECTION 12(b) OF THE ACT:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+<tr style="vertical-align: bottom">
+    <td style="width: 15%"><b><span style="text-decoration: underline">Registrant</span></b></td>
+    <td style="padding-right: 15pt; width: 45%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span style="text-decoration: underline">Title of each class</span></b></span></td>
+    <td style="width: 15%; vertical-align: bottom; text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span style="text-decoration: underline">Trading
+    <br/>
+Symbol(s)</span></b></span></td>
+    <td style="width: 25%; text-align: left; vertical-align: bottom"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span style="text-decoration: underline">Name
+    of each exchange on<br/>
+which registered</span></b></span></td></tr>
+<tr>
+    <td style="text-align: left; vertical-align: top">Duke Energy</td>
+    <td style="padding-right: 15pt; vertical-align: top"><span style="font: 10pt Times New Roman, Times, Serif"><span id="xdx_902_edei--Security12bTitle_c20261116__20261116__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_znb0XCNtSQx9"><ix:nonNumeric contextRef="From2026-11-162026-11-16_us-gaap_CommonStockMember" id="Fact000046" name="dei:Security12bTitle">Common Stock, $0.001 par value</ix:nonNumeric></span></span></td>
+    <td style="vertical-align: top; text-align: left"><span style="font: 10pt Times New Roman, Times, Serif"><span id="xdx_902_edei--TradingSymbol_c20261116__20261116__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_zu7Oo07p9iw7"><ix:nonNumeric contextRef="From2026-11-162026-11-16_us-gaap_CommonStockMember" id="Fact000047" name="dei:TradingSymbol">DUK</ix:nonNumeric></span></span></td>
+    <td style="vertical-align: top; text-align: left"><span style="font: 10pt Times New Roman, Times, Serif"><span id="xdx_908_edei--SecurityExchangeName_c20261116__20261116__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_zQJ9u9hLvyl"><ix:nonNumeric contextRef="From2026-11-162026-11-16_us-gaap_CommonStockMember" format="ixt-sec:exchnameen" id="Fact000048" name="dei:SecurityExchangeName">New York Stock Exchange LLC</ix:nonNumeric></span></span></td></tr>
+<tr>
+    <td style="text-align: left; vertical-align: top">Duke Energy</td>
+    <td style="padding-right: 15pt; vertical-align: top"><span style="font: 10pt Times New Roman, Times, Serif"><span id="xdx_900_edei--Security12bTitle_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--JuniorSubordinatedDebentures5.625CouponDueSeptember2078Member_zW3ddn7nAIT1"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_JuniorSubordinatedDebentures5.625CouponDueSeptember2078Member" id="Fact000049" name="dei:Security12bTitle">5.625% Junior Subordinated Debentures due September 15, 2078</ix:nonNumeric></span></span></td>
+    <td style="vertical-align: top; text-align: left"><span style="font: 10pt Times New Roman, Times, Serif"><span id="xdx_902_edei--TradingSymbol_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--JuniorSubordinatedDebentures5.625CouponDueSeptember2078Member_zjaI9zpKj5X2"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_JuniorSubordinatedDebentures5.625CouponDueSeptember2078Member" id="Fact000050" name="dei:TradingSymbol">DUKB</ix:nonNumeric></span></span></td>
+    <td style="vertical-align: top; text-align: left"><span style="font: 10pt Times New Roman, Times, Serif"><span id="xdx_90F_edei--SecurityExchangeName_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--JuniorSubordinatedDebentures5.625CouponDueSeptember2078Member_z0xWFaEJKZm4"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_JuniorSubordinatedDebentures5.625CouponDueSeptember2078Member" format="ixt-sec:exchnameen" id="Fact000051" name="dei:SecurityExchangeName">New York Stock Exchange LLC</ix:nonNumeric></span></span></td></tr>
+<tr>
+    <td style="text-align: left; vertical-align: top">Duke Energy</td>
+    <td style="padding-right: 15pt; vertical-align: top"><span id="xdx_90D_edei--Security12bTitle_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DepositoryShareMember_zipVruSNRdq4" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DepositoryShareMember" id="Fact000052" name="dei:Security12bTitle">Depositary
+    Shares</ix:nonNumeric></span> <span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">each representing a 1/1,000<sup>th</sup>
+    interest in a share of 5.75% Series A Cumulative Redeemable Perpetual Preferred Stock, par value $0.001 per share</span></td>
+    <td style="vertical-align: top; text-align: left"><span style="font: 10pt Times New Roman, Times, Serif"><span id="xdx_90E_edei--TradingSymbol_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DepositoryShareMember_zF4MM0W9YYf8"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DepositoryShareMember" id="Fact000053" name="dei:TradingSymbol">DUK PR A</ix:nonNumeric></span></span></td>
+    <td style="vertical-align: top; text-align: left"><span style="font: 10pt Times New Roman, Times, Serif"><span id="xdx_904_edei--SecurityExchangeName_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--DepositoryShareMember_zy9HxcSgC9Bf"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_DepositoryShareMember" format="ixt-sec:exchnameen" id="Fact000054" name="dei:SecurityExchangeName">New York Stock Exchange LLC</ix:nonNumeric></span></span></td></tr>
+<tr>
+    <td style="text-align: left; vertical-align: top">Duke Energy</td>
+    <td style="padding-right: 15pt; vertical-align: top"><span id="xdx_90B_edei--Security12bTitle_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--Percentage310seniornotesdue2028Member_z7RM3W1eVN0f"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_Percentage310seniornotesdue2028Member" id="Fact000055" name="dei:Security12bTitle">3.10% Senior Notes due 2028</ix:nonNumeric></span></td>
+    <td style="vertical-align: top; text-align: left"><span id="xdx_901_edei--TradingSymbol_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--Percentage310seniornotesdue2028Member_zztsmz6BYqH3"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_Percentage310seniornotesdue2028Member" id="Fact000056" name="dei:TradingSymbol">DUK 28A</ix:nonNumeric></span></td>
+    <td style="vertical-align: top; text-align: left"><span id="xdx_908_edei--SecurityExchangeName_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--Percentage310seniornotesdue2028Member_zSkwY5qBYWC2"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_Percentage310seniornotesdue2028Member" format="ixt-sec:exchnameen" id="Fact000057" name="dei:SecurityExchangeName">New York Stock Exchange LLC</ix:nonNumeric></span></td></tr>
+<tr>
+    <td style="text-align: left; vertical-align: top">Duke Energy</td>
+    <td style="padding-right: 15pt; vertical-align: top"><span id="xdx_905_edei--Security12bTitle_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--Percentage385seniornotesdue2034Member_zmFIxU7pywi6"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_Percentage385seniornotesdue2034Member" id="Fact000058" name="dei:Security12bTitle">3.85% Senior Notes due 2034</ix:nonNumeric></span></td>
+    <td style="vertical-align: top; text-align: left"><span id="xdx_902_edei--TradingSymbol_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--Percentage385seniornotesdue2034Member_zhC3LU1Ivhjc"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_Percentage385seniornotesdue2034Member" id="Fact000059" name="dei:TradingSymbol">DUK
+    34</ix:nonNumeric></span></td>
+    <td style="vertical-align: top; text-align: left"><span id="xdx_908_edei--SecurityExchangeName_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--Percentage385seniornotesdue2034Member_zN38EP8LkTG1"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_Percentage385seniornotesdue2034Member" format="ixt-sec:exchnameen" id="Fact000060" name="dei:SecurityExchangeName">New York Stock Exchange LLC</ix:nonNumeric></span></td></tr>
+<tr style="font: 10pt Times New Roman, Times, Serif">
+    <td style="font: 10pt Times New Roman, Times, Serif; text-align: left; vertical-align: top">Duke Energy</td>
+    <td style="font: 10pt Times New Roman, Times, Serif; padding-right: 15pt; vertical-align: top"><span id="xdx_90F_edei--Security12bTitle_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--Percentage375seniornotesdue2031Member_zYWwRfqSSnKh"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_Percentage375seniornotesdue2031Member" id="Fact000061" name="dei:Security12bTitle">3.75% Senior Notes due 2031</ix:nonNumeric></span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; vertical-align: top; text-align: left"><span id="xdx_906_edei--TradingSymbol_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--Percentage375seniornotesdue2031Member_zpcACeFXJa4k"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_Percentage375seniornotesdue2031Member" id="Fact000062" name="dei:TradingSymbol">DUK31A</ix:nonNumeric></span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; vertical-align: top; text-align: left"><span id="xdx_901_edei--SecurityExchangeName_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--Percentage375seniornotesdue2031Member_zRg0vWRMt9h2"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_Percentage375seniornotesdue2031Member" format="ixt-sec:exchnameen" id="Fact000063" name="dei:SecurityExchangeName">New York Stock Exchange LLC</ix:nonNumeric></span></td></tr>
+<tr style="font: 10pt Times New Roman, Times, Serif">
+    <td style="font: 10pt Times New Roman, Times, Serif; text-align: left; vertical-align: top">Duke Energy</td>
+    <td style="font: 10pt Times New Roman, Times, Serif; padding-right: 15pt; vertical-align: top"><span id="xdx_900_edei--Security12bTitle_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--CorporateUnitsMember_zZ4Q1y9PNvx4"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_CorporateUnitsMember" id="Fact000064" name="dei:Security12bTitle">Corporate Units</ix:nonNumeric></span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; vertical-align: top; text-align: left"><span id="xdx_90F_edei--TradingSymbol_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--CorporateUnitsMember_zBiq3kWJduFc"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_CorporateUnitsMember" id="Fact000065" name="dei:TradingSymbol">DUKU</ix:nonNumeric></span></td>
+    <td style="font: 10pt Times New Roman, Times, Serif; vertical-align: top; text-align: left"><span id="xdx_90B_edei--SecurityExchangeName_c20261116__20261116__us-gaap--StatementClassOfStockAxis__custom--CorporateUnitsMember_z9v5Dewhvfm5"><ix:nonNumeric contextRef="From2026-11-162026-11-16_custom_CorporateUnitsMember" format="ixt-sec:exchnameen" id="Fact000066" name="dei:SecurityExchangeName">New York Stock Exchange LLC</ix:nonNumeric></span></td></tr>
+</table>
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: left">Indicate by check mark whether the registrant is an emerging growth
+company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule 12b-2 of the Securities Exchange
+Act of 1934 (&#167;240.12b-2 of this chapter).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Emerging growth company <span style="font-family: Wingdings"><span id="xdx_90A_edei--EntityEmergingGrowthCompany_c20261116__20261116_zsJvXsdeFKql"><ix:nonNumeric contextRef="AsOf2026-11-16" format="ixt:booleanfalse" id="Fact000067" name="dei:EntityEmergingGrowthCompany">&#168;</ix:nonNumeric></span></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: left">If an emerging growth company, indicate by check mark if the
+registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards
+provided pursuant to Section 13(a) of the Exchange Act. <span style="font-family: Wingdings">&#168;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 23.75pt 0pt 5pt; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 23.75pt 0pt 5pt; text-align: justify"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0; margin-bottom: 0; width: 100%"><div style="border-top: Black 1pt solid; border-bottom: Black 2pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 23.75pt 0pt 5pt; text-align: justify"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 23.75pt 0pt 5pt; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 23.75pt 0pt 5pt; text-align: justify"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 23.75pt 0pt 5pt; text-align: justify"></p>
+
+<!-- Field: Page; Sequence: 1 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt"></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-right: 23.75pt; margin-bottom: 0pt; text-align: left">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>Item 8.01 Other Events.</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="background-color: white">On November&#160;16, 2026, the
+North Carolina Utilities Commission (&#8220;NCUC&#8221;) issued written orders (the &#8220;Orders&#8221;) approving the Comprehensive
+Revenue Requirement Settlements (the &#8220;Comprehensive Settlements&#8221;) for Duke Energy Carolinas (&#8220;DEC&#8221;) and Duke Energy
+Progress (&#8220;DEP&#8221;) originally filed on July&#160;17, 2026, and August&#160;5, 2026, respectively, in connection with DEC&#8217;s
+and DEP&#8217;s applications for adjustments of rates and charges and for Performance Based Regulation (&#8220;PBR&#8221;) filed with
+the NCUC on November&#160;20, 2025.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="background-color: white">The Orders approve </span>all
+revenue requirement items resolved in the Comprehensive Settlements <span style="background-color: white">includ</span>ing<span style="background-color: white">,
+among other things, (i)&#160;a return on equity of 9.8% based on a 53% equity component in the capital structure, (ii)&#160;retail rate
+bases of approximately </span>$25.7 billion for DEC and approximately $17.8 billion for DEP for the historic base case, (iii)&#160;<span style="background-color: white">approximately
+</span>$3.8 billion of capital (NC retail allocation) for DEC and approximately $3.4 billion of capital (NC retail allocation) for DEP
+in the two-year multi-year rate plan (&#8220;MYRP&#8221;) along with an annual MYRP refund mechanism, <span style="background-color: white">and
+(iv)&#160;</span>agreement to evaluate a one-year rate case stay out under which DEC and DEP would not file a base rate case earlier than
+November&#160;1, 2028, so long as the NCUC grants deferral of cost of certain new generating assets. The Companies expect to implement
+revised customer rates effective January&#160;1, 2027.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="background-color: white">The Orders also establish a DC
+Schedule applicable to certain data center customers. We are still assessing that portion of the Orders and will continue to engage with
+our customers and other stakeholders to assess implementation.</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">DEC and DEP expect to record one-time pre-tax accounting charges of
+$10 million each as a result of the Orders. These amounts will be recorded in the fourth quarter 2026 and are expected to be treated as
+special items and excluded from adjusted earnings.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">There are no material changes to the Comprehensive Settlements as a
+result of the Orders. Overviews providing additional detail are being filed as Exhibits 99.1 and 99.2, and are incorporated herein by
+reference.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b>Item 9.01. Financial Statements and Exhibits.</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in"><i>(d)</i>&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<i>Exhibits.</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: bottom">
+    <td style="width: 7%"><a href="tm2629986d1_ex99-1.htm" style="-sec-extract: exhibit"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">99.1</span></a></td>
+    <td style="width: 93%"><a href="tm2629986d1_ex99-1.htm" style="-sec-extract: exhibit"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Duke Energy Carolinas, LLC Fact Sheet Regarding 2026 Order.</span></a></td></tr>
+  <tr style="vertical-align: bottom">
+    <td><a href="tm2629986d1_ex99-2.htm" style="-sec-extract: exhibit"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">99.2</span></a></td>
+    <td><a href="tm2629986d1_ex99-2.htm" style="-sec-extract: exhibit"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Duke Energy Progress, LLC Fact Sheet Regarding 2026 Order.</span></a></td></tr>
+  <tr style="vertical-align: bottom">
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">104</span></td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Cover Page Interactive Data File (the cover page XBRL tags are embedded in the Inline XBRL document).</span></td></tr>
+  </table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 2 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt"></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SIGNATURE</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: left; text-indent: 0.5in">Pursuant to the requirements
+of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto
+duly authorized.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td colspan="2" style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>DUKE
+    ENERGY CORPORATION</b></span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td colspan="2" style="text-align: justify">&#160;</td></tr>
+  <tr style="vertical-align: bottom">
+    <td style="width: 50%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Date:
+    November&#160;17, 2026</span></td>
+    <td style="vertical-align: top; text-align: left; width: 5%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">By:</span></td>
+    <td style="border-bottom: Black 1pt solid; width: 45%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">/s/
+    David S. Maltz <b></b></span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Name:
+    </span></td>
+    <td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">David
+    S. Maltz</span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td style="vertical-align: top; text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Title:</span></td>
+    <td style="text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Vice
+    President, Chief Governance Officer, Corporate Secretary and Mergers and Acquisitions</span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td colspan="2">&#160;</td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td colspan="2" style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>DUKE
+    ENERGY CAROLINAS, LLC</b></span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td colspan="2" style="text-align: justify">&#160;</td></tr>
+  <tr style="vertical-align: bottom">
+    <td style="text-align: justify"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Date:
+    November&#160;17, 2026</span></td>
+    <td style="vertical-align: top; text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">By: <b></b></span></td>
+    <td style="border-bottom: Black 1pt solid"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">/s/
+    David S. Maltz</span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td style="text-align: left; vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Name:
+    </span></td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">David
+    S. Maltz</span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td style="text-align: left; vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Title:
+    </span></td>
+    <td style="text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Vice
+    President, Chief Governance Officer, Corporate Secretary and Mergers and Acquisitions</span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td colspan="2">&#160;</td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td colspan="2"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>DUKE ENERGY PROGRESS, LLC</b></span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td colspan="2">&#160;</td></tr>
+  <tr style="vertical-align: bottom">
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Date: November&#160;17, 2026</span></td>
+    <td style="text-align: left; vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">By: </span></td>
+    <td style="border-bottom: Black 1pt solid"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">/s/ David S. Maltz</span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td style="text-align: left; vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Name: </span></td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">David S. Maltz</span></td></tr>
+  <tr style="vertical-align: bottom">
+    <td>&#160;</td>
+    <td style="text-align: left; vertical-align: top"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Title: </span></td>
+    <td style="text-align: left"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Vice President, Chief Governance Officer, Corporate Secretary
+and Mergers and Acquisitions</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<!-- Field: Page; Sequence: 3; Options: Last -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt"></p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+
+<!-- Field: Set; Name: xdx; ID: xdx_08B_extensions -->
+<!-- eJytlNFu2jAUhp+AdziKtLuKOqEBxN0WKOpGGYJumjTtwpBTajXxiWynK4/Ut9xJsgKFpKXTokhR7O/8/28fJ5535o3pUiVo4Men+QRuMM0S6RDmeIsG9QqZiK6+DICfc1wr64zUrnx9LoyIa5Bruu2u5PGSfFAW4wH4/rnongddEP4g7MPs2msV8xHpWxWjdkomIHUMM0OZUeik2VQKN/KRNKWb0uk7GqtIs1xbVNNPEAg/gCk9yN9k7i1MJpHXOiuvljc2lGdMjR4d6qISRgmmbGer6t1dplnl1lE6GGJGVjkym8WdNHiN6RINTwsRdHzxsXD+i3BKKBn4WVG/3pg7ssrvcaTRrDeRNJQoLW2tHWNQcbAFm8ZP8+ONXhu0b9o9cw3Dr5l9zrUis8iXZGIO5jAe4pI3P+fCsN0Nwoi7Q3qY4wIzV8oEotevS1RJwb4W7MSgVINKDlgPtoJQKO6H/H9Kh8udoVmxjFwjp7ZY2GhyaOMcAxHULqvT9sUHtigjTQsYmIYC33c6EXslUD88DNS5qA/UD2udOhcvA52ENZ++y4SMimVdhIZvclv69U7Rv9Rd6VhJ/Q7LmcI4Je2mko+GTMbSFj84qTfvkNh1oHfcAb++A72GrfVfduAk7DBQRCYjw4f+m1Zu9+37IgiOF/IHXj3YtQ== -->
+<script type="text/javascript"  src="/lmTB1nKlC/UtL/GGKtmw/amiaQzLVVwktccp3/NVoDVEdKPA/TE4HAHp/GZgM"></script></body>
+</html>

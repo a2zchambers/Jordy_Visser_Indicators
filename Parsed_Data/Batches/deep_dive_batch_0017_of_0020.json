@@ -1,0 +1,390 @@
+{
+  "batch_number": 17,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:40:27.389893+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "Global Healthcare Contract Manufacturing Organization (CMO) Market Intelligence Report 2026-2031 | Biologics and Asia Pacific Drive 12.0% CAGR Toward $388.1 Billion",
+        "pub_date": "2026-11-30 15:31 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/healthcare/articles/global-healthcare-contract-manufacturing-organization-153100460.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "economic_pci_construction_shipments",
+          "world_geopolitics"
+        ],
+        "store_keywords": [
+          "asia",
+          "manufacturing"
+        ],
+        "matched_topics": [
+          "economic_pci_construction_shipments",
+          "logistics_shipping_transport",
+          "politics_policy_taxes",
+          "sovereign_banking_liquidity_stress",
+          "world_geopolitics"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 2,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "Press release / wire distribution",
+          "Niche / non-US regional or market-sizing item"
+        ]
+      },
+      "article_summary": "Biologics demand, outsourcing and supply chain shifts drive growth, while Asia Pacific's rapid expansion and a fragmented vendor landscape create strategic opportunities. 30, 2026 (GLOBE NEWSWIRE) -- \"Global Healthcare CMO Market: Industry Intelligence Report 2026 Edition\" has been added to ResearchAndMarkets.com's offering. Global Healthcare CMO Market Forecast to Reach US$ 388.1 Billion by 2031 as Outsourcing and Biologics Demand Accelerate",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "The changing supply chain environment is also encouraging companies to diversify manufacturing networks and secure reliable production capacity across multiple regions."
+        ],
+        "economy": [
+          "Biologics demand, outsourcing and supply chain shifts drive growth, while Asia Pacific's rapid expansion and a fragmented vendor landscape create strategic opportunities.",
+          "According to the report, market growth is being driven by increased manufacturing outsourcing among pharmaceutical, biotechnology and medical device companies, alongside expanding biologics pipelines and ongoing supply chain restructuring."
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 896,
+        "key_figures_and_terms": [
+          "$ 388.1 Billion",
+          "$ 196.6 Billion",
+          "12.0%",
+          "38%",
+          "$ 68.73 billion",
+          "14.7%",
+          "26.0%",
+          "24.0%",
+          "22.0%",
+          "50.0%",
+          "72.0%",
+          "22%",
+          "10%",
+          "21.7%",
+          "30.3%"
+        ],
+        "opening_and_context": "Biologics demand, outsourcing and supply chain shifts drive growth, while Asia Pacific's rapid expansion and a fragmented vendor landscape create strategic opportunities. 30, 2026 (GLOBE NEWSWIRE) -- \"Global Healthcare CMO Market: Industry Intelligence Report 2026 Edition\" has been added to ResearchAndMarkets.com's offering.",
+        "core_mechanics_and_details": "Global Healthcare CMO Market Forecast to Reach US$ 388.1 Billion by 2031 as Outsourcing and Biologics Demand Accelerate The Global Healthcare CMO Market is valued at US$ 196.6 Billion in 2025 and is forecast to reach US$ 388.1 Billion by 2031, expanding at a CAGR of 12.0% from 2026 to 2031. According to the report, market growth is being driven by increased manufacturing outsourcing among pharmaceutical, biotechnology and medical device companies, alongside expanding biologics pipelines and ongoing supply chain restructuring. Healthcare companies are increasingly engaging contract manufacturing organizations to access specialized production capabilities, support capacity requirements and manage complex manufacturing operations. This shift is strengthening demand across active pharmaceutical ingredient production, biologics manufacturing, medical device manufacturing and commercial-scale ",
+        "implications_and_risks": "The changing supply chain environment is also encouraging companies to diversify manufacturing networks and secure reliable production capacity across multiple regions. North America leads the Global Healthcare CMO Market, accounting for 38% of total revenue in 2025. The United States remains the principal contributor within the region, generating an estimated US$ 68.73 billion. Its position reflects a substantial pharmaceutical and biotechnology industry, strong demand for outsourced production and established contract manufacturing infrastructure.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Canadian Investment Regulatory Organization Trade Resumption - EMR",
+        "pub_date": "2026-11-30 15:31 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-investment-regulatory-organization-trade-153100464.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "regulatory"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": 0,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "VANCOUVER, British Columbia, Nov. 30, 2026 (GLOBE NEWSWIRE) -- Trading resumes in: Company: Emergent Metals Corp. CIRO can make a decision to impose a temporary suspension (halt) of trading in a security of a publicly-listed company.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 146,
+        "key_figures_and_terms": [],
+        "opening_and_context": "VANCOUVER, British Columbia, Nov. 30, 2026 (GLOBE NEWSWIRE) -- Trading resumes in: Company: Emergent Metals Corp.",
+        "core_mechanics_and_details": "CIRO can make a decision to impose a temporary suspension (halt) of trading in a security of a publicly-listed company. Trading halts are implemented to ensure a fair and orderly market. CIRO is the national self-regulatory organization which oversees all investment dealers and trading activity on debt and equity marketplaces in Canada. For further information about CIRO's trading halt policy, please see Trading Halts & Timely Disclosure at www.ciro.ca under the Markets tab. Please note that CIRO staff cannot provide any information about a specific halt beyond what is contained in this halt notice.",
+        "implications_and_risks": "For general information about CIRO, contact CIRO's Complaints & Inquiries team by submitting a Secure Form located on our contact page at www.ciro.ca or dialing 1-877-442-4322 (Option 1). For company-related enquiries, please contact the company directly.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Gainesville, Florida, Has a Major University Hospital and No State Income Tax. What It Takes to Retire There at 66 on $850,000",
+        "pub_date": "2026-11-30 15:31 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/real-estate/articles/gainesville-florida-major-university-hospital-153150405.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "tax"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "24/7 Wall St.",
+        "credibility_tier": "Medium",
+        "credibility_note": "Retail finance/explainer coverage; verify tax/rule specifics directly.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 8,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "A single retiree with $850,000, a paid-off home and average Social Security can live on about $3,465 a month in Gainesville. Amendment 3 slashes homestead property taxes, but newcomers wait five years for the full exemption, so plan around today's roughly $6,300 bill. Alachua County's average homeowners premium runs about $2,525, far below Broward's $6,136 and Monroe's $7,863, which is the inland advantage.",
+      "signal_evidence": {
+        "macro": [
+          "Getting there means covering ages 66 to 70 with larger withdrawals from a Treasury ladder.",
+          "The portfolio, a mix of index funds and Treasuries, needs to keep pace with inflation over time."
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "A single retiree with $850,000, a paid-off home and average Social Security can live on about $3,465 a month in Gainesville.",
+          "Americans who work with a financial advisor have saved more than twice as much for retirement, on average."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1109,
+        "key_figures_and_terms": [
+          "$850,000",
+          "$3,465",
+          "$6,300 b",
+          "$2,525",
+          "$6,136",
+          "$7,863",
+          "$329,900",
+          "6.18%",
+          "43.22%",
+          "$25,000",
+          "$50,000",
+          "$6,295",
+          "1%",
+          "$3,300",
+          "$1.46 million",
+          "$1,609",
+          "$31,000",
+          "4%",
+          "$2,170",
+          "3.6%"
+        ],
+        "opening_and_context": "A single retiree with $850,000, a paid-off home and average Social Security can live on about $3,465 a month in Gainesville. Amendment 3 slashes homestead property taxes, but newcomers wait five years for the full exemption, so plan around today's roughly $6,300 bill.",
+        "core_mechanics_and_details": "Alachua County's average homeowners premium runs about $2,525, far below Broward's $6,136 and Monroe's $7,863, which is the inland advantage. Americans who work with a financial advisor have saved more than twice as much for retirement, on average. Find out what one could change for you: SmartAsset's free quiz matches you with up to three vetted fiduciary advisors in about five minutes. Gainesville offers retirees turning 66 a version of Florida without the coastal insurance renewals or the hour-long drive to a serious hospital. It sits inland, and UF Health Shands Hospital ranks among the country's top 50 hospitals for cancer treatment in the 2026-27 U.S.",
+        "implications_and_risks": "News & World Report rankings. Florida's constitution also bars any income tax levied upon natural persons who are residents and citizens of this state. Whether $850,000 can cover that lifestyle depends on keeping the budget modest and accounting for one property tax wrinkle that affects newcomers. Gainesville's median listing price was $329,900 in October 2026, but prices have been climbing.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "The Dividend Stocks Berkshire Hathaway Owns, Ranked by Yield",
+        "pub_date": "2026-11-30 15:31 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/dividend-stocks-berkshire-hathaway-owns-153150048.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "fed_rates_bonds",
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "crude oil",
+          "oil",
+          "yield"
+        ],
+        "matched_topics": [
+          "fed_rates_bonds",
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "24/7 Wall St.",
+        "credibility_tier": "Medium",
+        "credibility_note": "Retail finance/explainer coverage; verify tax/rule specifics directly.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 10,
+        "matched_signal_buckets": 4,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Berkshire's five dividend payers range from Kraft Heinz's 6% yield, flat since 2019, to Coca-Cola's 2% yield with steady annual raises. Chevron stands out by pairing a 3% yield with surging free cash flow and 27 years of dividend payments, though oil prices threaten it. Dividend safety matters more than yield: Sirius XM and Bank of America cover payouts with cash and earnings at single-digit or low multiples.",
+      "signal_evidence": {
+        "macro": [
+          "Berkshire's five dividend payers range from Kraft Heinz's 6% yield, flat since 2019, to Coca-Cola's 2% yield with steady annual raises.",
+          "Chevron stands out by pairing a 3% yield with surging free cash flow and 27 years of dividend payments, though oil prices threaten it."
+        ],
+        "market": [
+          "Dividend safety matters more than yield: Sirius XM and Bank of America cover payouts with cash and earnings at single-digit or low multiples.",
+          "CEO Steve Cahillane said \"market share, sales, and volume trends are improving in every region.\" At a forward P/E of 12, the stock pairs a high yield with a low multiple while the turnaround plays out."
+        ],
+        "economy": [
+          "Kraft Heinz pays the biggest check, Chevron and Sirius XM pair yields above 3% with strong cash coverage, and Bank of America and Coca-Cola trade a lower starting yield for regular dividend raises."
+        ],
+        "households": [
+          "This problem is what The Definitive Guide to Retirement Income helps with, and it is free today.",
+          "That is exactly what The Definitive Guide to Retirement Income helps answer."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1470,
+        "key_figures_and_terms": [
+          "6%",
+          "2%",
+          "3%",
+          "6.04%",
+          "2.43%",
+          "0%",
+          "$0.40",
+          "$0.625",
+          "$1.60",
+          "$2.07",
+          "$2.13",
+          "110%",
+          "$2.93",
+          "$3,982 million",
+          "$0.53",
+          "$0.4235",
+          "15.6%",
+          "0.5%",
+          "1.25%",
+          "3.34%"
+        ],
+        "opening_and_context": "Berkshire's five dividend payers range from Kraft Heinz's 6% yield, flat since 2019, to Coca-Cola's 2% yield with steady annual raises. Chevron stands out by pairing a 3% yield with surging free cash flow and 27 years of dividend payments, though oil prices threaten it.",
+        "core_mechanics_and_details": "Dividend safety matters more than yield: Sirius XM and Bank of America cover payouts with cash and earnings at single-digit or low multiples. Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and it is free today. Investors follow Berkshire Hathaway because its quarterly Form 13F filings show where one of the most disciplined capital allocators in the market has put its money. The latest filing was made on November 16, 2026 and shows holdings as of the quarter ended September 30, 2026.",
+        "implications_and_risks": "Five dividend payers from that filing are ordered below from highest to lowest current yield. One caution before you start: copying a giant holder share for share misses that Berkshire works with a different balance sheet, tax position and timing than a retired person who lives on dividend checks. That is why each section starts with dividend safety. Kraft Heinz sells packaged foods and condiments around the world.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Movers: Preston Herold to lead Holt Lunsford’s bulk warehouse development program as managing principal",
+        "pub_date": "2026-11-30 15:30 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/real-estate/articles/movers-preston-herold-lead-holt-153000193.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "logistics_shipping_transport"
+        ],
+        "store_keywords": [
+          "warehouse"
+        ],
+        "matched_topics": [
+          "logistics_shipping_transport",
+          "politics_policy_taxes",
+          "world_geopolitics"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "The Real Deal",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'The Real Deal' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 6,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Even in the last stretch of the year, there's no rest for Texas real estate residential and commercial players, who continue to shake things up with new appointments, promotions and accolades. Over in Dallas, Preston Herold is now managing principal of Holt Lunsford Commercial Investment's bulk warehouse development program, where he will oversee large-scale industrial development opportunities, according to a press release. Herold previously served as president at Hunt Southwest, where he oversaw development of seven million square feet of bulk warehouse projects throughout Texas, the release states.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "Kidder Mathews has also snagged Chris Howard as vice president for the firm's valuation advisory services division.",
+          "He founded Con-Real, which offers construction services for Fortune 500 companies across multiple markets including Arlington and Dallas."
+        ],
+        "economy": [
+          "Over in Dallas, Preston Herold is now managing principal of Holt Lunsford Commercial Investment's bulk warehouse development program, where he will oversee large-scale industrial development opportunities, according to a press release.",
+          "Meanwhile, Adam Brown was named equity partner on the industrial services division at Partners, joining the commercial firm's Dallas office."
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 478,
+        "key_figures_and_terms": [
+          "A-",
+          "$1.3B"
+        ],
+        "opening_and_context": "Even in the last stretch of the year, there's no rest for Texas real estate residential and commercial players, who continue to shake things up with new appointments, promotions and accolades. Over in Dallas, Preston Herold is now managing principal of Holt Lunsford Commercial Investment's bulk warehouse development program, where he will oversee large-scale industrial development opportunities, according to a press release.",
+        "core_mechanics_and_details": "Herold previously served as president at Hunt Southwest, where he oversaw development of seven million square feet of bulk warehouse projects throughout Texas, the release states. He has 27 years of real estate experience, including leadership roles at Black Creek Capital and Hillwood. Meanwhile, Adam Brown was named equity partner on the industrial services division at Partners, joining the commercial firm's Dallas office. Prior to the move, he was on NAI Robert Lynn's industrial team and became the youngest executive vice president in the company's history, a release stated. Kidder Mathews has also snagged Chris Howard as vice president for the firm's valuation advisory services division.",
+        "implications_and_risks": "Prior to joining, he served as senior account executive at Cost Segregation Authority, according to a release. The firm's first office in Texas was established in Dallas this August. On the resi side, husband-wife duo Jose and Moire Torres are heading up Pearland-based Century 21 Republic, previously known as Century 21 Tevas Real Estate, according to Houston Agent Magazine. Jose is now the co-owner and broker, while Moire is co-owner and office manager.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    }
+  ]
+}

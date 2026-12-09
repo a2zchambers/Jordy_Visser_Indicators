@@ -1,0 +1,38 @@
+Why This Hybrid Approach Is Better
+SEC EDGAR covers 10-K, 10-Q, and 8-K cleanly: Your existing etf_ticker_sec_filing.py already maps tickers from etf_top10.json to CIKs via company_tickers.json, pulls submissions/CIK{cik10}.json with caching and rate-limiting, and builds direct EDGAR archive URLs.
+
+Presentations aren't a single EDGAR form code: Companies often furnish investor or earnings slide decks as Form 8-K exhibits (such as EX-99.1 or EX-99.2 under Item 7.01 or Item 2.02) rather than as a standalone form type in submissions.recent.form.
+
+Company IR sites fill the gaps: Slide decks, PDFs, and upcoming conference/investor day presentations are frequently posted directly on IR pages—or outside an 8-K filing—so using the company website as a fallback prevents missing decks while keeping EDGAR fast and deterministic.
+
+Implementation Outline for etf_ticker_sec_filing.py
+1. Input & Ticker Resolution (Existing Flow)
+Load Parsed_Data/etf_top10.json and filter by --etf or --ticker as needed.
+
+Resolve each ticker to its 10-digit cik_10 using company_tickers.json, recording non-US/unmatched tickers cleanly without halting the batch.
+
+2. Core SEC Filings (10-K, 10-Q, 8-K)
+Fetch [https://data.sec.gov/submissions/CIK](https://data.sec.gov/submissions/CIK){cik10}.json (using SecEdgarClient caching and throttling).
+
+Extract matching 10-K, 10-Q, and 8-K rows (filing_date, report_date, accession_number, primary_document, document_url).
+
+Keep foreign filers (20-F / 6-K) optional via --forms if you want them alongside US filings.
+
+3. Step A for Presentations: Inspect 8-K Accession Exhibits on EDGAR
+For recent 8-K filings (e.g., the latest 3–5 8-Ks per ticker so request counts stay light), fetch the accession directory index ([https://www.sec.gov/Archives/edgar/data/](https://www.sec.gov/Archives/edgar/data/){cik_int}/{acc_nodash}/index.json).
+
+Scan exhibit filenames and descriptions for presentation/earnings keywords (e.g., ex99, presentation, investor, slides, earnings, deck, .pdf, .htm).
+
+Attach any matched items as a structured presentations list on the filing/ticker record with source: "sec_8k_exhibit" and a direct EDGAR document URL.
+
+4. Step B for Presentations: Company Website / IR Fallback
+Maintain a lightweight mapping or lookup for company IR / investor presentation URLs (e.g., a small JSON config like Parsed_Data/company_ir_sources.json or an optional ir_url field in etf_top10.json).
+
+If no presentation exhibit is found in recent 8-K filings (or if you want a direct IR page link), attach a fallback entry with source: "company_ir_fallback" and presentation_url pointing to the company's IR / presentations page.
+
+Wrap any live IR page fetch in try/except with timeouts and graceful fallback so blocked or slow company websites never break the SEC run.
+
+5. Output Schema & Downstream Compatibility
+Keep existing top-level fields (summary, tickers) and per-ticker fields (ticker, cik_10, status, filings_count, filings) intact so existing callers don't break.
+
+Add presentations (list of {title, date, form_or_channel, source, url}) and presentation_source_summary ("sec_8k_exhibit", "company_ir_fallback", or "none") on each ticker record so downstream tables/exports can clearly distinguish official EDGAR exhibits from IR website links.

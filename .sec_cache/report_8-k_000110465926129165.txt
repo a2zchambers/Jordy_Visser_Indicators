@@ -1,0 +1,1046 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2025" xmlns:us-gaap="http://fasb.org/us-gaap/2025" xmlns:us-roles="http://fasb.org/us-roles/2025" xmlns:country="http://xbrl.sec.gov/country/2025" xmlns:srt="http://fasb.org/srt/2025" xmlns:RIG="http://deepwater.com/20261117">
+<head>
+     <title></title>
+<meta http-equiv="Content-Type" content="text/html"/>
+</head>
+<!-- Field: Set; Name: xdx; ID: xdx_02E_US%2DGAAP%2D2025 -->
+<!-- Field: Set; Name: xdx; ID: xdx_03B_RIG_deepwater.com_20261117 -->
+<!-- Field: Set; Name: xdx; ID: xdx_04A_20261117_20261117 -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DAmendmentFlag_false -->
+<!-- Field: Set; Name: xdx; ID: xdx_054_edei%2D%2DEntityCentralIndexKey_0001451505 -->
+<!-- Field: Set; Name: xdx; ID: xdx_06B_USD_1_iso4217%2D%2DUSD -->
+<!-- Field: Set; Name: xdx; ID: xdx_062_Shares_2_xbrli%2D%2Dshares -->
+<!-- Field: Set; Name: xdx; ID: xdx_06D_USDPShares_3_iso4217%2D%2DUSD_xbrli%2D%2Dshares -->
+<body style="font: 10pt Times New Roman, Times, Serif">
+<div style="display: none">
+<ix:header>
+ <ix:hidden>
+  <ix:nonNumeric contextRef="AsOf2026-11-17" id="Fact000003" name="dei:AmendmentFlag">false</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2026-11-17" id="Fact000004" name="dei:EntityCentralIndexKey">0001451505</ix:nonNumeric>
+  </ix:hidden>
+ <ix:references>
+  <link:schemaRef xlink:href="rig-20261117.xsd" xlink:type="simple"/>
+  </ix:references>
+ <ix:resources>
+    <xbrli:context id="AsOf2026-11-17">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001451505</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-17</xbrli:startDate>
+        <xbrli:endDate>2026-11-17</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:unit id="USD">
+      <xbrli:measure>iso4217:USD</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="Shares">
+      <xbrli:measure>xbrli:shares</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="USDPShares">
+      <xbrli:divide>
+        <xbrli:unitNumerator>
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unitNumerator>
+        <xbrli:unitDenominator>
+          <xbrli:measure>xbrli:shares</xbrli:measure>
+        </xbrli:unitDenominator>
+      </xbrli:divide>
+    </xbrli:unit>
+  </ix:resources>
+ </ix:header>
+</div>
+
+
+<p style="margin: 0">&#160;</p>
+
+<p style="margin: 0"></p>
+
+<!-- Field: Rule-Page --><div style="width: 100%"><div style="border-top: Black 2pt solid; border-bottom: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="margin: 0">&#160;</p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>UNITED STATES<br/>
+SECURITIES AND EXCHANGE COMMISSION</b></p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>WASHINGTON, D.C. 20549&#160;</b></p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin: 3pt auto; width: 100%"><div style="border-top: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>FORM&#160;<span id="xdx_905_edei--DocumentType_c20261117__20261117_zVaH8gRHVCxd"><ix:nonNumeric contextRef="AsOf2026-11-17" id="Fact000009" name="dei:DocumentType">8-K</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin: 3pt auto; width: 100%"><div style="border-top: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>CURRENT REPORT<br/>
+Pursuant to Section&#160;13 or 15(d)<br/>
+of the Securities Exchange Act of 1934</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;<b>Date of Report (Date of earliest event
+reported): <span id="xdx_909_edei--DocumentPeriodEndDate_c20261117__20261117_zEss54Tp2jRb"><ix:nonNumeric contextRef="AsOf2026-11-17" format="ixt:datemonthdayyearen" id="Fact000010" name="dei:DocumentPeriodEndDate">November 17, 2026</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin: 3pt auto; width: 100%"><div style="border-top: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b><span id="xdx_90F_edei--EntityRegistrantName_c20261117__20261117_z9Wg0dfp9lrj"><ix:nonNumeric contextRef="AsOf2026-11-17" id="Fact000011" name="dei:EntityRegistrantName">TRANSOCEAN LTD.</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>(Exact name of registrant as specified in its charter)</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin: 3pt auto; width: 100%"><div style="border-top: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="text-align: center; width: 32%"><b><span id="xdx_907_edei--EntityIncorporationStateCountryCode_c20261117__20261117_zyaJMOulBJc3"><ix:nonNumeric contextRef="AsOf2026-11-17" format="ixt-sec:edgarprovcountryen" id="Fact000012" name="dei:EntityIncorporationStateCountryCode">Switzerland</ix:nonNumeric></span></b></td>
+    <td style="width: 2%">&#160;</td>
+    <td style="text-align: center; width: 36%"><b><span id="xdx_90F_edei--EntityFileNumber_c20261117__20261117_zZ4QNHJFPPK1"><ix:nonNumeric contextRef="AsOf2026-11-17" id="Fact000013" name="dei:EntityFileNumber">001-38373</ix:nonNumeric></span></b></td>
+    <td style="width: 2%">&#160;</td>
+    <td style="text-align: center; width: 28%"><b><span id="xdx_900_edei--EntityTaxIdentificationNumber_c20261117__20261117_zrVcMO2ldMU1"><ix:nonNumeric contextRef="AsOf2026-11-17" id="Fact000014" name="dei:EntityTaxIdentificationNumber">98-0599916</ix:nonNumeric></span></b></td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: center">(State or other jurisdiction of</td>
+    <td>&#160;</td>
+    <td style="text-align: center">(Commission</td>
+    <td>&#160;</td>
+    <td style="text-align: center">(I.R.S. Employer</td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: center">incorporation or organization)</td>
+    <td>&#160;</td>
+    <td style="text-align: center">File Number)</td>
+    <td>&#160;</td>
+    <td style="text-align: center">Identification No.)</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="text-align: center; width: 51%"><b><span id="xdx_900_edei--EntityAddressAddressLine1_c20261117__20261117_zRQRjkaSXoga"><ix:nonNumeric contextRef="AsOf2026-11-17" id="Fact000015" name="dei:EntityAddressAddressLine1">Turmstrasse 30</ix:nonNumeric></span></b></td>
+    <td style="width: 2%">&#160;</td>
+    <td style="text-align: center; width: 47%">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: center"><b><span id="xdx_901_edei--EntityAddressCityOrTown_c20261117__20261117_zDmggYMr5Km"><ix:nonNumeric contextRef="AsOf2026-11-17" id="Fact000016" name="dei:EntityAddressCityOrTown">Steinhausen</ix:nonNumeric></span>, <span id="xdx_90B_edei--EntityAddressCountry_c20261117__20261117_z4tMVDDfOf8f"><ix:nonNumeric contextRef="AsOf2026-11-17" format="ixt-sec:countrynameen" id="Fact000017" name="dei:EntityAddressCountry">Switzerland</ix:nonNumeric></span> </b></td>
+    <td>&#160;</td>
+    <td style="text-align: center"><b><span id="xdx_90C_edei--EntityAddressPostalZipCode_c20261117__20261117_zlKKK45fXGd9"><ix:nonNumeric contextRef="AsOf2026-11-17" id="Fact000018" name="dei:EntityAddressPostalZipCode">CH-6312</ix:nonNumeric></span></b></td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-align: center">(Address of principal executive offices)</td>
+    <td>&#160;</td>
+    <td style="text-align: center">(zip code)</td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Registrant&#8217;s telephone number, including
+area code: <b><span id="xdx_901_edei--CityAreaCode_c20261117__20261117_zjV7Q9eyq1If"><ix:nonNumeric contextRef="AsOf2026-11-17" id="Fact000019" name="dei:CityAreaCode">+41 (41)</ix:nonNumeric></span> <span id="xdx_900_edei--LocalPhoneNumber_c20261117__20261117_zhTu7PVeiNCg"><ix:nonNumeric contextRef="AsOf2026-11-17" id="Fact000020" name="dei:LocalPhoneNumber">749-0500</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin: 3pt auto; width: 100%"><div style="border-top: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Check the appropriate box below if the Form&#160;8-K filing is intended
+to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span id="xdx_904_edei--WrittenCommunications_c20261117__20261117_z587aM1UxvOd" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-11-17" format="ixt:booleanfalse" id="Fact000021" name="dei:WrittenCommunications">&#168;</ix:nonNumeric></span></td><td style="text-align: justify">Written communications pursuant to Rule&#160;425 under the Securities
+Act (17 CFR 230.425)</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span id="xdx_90E_edei--SolicitingMaterial_c20261117__20261117_zxMf6PscsSJ7" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-11-17" format="ixt:booleantrue" id="Fact000022" name="dei:SolicitingMaterial">x</ix:nonNumeric></span></td><td style="text-align: justify">Soliciting material pursuant to Rule&#160;14a-12 under the Exchange
+Act (17 CFR 240.14a-12)</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span id="xdx_909_edei--PreCommencementTenderOffer_c20261117__20261117_zVhRIcSVzTPf" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-11-17" format="ixt:booleanfalse" id="Fact000023" name="dei:PreCommencementTenderOffer">&#168;</ix:nonNumeric></span></td><td style="text-align: justify">Pre-commencement communications pursuant to Rule&#160;14d-2(b)&#160;under
+the Exchange Act (17 CFR 240.14d-2(b))</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0in"/><td style="width: 0.25in; text-align: left"><span id="xdx_90F_edei--PreCommencementIssuerTenderOffer_c20261117__20261117_ziFwoivfqUXh" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-11-17" format="ixt:booleanfalse" id="Fact000024" name="dei:PreCommencementIssuerTenderOffer">&#168;</ix:nonNumeric></span></td><td style="text-align: justify">Pre-commencement communications pursuant to Rule&#160;13e-4(c)&#160;under
+the Exchange Act (17 CFR 240.13e-4(c))</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: justify; margin-top: 0pt; margin-bottom: 0pt">Securities registered pursuant to Section&#160;12(b)&#160;of the Act:</p>
+
+
+
+<p style="margin: 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="border-bottom: Black 1pt solid; vertical-align: bottom; padding-right: 5.4pt; padding-left: 5.4pt; text-align: center; width: 32%"><b>Title of each class</b></td>
+    <td style="padding-bottom: 1pt; width: 2%">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; padding-right: 5.4pt; padding-left: 5.4pt; text-align: center; width: 32%"><b>Ticker<br/>
+    Symbol(s)</b></td>
+    <td style="padding-bottom: 1pt; width: 2%">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; padding-right: 5.4pt; padding-left: 5.4pt; text-align: center; width: 32%"><b>Name of each exchange <br/>
+    on which registered</b></td></tr>
+  <tr style="vertical-align: top">
+    <td style="padding-right: 5.4pt; padding-left: 5.4pt; text-align: center"><span id="xdx_90B_edei--Security12bTitle_c20261117__20261117_zn32P1FYknWa"><ix:nonNumeric contextRef="AsOf2026-11-17" id="Fact000025" name="dei:Security12bTitle">Shares,  $0.10 par value</ix:nonNumeric></span></td>
+    <td>&#160;</td>
+    <td style="padding-right: 5.4pt; padding-left: 5.4pt; text-align: center"><span id="xdx_90C_edei--TradingSymbol_c20261117__20261117_zoRbAfSnc6I3"><ix:nonNumeric contextRef="AsOf2026-11-17" id="Fact000026" name="dei:TradingSymbol">RIG</ix:nonNumeric></span></td>
+    <td>&#160;</td>
+    <td style="padding-right: 5.4pt; padding-left: 5.4pt; text-align: center"><span id="xdx_909_edei--SecurityExchangeName_c20261117__20261117_z02ALe3O6dgi"><ix:nonNumeric contextRef="AsOf2026-11-17" format="ixt-sec:exchnameen" id="Fact000027" name="dei:SecurityExchangeName">New York Stock Exchange</ix:nonNumeric></span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Indicate by check mark whether the registrant is an emerging growth
+company as defined in Rule&#160;405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule&#160;12b-2 of the Securities
+Exchange Act of 1934 (&#167;240.12b-2 of this chapter).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Emerging Growth Company <span style="font-family: Wingdings"><span id="xdx_904_edei--EntityEmergingGrowthCompany_c20261117__20261117_zapuDLSfqX3f"><ix:nonNumeric contextRef="AsOf2026-11-17" format="ixt:booleanfalse" id="Fact000028" name="dei:EntityEmergingGrowthCompany">&#168;</ix:nonNumeric></span></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">If an emerging growth company, indicate by check mark if the registrant
+has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant
+to Section&#160;13(a)&#160;of the Exchange Act. <span style="font-family: Times New Roman, Times, Serif"><span style="font-family: Wingdings">&#168;</span></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Rule-Page --><div style="width: 100%"><div style="border-top: Black 1pt solid; border-bottom: Black 2pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 1 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 1in"><b>Item 8.01.</b></td><td style="text-align: justify"><b>Other Events.</b></td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">As previously announced, on February 9, 2026,
+Transocean Ltd., a Swiss corporation (&#8220;<b>Transocean</b>&#8221;), and Valaris Limited, an exempted company limited by shares incorporated
+under the laws of Bermuda (&#8220;<b>Valaris</b>&#8221;), entered into a Business Combination Agreement (the &#8220;<b>Agreement</b>&#8221;).
+The Agreement provides that, among other things, and upon the terms and subject to the conditions thereof, Transocean will acquire all
+of the issued and outstanding common shares of Valaris, par value $0.01 per share (the &#8220;<b>Valaris Shares</b>&#8221;) in exchange
+for 15.235 registered shares of Transocean <span style="font-family: Times New Roman, Times, Serif; background-color: white">par value
+$0.10 per share (each, a &#8220;<b>Transocean Share</b>&#8221; and collectively, the &#8220;<b>Transocean Shares</b>&#8221;),</span> per
+Valaris Share (the &#8220;<b>Business Combination</b>&#8221;), by way of a court-sanctioned scheme of Arrangement (the &#8220;<b>Scheme
+of Arrangement</b>&#8221;) between Valaris and the shareholders of Valaris (the &#8220;<b>Valaris Shareholders</b>&#8221;) pursuant to
+section 99 of the Companies Act 1981 of Bermuda, as amended (the &#8220;<b>Companies Act</b>&#8221;), <span style="font-family: Times New Roman, Times, Serif; background-color: white">together
+with the related share capital increases of Transocean to create the new Transocean Shares required to be issued pursuant to the Business
+Combination</span>. The foregoing description of the Agreement and the Business Combination does not purport to be complete and is qualified
+in its entirety by reference to the full text of the Agreement, which was filed as Exhibit 2.1 to Transocean&#8217;s Current Report on
+Form 8-K filed with the Securities and Exchange Commission (the &#8220;<b>SEC</b>&#8221;) on February 10, 2026, and is incorporated herein
+by reference.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">On May 19, 2026, Transocean and Valaris filed
+a joint preliminary proxy statement on Schedule 14A with the United States Securities and Exchange Commission (the &#8220;<b>Preliminary
+Joint Proxy Statement</b>&#8221;) in connection with the (i) extraordinary general meeting (the &#8220;<b>Transocean Meeting</b>&#8221;)
+of shareholders of Transocean (the &#8220;<b>Transocean Shareholders</b>&#8221;), to be held on November 24, 2026, at which the Transocean
+Shareholders will vote on certain matters related to the Business Combination and (ii) special court-ordered meeting of Valaris (the &#8220;<b>Valaris
+Court Meeting</b>&#8221;), to be held on November 24, 2026, at which the Valaris Shareholders will vote on, among other matters related
+to the Business Combination and the Scheme of Arrangement. On October 14, 2026, Transocean and Valaris filed a joint definitive proxy
+statement on Schedule 14A with the United States Securities and Exchange Commission (the &#8220;<b>Definitive Joint Proxy Statement</b>&#8221;).
+Following the filing of the Definitive Joint Proxy Statement, Transocean and Valaris commenced mailing of the Definitive Joint Proxy Statement
+to their respective shareholders on or about October 14, 2026.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Since the filing of the Preliminary Joint Proxy
+Statement, as of the date hereof, Transocean and Valaris have each received multiple demand letters from purported shareholders of Transocean
+and Valaris, as applicable, related to the Business Combination (the &#8220;<b>Demand Letters</b>&#8221;). The Demand Letters each allege
+that the Preliminary Joint Proxy Statement or the Definitive Joint Proxy Statement, as applicable, contains certain disclosure deficiencies
+and/or incomplete information regarding the Business Combination and seek additional disclosures to remedy these alleged deficiencies
+and omissions. It is possible that additional, similar Demand Letters may be received by Transocean or Valaris regarding the Business
+Combination. Absent new or different allegations that are material or a disclosure obligation under the U.S. federal securities laws,
+Transocean will not necessarily disclose such additional matters.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Transocean denies that any further disclosure
+beyond that already contained in the Definitive Joint Proxy Statement is required under applicable law. However, to avoid nuisance and
+minimize the distractions, uncertainties and expense inherent in litigation, and without admitting any liability or wrongdoing, Transocean
+is voluntarily making certain disclosures below that supplement those contained in the Definitive Joint Proxy Statement. These disclosures,
+and disclosures of certain other matters, are provided in this Current Report on Form 8-K. Nothing in this Current Report on Form 8-K
+shall be deemed an admission of the legal necessity or materiality under applicable laws of any of the disclosures set forth herein. To
+the contrary, Transocean denies all allegations in the Demand Letters and specifically denies that any additional disclosure was or is
+required or that the supplemental disclosures below are otherwise material.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SUPPLEMENT TO THE DEFINITIVE JOINT PROXY STATEMENT</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Transocean is supplementing the Definitive Joint
+Proxy Statement with certain additional information set forth below. These disclosures should be read in connection with the Definitive
+Joint Proxy Statement, which should be read in its entirety and is available on the SEC&#8217;s website at www.sec.gov, along with the
+periodic reports and other information Transocean and Valaris file with the SEC related to the Business Combination. The supplemental
+disclosures contained herein will not affect the timing of the Transocean Meeting or the Valaris Court Meeting.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b></b></p>
+
+<!-- Field: Page; Sequence: 2 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">All page references are to pages in the Definitive
+Joint Proxy Statement, and terms used below, unless otherwise defined, have the meanings set forth in the Definitive Joint Proxy Statement.
+To the extent the following information differs from or conflicts with the information contained in the Definitive Joint Proxy Statement,
+the information set forth below shall be deemed to supersede the respective information in the Definitive Joint Proxy Statement. New text
+within the amended and supplemented language from the Definitive Joint Proxy Statement is indicated in bold and underlined text (e.g.,
+<b><span style="text-decoration: underline">bold, underlined text</span></b>), and deleted text within the amended and supplemented language from the Definitive Joint Proxy Statement
+is indicated in bold and strikethrough text (e.g., <b><span style="text-decoration: line-through">bold, strikethrough text</span></b>).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b><i>The disclosure beginning on page 114 of
+the Definitive Joint Proxy Statement under the heading &#8220;Description of the Business Combination &#8212; Opinion of Transocean&#8217;s
+Financial Advisor &#8211; Summary of Evercore&#8217;s Financial Analyses &#8212; Discounted Cash Flow Analyses&#8221; is hereby revised
+and supplemented as follows:</i></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><i>Transocean</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Evercore performed a discounted cash flow analysis
+of Transocean to calculate ranges of implied present values of the per share equity value of Transocean utilizing estimates of the standalone
+unlevered, after-tax free cash flows that Transocean was forecasted to generate over the period from January 1, 2026, through December
+31, 2030, based on the Transocean Projections. Evercore calculated terminal values for Transocean using two methods: (i) a perpetuity
+growth method &#8212; under which Evercore calculated terminal values for Transocean by applying a range of perpetuity growth rates of
+1.0% to 3.0%, which range was selected based on Evercore&#8217;s professional judgment and experience, to an estimate of the unlevered,
+after-tax free cash flows that Transocean was forecasted to generate in the terminal year based on the Transocean Projections and (ii)
+an EBITDA exit multiple method &#8212; under which Evercore calculated terminal values for Transocean by applying a range of enterprise
+values to last twelve months (which is referred to as &#8220;LTM&#8221;) earnings before interest, taxes, depreciation and amortization
+(which is referred to as &#8220;EBITDA&#8221;) multiples of 6.0x to 8.0x, which range was selected based on Evercore&#8217;s professional
+judgment and experience, to an estimate of Transocean&#8217;s terminal year EBITDA based on the Transocean Projections.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The cash flows and terminal values in each case
+were then discounted to present value as of December 31, 2025, using discount rates ranging from 11.00% to 13.00%, representing an estimate
+of Transocean&#8217;s weighted average cost of capital, as estimated by Evercore based on its professional judgment and experience, to
+derive implied enterprise value reference ranges for Transocean. Based on these ranges of implied enterprise values, Transocean&#8217;s
+estimated pro forma net debt <b><span style="text-decoration: underline">of approximately $4,807 million</span> <span style="text-decoration: line-through">and cash</span></b> as of December 31, 2025, and the
+number of fully diluted outstanding Transocean Shares <b><span style="text-decoration: underline">of approximately 1,203 million</span></b> as of December 31, 2025, in each case
+based on the Transocean Projections, this analysis indicated ranges of implied equity values per share of Transocean Shares as set forth
+in the table below, as compared to the closing price of Transocean Shares of $5.34 on February 4, 2026:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; border-collapse: collapse; width: 100%">
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="border-bottom: Black 1pt solid; font: bold 10pt Times New Roman, Times, Serif; width: 48%; text-align: justify">Methodology</td><td style="font: bold 10pt Times New Roman, Times, Serif; padding-bottom: 1pt; width: 1%">&#160;</td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif; padding-bottom: 1pt; width: 2%; text-align: left">&#160;</td><td style="border-bottom: Black 1pt solid; font: bold 10pt Times New Roman, Times, Serif; width: 48%; text-align: center"><b>Implied Equity Values Per Share</b></td><td style="font: bold 10pt Times New Roman, Times, Serif; padding-bottom: 1pt; width: 1%; text-align: left">&#160;</td></tr>
+  <tr style="vertical-align: bottom; background-color: rgb(204,238,255)">
+    <td style="font-size: 10pt; text-align: justify">Perpetuity Growth Rate Method</td><td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td><td style="font-size: 10pt; text-align: right"><span style="font-size: 10pt">$3.22&#8201;&#8211;&#8201;$5.84</span></td><td style="font-size: 10pt; text-align: left">&#160;</td></tr>
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="font-size: 10pt; text-align: justify">EBITDA Exit Multiple Method</td><td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td><td style="font-size: 10pt; text-align: right"><span style="font-size: 10pt">$3.58&#8201;&#8211;&#8201;$5.62</span></td><td style="font-size: 10pt; text-align: left">&#160;</td></tr>
+  </table>
+
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><i>Valaris</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Evercore performed a discounted cash flow analysis
+of Valaris to calculate ranges of implied present values of the per share equity value of Valaris utilizing estimates of the standalone
+unlevered, after-tax free cash flows that Valaris was forecasted to generate over the period from January 1, 2026, through December 31,
+2030, based on the Transocean Projections. Evercore calculated terminal values for Valaris using two methods: (i) a perpetuity growth
+method&#8201;&#8212;&#8201;under which Evercore calculated terminal values for Valaris by applying a range of perpetuity growth rates
+of 1.0% to 3.0%, which range was selected based on Evercore&#8217;s professional judgment and experience, to an estimate of the unlevered,
+after-tax free cash flows that Valaris was forecasted to generate in the terminal year based on the Transocean Projections and (ii) an
+EBITDA exit multiple method&#8201;&#8212;&#8201;under which Evercore calculated terminal values for Valaris by applying a range of enterprise
+values to LTM EBITDA multiples of 6.0x to 8.0x, which range was selected based on Evercore&#8217;s professional judgment and experience,
+to an estimate of Valaris&#8217; terminal year EBITDA based on the Transocean Projections.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i></i></p>
+
+<!-- Field: Page; Sequence: 3 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The cash flows and terminal values in each case
+were then discounted to present value as of December 31, 2025, using discount rates ranging from 11.50% to 13.50%, representing an estimate
+of Valaris&#8217; weighted average cost of capital, as estimated by Evercore based on its professional judgment and experience, to derive
+implied enterprise value reference ranges for Valaris. Based on these ranges of implied enterprise values, Valaris&#8217; estimated net
+debt <b><span style="text-decoration: underline">of approximately $503 million</span> <span style="text-decoration: line-through">and cash</span> <span style="text-decoration: underline">and notes receivable of ARO of approximately $401 million</span></b>
+as of December 31, 2025, and the number of fully diluted outstanding Valaris Shares <b><span style="text-decoration: underline">of approximately 70.5 million</span></b> as of
+December 31, 2025, in each case based on the Transocean Projections, this analysis indicated ranges of implied equity values per share
+of Valaris Shares as set forth in the table below, as compared to the closing price of Valaris Shares of $62.11 on February 4, 2026:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i></i></p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; border-collapse: collapse; width: 100%">
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="border-bottom: Black 1pt solid; font: 10pt Times New Roman, Times, Serif; width: 48%; text-align: justify"><b>Methodology</b></td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif; padding-bottom: 1pt; width: 1%">&#160;</td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif; padding-bottom: 1pt; width: 2%; text-align: left">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; font: bold 10pt Times New Roman, Times, Serif; width: 48%; text-align: center"><b>Implied Equity Values Per Share</b></td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif; padding-bottom: 1pt; width: 1%; text-align: left">&#160;</td></tr>
+  <tr style="vertical-align: bottom; background-color: rgb(204,238,255)">
+    <td style="font-size: 10pt; text-align: justify">Perpetuity Growth Rate Method</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td>
+    <td style="font-size: 10pt; text-align: right"><span style="font-size: 10pt">$51.67&#8201;&#8211;&#8201;$73.31</span></td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td></tr>
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="font-size: 10pt; text-align: justify">EBITDA Exit Multiple Method</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td>
+    <td style="font-size: 10pt; text-align: right"><span style="font-size: 10pt">$57.36&#8201;&#8211;&#8201;$75.91</span></td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td></tr>
+  </table>
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><i>Implied Exchange Ratio
+</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Utilizing the approximate implied per share equity
+value derived for Transocean and Valaris by application of the high and low ends of the relevant reference ranges selected for Transocean
+and Valaris as described above, Evercore calculated the following ranges of implied exchange ratios, as compared to the Exchange Ratio
+of 15.235x pursuant to the Business Combination Agreement:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i></i></p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; border-collapse: collapse; width: 100%">
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="border-bottom: Black 1pt solid; font: 10pt Times New Roman, Times, Serif; width: 49%; text-align: justify"><b>Methodology</b></td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif; padding-bottom: 1pt; width: 2%">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; font: bold 10pt Times New Roman, Times, Serif; width: 49%; text-align: center">Implied Exchange Ratio</td></tr>
+  <tr style="vertical-align: bottom; background-color: rgb(204,238,255)">
+    <td style="font-size: 10pt; text-align: justify">Perpetuity Growth Rate Method</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: right">8.848x&#8201;&#8211;&#8201;22.763x</td></tr>
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="font-size: 10pt; text-align: justify">EBITDA Exit Multiple Method</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: right">10.211x&#8201;&#8211;&#8201;21.197x</td></tr>
+  </table>
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b><i>The disclosure beginning on page 115 of
+the Definitive Joint Proxy Statement under the heading &#8220;Description of the Business Combination &#8212; Opinion of Transocean&#8217;s
+Financial Advisor &#8211; Summary of Evercore&#8217;s Financial Analyses &#8212; Selected Publicly Traded Companies Analysis&#8221; is
+hereby revised and supplemented as follows:</i></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><i>Transocean</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Evercore reviewed and compared certain financial
+information of Transocean to corresponding financial multiples and ratios for the following selected publicly traded companies in the
+oil and gas industry:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="width: 100%; font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="padding-bottom: 4pt; width: 0.25in"/><td style="padding-bottom: 4pt; width: 0.25in"><span style="font-family: Symbol">&#183;</span></td><td style="padding-bottom: 4pt; text-align: justify">Noble Corporation plc</td></tr>
+<tr style="vertical-align: top">
+<td style="padding-bottom: 4pt; width: 0.25in"/><td style="padding-bottom: 4pt; width: 0.25in"><span style="font-family: Symbol">&#183;</span></td><td style="padding-bottom: 4pt; text-align: justify">Odfjell Drilling Ltd.</td></tr>
+<tr style="vertical-align: top">
+<td style="padding-bottom: 4pt; width: 0.25in"/><td style="padding-bottom: 4pt; width: 0.25in"><span style="font-family: Symbol">&#183;</span></td><td style="padding-bottom: 4pt; text-align: justify">Seadrill Limited</td></tr>
+<tr style="vertical-align: top">
+<td style="padding-bottom: 4pt; width: 0.25in"/><td style="padding-bottom: 4pt; width: 0.25in"><span style="font-family: Symbol">&#183;</span></td><td style="padding-bottom: 4pt; text-align: justify">Valaris Limited</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0 0pt 0.5in; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">For each of the selected companies and Transocean,
+Evercore calculated enterprise value (defined as equity value plus net debt) as a multiple of estimated calendar&#160;years 2026 and 2027
+EBITDA (which is referred to as &#8220;<b>EV&#160;/ EBITDA</b>&#8221;).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The results of these calculations were as follows:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; border-collapse: collapse; width: 100%">
+  <tr style="vertical-align: bottom">
+    <td style="border-bottom: Black 1pt solid; font: bold 10pt Times New Roman, Times, Serif; text-align: justify">Benchmark</td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif">&#160;</td>
+    <td colspan="2" style="border-bottom: Black 1pt solid; font: bold 10pt Times New Roman, Times, Serif; text-align: center">Mean</td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif">&#160;</td>
+    <td style="font: 10pt Times New Roman, Times, Serif">&#160;</td>
+    <td colspan="2" style="border-bottom: Black 1pt solid; font: 10pt Times New Roman, Times, Serif; text-align: center"><b>Median</b></td>
+    <td style="font: 10pt Times New Roman, Times, Serif">&#160;</td></tr>
+  <tr style="vertical-align: bottom; background-color: rgb(204,238,255)">
+    <td style="width: 74%; font-size: 10pt; text-align: justify">EV / EBITDA (2026E)</td>
+    <td style="width: 1%; font-size: 10pt">&#160;</td>
+    <td style="width: 1%; font-size: 10pt; text-align: left">&#160;</td>
+    <td style="width: 10%; font-size: 10pt; text-align: right">7.6</td>
+    <td style="width: 1%; font-size: 10pt; text-align: left">x</td>
+    <td style="width: 1%; font-size: 10pt">&#160;</td>
+    <td style="width: 1%; font-size: 10pt; text-align: left">&#160;</td>
+    <td style="width: 10%; font-size: 10pt; text-align: right">7.6</td>
+    <td style="width: 1%; font-size: 10pt; text-align: left">x</td></tr>
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="font-size: 10pt; text-align: justify">EV / EBITDA (2027E)</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td>
+    <td style="font-size: 10pt; text-align: right">6.4</td>
+    <td style="font-size: 10pt; text-align: left">x</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td>
+    <td style="font-size: 10pt; text-align: right">6.0</td>
+    <td style="font-size: 10pt; text-align: left">x</td></tr>
+  </table>
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<!-- Field: Page; Sequence: 4 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Based on the multiples it derived for the selected
+companies and its professional judgment and experience, Evercore applied a EV / EBITDA multiple reference ranges of 7.25x to 8.25x and
+7.00x to 8.00x to an estimate of Transocean&#8217;s calendar year 2026 EBITDA and calendar year 2027 EBITDA, respectively, in each case
+based on the publicly available equity research analyst consensus estimates per FactSet and based on Transocean Projections, to derive
+implied enterprise value reference ranges for Transocean and, based on Transocean&#8217;s estimated net debt <b><span style="text-decoration: underline">of approximately $4,807
+million</span> <span style="text-decoration: line-through">and cash</span></b> as of December 31, 2025, as provided by Transocean&#8217;s management, implied equity value
+reference ranges for Transocean. Based on these ranges of implied equity values, and the number of fully diluted outstanding Transocean
+Shares <b><span style="text-decoration: underline">of approximately 1,203 million</span></b> as of December 31, 2025, in each case as provided by Transocean&#8217;s management,
+this analysis indicated ranges of implied equity values per share of Transocean Shares as set forth in the table below, as compared to
+the closing price of Transocean Shares of $5.34 on February 4, 2026.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; border-collapse: collapse; width: 100%">
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="border-bottom: Black 1pt solid; font: 10pt Times New Roman, Times, Serif; width: 50%; text-align: justify"><b>Metric</b></td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif; width: 1%; padding-bottom: 1pt">&#160;</td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif; padding-bottom: 1pt; width: 1%; text-align: left">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; font: bold 10pt Times New Roman, Times, Serif; width: 47%; text-align: center"><b>Implied Equity Values Per Share</b></td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif; width: 1%; padding-bottom: 1pt; text-align: left">&#160;</td></tr>
+  <tr style="vertical-align: bottom; background-color: rgb(204,238,255)">
+    <td style="font-size: 10pt; text-align: justify">EV / &#8217;26E EBITDA (Transocean Projections)</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td>
+    <td style="font-size: 10pt; text-align: right"><span style="font-size: 10pt">$3.80&#8201;&#8211;&#8201;$4.88</span></td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td></tr>
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="font-size: 10pt; text-align: justify">EV / &#8217;27E EBITDA (Transocean Projections)</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td>
+    <td style="font-size: 10pt; text-align: right"><span style="font-size: 10pt">$4.35&#8201;&#8211;&#8201;$5.55</span></td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td></tr>
+  <tr style="vertical-align: bottom; background-color: rgb(204,238,255)">
+    <td style="font-size: 10pt; text-align: justify">EV / &#8217;26E EBITDA (Research Analyst Consensus Forecasts)</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td>
+    <td style="font-size: 10pt; text-align: right"><span style="font-size: 10pt">$4.25&#8201;&#8211;&#8201;$5.39</span></td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td></tr>
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="font-size: 10pt; text-align: justify">EV / &#8217;27E EBITDA (Research Analyst Consensus Forecasts)</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td>
+    <td style="font-size: 10pt; text-align: right"><span style="font-size: 10pt">$3.18&#8201;&#8211;&#8201;$4.21</span></td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td></tr>
+  </table>
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Although none of these companies is directly comparable
+to Transocean, Evercore selected these companies because they are publicly traded companies in the oil and gas offshore drilling industry
+with operations and business characteristics that Evercore, in its professional judgment and experience, considered generally relevant
+to Transocean for purposes of its financial analyses. In evaluating the selected companies, Evercore made judgments and assumptions with
+regard to general business, economic and market conditions affecting the selected companies and other matters, as well as differences
+in the selected companies&#8217; financial, business and operating characteristics. Accordingly, an evaluation of the results of this
+analysis is not entirely mathematical. Rather, this analysis involves complex considerations and judgments regarding many factors that
+could affect the relative values of the selected companies and the multiples derived from the selected companies. Mathematical analysis,
+such as determining the mean or median, is not in itself a meaningful method of using the data of the selected companies.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><i>Valaris</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Evercore reviewed and compared certain financial
+information of Valaris to corresponding financial multiples and ratios for the following selected publicly traded companies in the oil
+and gas industry:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<table cellpadding="0" cellspacing="0" style="width: 100%; font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="padding-bottom: 4pt; width: 0.25in"/><td style="padding-bottom: 4pt; width: 0.25in"><span style="font-family: Symbol">&#183;</span></td><td style="padding-bottom: 4pt; text-align: justify">Borr Drilling Limited</td></tr>
+<tr style="vertical-align: top">
+<td style="padding-bottom: 4pt; width: 0.25in"/><td style="padding-bottom: 4pt; width: 0.25in"><span style="font-family: Symbol">&#183;</span></td><td style="padding-bottom: 4pt; text-align: justify">Noble Corporation plc</td></tr>
+<tr style="vertical-align: top">
+<td style="padding-bottom: 4pt; width: 0.25in"/><td style="padding-bottom: 4pt; width: 0.25in"><span style="font-family: Symbol">&#183;</span></td><td style="padding-bottom: 4pt; text-align: justify">Odfjell Drilling Ltd.</td></tr>
+<tr style="vertical-align: top">
+<td style="padding-bottom: 4pt; width: 0.25in"/><td style="padding-bottom: 4pt; width: 0.25in"><span style="font-family: Symbol">&#183;</span></td><td style="padding-bottom: 4pt; text-align: justify">Seadrill Limited</td></tr>
+<tr style="vertical-align: top">
+<td style="padding-bottom: 4pt; width: 0.25in"/><td style="padding-bottom: 4pt; width: 0.25in"><span style="font-family: Symbol">&#183;</span></td><td style="padding-bottom: 4pt; text-align: justify">Transocean Ltd.</td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">For each of the selected companies and Valaris,
+Evercore calculated enterprise value as a multiple of estimated calendar&#160;years 2026 and 2027 EBITDA.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The results of these calculations based on research
+analyst consensus forecasts were as follows:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; border-collapse: collapse; width: 100%">
+  <tr style="vertical-align: bottom">
+    <td style="border-bottom: Black 1pt solid; font: bold 10pt Times New Roman, Times, Serif; text-align: justify">Benchmark</td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif">&#160;</td>
+    <td colspan="2" style="border-bottom: Black 1pt solid; font: bold 10pt Times New Roman, Times, Serif; text-align: center">Mean</td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif">&#160;</td>
+    <td style="font: 10pt Times New Roman, Times, Serif">&#160;</td>
+    <td colspan="2" style="border-bottom: Black 1pt solid; font: 10pt Times New Roman, Times, Serif; text-align: center"><b>Median</b></td>
+    <td style="font: 10pt Times New Roman, Times, Serif">&#160;</td></tr>
+  <tr style="vertical-align: bottom; background-color: rgb(204,238,255)">
+    <td style="width: 74%; font-size: 10pt; text-align: justify">EV / EBITDA (2026E)</td>
+    <td style="width: 1%; font-size: 10pt">&#160;</td>
+    <td style="width: 1%; font-size: 10pt; text-align: left">&#160;</td>
+    <td style="width: 10%; font-size: 10pt; text-align: right">7.8</td>
+    <td style="width: 1%; font-size: 10pt; text-align: left">x</td>
+    <td style="width: 1%; font-size: 10pt">&#160;</td>
+    <td style="width: 1%; font-size: 10pt; text-align: left">&#160;</td>
+    <td style="width: 10%; font-size: 10pt; text-align: right">8.0</td>
+    <td style="width: 1%; font-size: 10pt; text-align: left">x</td></tr>
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="font-size: 10pt; text-align: justify">EV / EBITDA (2027E)</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td>
+    <td style="font-size: 10pt; text-align: right">6.5</td>
+    <td style="font-size: 10pt; text-align: left">x</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td>
+    <td style="font-size: 10pt; text-align: right">6.0</td>
+    <td style="font-size: 10pt; text-align: left">x</td></tr>
+  </table>
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b></b></p>
+
+<!-- Field: Page; Sequence: 5 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Based on the multiples it derived for the selected
+companies and its professional judgment and experience, Evercore applied a EV / EBITDA multiple reference ranges of 7.25x to 8.25x and
+5.00x to 6.00x to an estimate of Valaris&#8217; calendar year 2026 EBITDA and calendar year 2027 EBITDA, respectively, in each case based
+on the publicly available equity research analyst consensus estimates per FactSet and based on Transocean Projections, to derive implied
+enterprise value reference ranges for Valaris (and, based on Valaris&#8217; estimated net debt <b><span style="text-decoration: underline">of approximately $503 million</span>
+<span style="text-decoration: line-through">and cash</span> <span style="text-decoration: underline">and notes receivable of ARO of approximately $401 million</span></b> as of December 31, 2025 as provided by
+Transocean&#8217;s management, implied equity value reference ranges for Valaris), to derive implied equity value reference ranges for
+Valaris. Based on these ranges of implied equity values, and the number of fully diluted outstanding Valaris Shares <b><span style="text-decoration: underline">of approximately
+70.5 million</span></b> as of December 31, 2025, in each case as provided by Transocean&#8217;s management, this analysis indicated ranges
+of implied equity values per share of Valaris shares as set forth in the table below, as compared to the closing price of Valaris shares
+of $62.11 on February 4, 2026:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><i>&#160;</i></p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; border-collapse: collapse; width: 100%">
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="border-bottom: Black 1pt solid; font: bold 10pt Times New Roman, Times, Serif; width: 50%; text-align: justify">Metric</td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif; width: 1%; padding-bottom: 1pt">&#160;</td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif; padding-bottom: 1pt; width: 1%; text-align: left">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; font: bold 10pt Times New Roman, Times, Serif; width: 47%; text-align: center"><b>Implied Equity Values Per Share</b></td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif; width: 1%; padding-bottom: 1pt; text-align: left">&#160;</td></tr>
+  <tr style="vertical-align: bottom; background-color: rgb(204,238,255)">
+    <td style="font-size: 10pt; text-align: justify">EV / &#8217;26E EBITDA (Transocean Projections)</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td>
+    <td style="font-size: 10pt; text-align: right"><span style="font-size: 10pt">$55.07&#8201;&#8211;&#8201;$62.86</span></td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td></tr>
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="font-size: 10pt; text-align: justify">EV / &#8217;27E EBITDA (Transocean Projections)</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td>
+    <td style="font-size: 10pt; text-align: right"><span style="font-size: 10pt">$61.76&#8201;&#8211;&#8201;$74.40</span></td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td></tr>
+  <tr style="vertical-align: bottom; background-color: rgb(204,238,255)">
+    <td style="font-size: 10pt; text-align: justify">EV / &#8217;26E EBITDA (Research Analyst Consensus Forecasts)</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td>
+    <td style="font-size: 10pt; text-align: right"><span style="font-size: 10pt">$50.36&#8201;&#8211;&#8201;$57.51</span></td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td></tr>
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="font-size: 10pt; text-align: justify">EV / &#8217;27E EBITDA (Research Analyst Consensus Forecasts)</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td>
+    <td style="font-size: 10pt; text-align: right"><span style="font-size: 10pt">$54.45&#8201;&#8211;&#8201;$65.63</span></td>
+    <td style="font-size: 10pt; text-align: left">&#160;</td></tr>
+  </table>
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Although none of these companies is directly comparable
+to Valaris, Evercore selected these companies because they are publicly traded companies in the oil and gas offshore drilling industry
+with operations and business characteristics that Evercore, in its professional judgment and experience, considered generally relevant
+to Valaris for purposes of its financial analyses. In evaluating the selected companies, Evercore made judgments and assumptions with
+regard to general business, economic and market conditions affecting the selected companies and other matters, as well as differences
+in the selected companies&#8217; financial, business and operating characteristics. Accordingly, an evaluation of the results of this
+analysis is not entirely mathematical. Rather, this analysis involves complex considerations and judgments regarding many factors that
+could affect the relative values of the selected companies and the multiples derived from the selected companies. Mathematical analysis,
+such as determining the mean or median, is not in itself a meaningful method of using the data of the selected companies.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in"><i>Implied Exchange Ratio</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Utilizing the approximate implied per share equity
+value derived for Transocean and Valaris by application of the high and low ends of the relevant reference ranges selected for Transocean
+and Valaris as described above, Evercore calculated the following ranges of implied exchange ratios, as compared to the exchange ratio
+of 15.235x pursuant to the Business Combination Agreement:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; border-collapse: collapse; width: 100%">
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="border-bottom: Black 1pt solid; font: 10pt Times New Roman, Times, Serif; width: 50%; text-align: justify"><b>Metric</b></td>
+    <td style="font: bold 10pt Times New Roman, Times, Serif; width: 1%; padding-bottom: 1pt">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; font: bold 10pt Times New Roman, Times, Serif; width: 49%; text-align: center">Implied Exchange Ratio</td></tr>
+  <tr style="vertical-align: bottom; background-color: rgb(204,238,255)">
+    <td style="font-size: 10pt; text-align: justify">EV / &#8217;26E EBITDA (Transocean Projections)</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: right">11.295x&#8201;&#8211;&#8201;16.542x</td></tr>
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="font-size: 10pt; text-align: justify">EV / &#8217;27E EBITDA (Transocean Projections)</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: right">11.138x&#8201;&#8211;&#8201;17.094x</td></tr>
+  <tr style="vertical-align: bottom; background-color: rgb(204,238,255)">
+    <td style="font-size: 10pt; text-align: justify">EV / &#8217;26E EBITDA (Research Analyst Consensus Forecasts)</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: right">9.352x&#8201;&#8211;&#8201;13.537x</td></tr>
+  <tr style="vertical-align: bottom; background-color: White">
+    <td style="font-size: 10pt; text-align: justify">EV / &#8217;27E EBITDA (Research Analyst Consensus Forecasts)</td>
+    <td style="font-size: 10pt">&#160;</td>
+    <td style="font-size: 10pt; text-align: right">12.942x&#8201;&#8211;&#8201;20.625x</td></tr>
+  </table>
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b></b></p>
+
+<!-- Field: Page; Sequence: 6 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>Cautionary Statement Regarding Forward-Looking
+Statements</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">This communication includes certain &#8220;forward-looking
+statements&#8221; within the meaning of the federal securities laws, including, but not limited to, those statements related to the proposed
+transaction, including financial estimates and statements as to the expected timing, completion and effects of the proposed transaction.
+These forward-looking statements are generally identified by the words &#8220;aim,&#8221; &#8220;anticipate,&#8221; &#8220;assume,&#8221;
+&#8220;believe,&#8221; &#8220;contemplate,&#8221; &#8220;continue,&#8221; &#8220;project,&#8221; &#8220;might,&#8221; &#8220;could,&#8221;
+&#8220;expect,&#8221; &#8220;estimate,&#8221; &#8220;intend,&#8221; &#8220;strategy,&#8221; &#8220;plan,&#8221; &#8220;predict,&#8221;
+&#8220;potential,&#8221; &#8220;may,&#8221; &#8220;should,&#8221; &#8220;will,&#8221; &#8220;would,&#8221; &#8220;will be,&#8221; &#8220;will
+continue,&#8221; &#8220;will likely result,&#8221; and similar expressions, although not all forward-looking statements contain these
+identifying words.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Any statements about Transocean&#8217;s, Valaris&#8217;
+or the combined company&#8217;s plans, objectives, expectations, strategies, beliefs or future performance or events constitute forward-looking
+statements. These forward-looking statements, including statements regarding the proposed transaction, are based on Transocean&#8217;s
+and Valaris&#8217; current expectations, estimates, projections and assumptions. Because forward-looking statements relate to the future,
+they are subject to inherent uncertainties, risks and changes in circumstances that may differ materially from those expressed or implied
+by such forward-looking statements, which are neither statements of historical fact nor guarantees or assurances of future performance,
+such as statements about the consummation of the proposed transaction and the anticipated benefits thereof. There is no assurance that
+these future events will occur as anticipated or that our results, estimates or assumptions will be correct, and we caution investors
+and all others not to place undue reliance on such forward-looking statements. Actual results could differ materially from those currently
+anticipated due to a number of risks and uncertainties, many of which are beyond Transocean&#8217;s and Valaris&#8217; control.&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Important factors, risks and uncertainties that
+could cause actual results to differ materially from such plans, estimates or expectations include but are not limited to: (i) the completion
+of the proposed transaction on the anticipated terms and timing, or at all, including obtaining regulatory and shareholder approvals,
+and the satisfaction of other conditions to the completion of the proposed transaction as well as the failure to realize anticipated benefits
+of the proposed transaction; (ii) potential litigation relating to the proposed transaction, including the effects of any outcomes related
+thereto; (iii) the risk that disruptions from the proposed transaction (including the ability of certain counterparties of Valaris to
+terminate or amend contracts upon a change of control) will harm Transocean&#8217;s or Valaris&#8217; business, including current plans
+and operations, including during the pendency of the proposed transaction; (iv) the ability of Transocean or Valaris to retain and hire
+key personnel, to retain customers or maintain relationships with their respective suppliers, customers and partners; (v) the diversion
+of management&#8217;s time and attention from ordinary course business operations to completion of the proposed transaction; (vi) potential
+adverse reactions or changes to business relationships resulting from the announcement or completion of the proposed transaction; (vii)
+legislative, regulatory and economic developments; (viii) potential business uncertainty, including changes to existing business relationships,
+during the pendency of the proposed transaction that could affect Transocean&#8217;s or Valaris&#8217; financial performance as well as
+unforeseen liabilities, future capital expenditures, revenues, expenses, earnings, synergies, economic performance, indebtedness, financial
+condition, losses, future prospects, business and management strategies, expansion and growth of Transocean&#8217;s or Valaris&#8217;
+businesses; (ix) the inability of Transocean and Valaris to achieve expected synergies from the transaction or that it may take longer
+or be more costly than expected to achieve those synergies; (x) an inability to de-leverage on the expected timeline, or at all; (xi)
+the imposition of any terms and conditions on any required governmental and regulatory approvals that could reduce the anticipated benefits
+to Transocean and Valaris of the acquisition; (xii) the inability to successfully integrate Valaris&#8217; operations with those of Transocean
+without unexpected cost or delay; (xiii) certain restrictions during the pendency of the proposed transaction that may impact Transocean&#8217;s
+or Valaris&#8217; ability to pursue certain business opportunities or strategic transactions; (xiv) unpredictability and severity of catastrophic
+events, including, but not limited to, acts of terrorism, outbreaks of war or hostilities or public health issues, as well as management&#8217;s
+response to any of the aforementioned factors; (xv) the impact of inflation, tariffs, rising interest rates, and global conflicts, including
+disruptions in European economies as a result of the Ukrainian/Russian conflict and the ongoing conflicts in the Middle East, the relationship
+between China and Taiwan and ongoing trade disputes between the United States and China; (xvi) the possibility that the proposed transaction
+may be more expensive to complete than anticipated, including as a result of unexpected factors or events; (xvii) the occurrence of any
+event, change or other circumstance that could give rise to the termination of the proposed transaction, including in circumstances requiring
+Transocean or Valaris to pay a termination fee; (xviii) the risk that Transocean&#8217;s or Valaris&#8217; share price may decline significantly
+if the proposed transaction is not consummated; (xix) there may be liabilities that are not known, probable or estimable at this time
+or unexpected costs, charges or expenses; (xx) commodity price fluctuations and volatility, customer demand, loss of a significant customer
+or customer contracts, downtime and other risks associated with offshore rig operations and changes in worldwide rig supply; (xxi) adverse
+weather or major natural disasters, including hurricanes; (xxii) the global and regional supply and demand for oil and gas; (xxiii) fluctuation
+of current and future prices of oil and gas; (xxiv) intention to scrap certain drilling rigs; (xxv) demand, competition and technology,
+supply chain and logistics challenges, consumer preferences for alternative fuels and forecasts or expectations regarding the global energy
+transition, changes in customer strategy and future levels of offshore drilling activity; (xxvi) estimated duration of customer contracts
+and contract dayrate amounts, future contract commencement dates and locations, planned shipyard projects and other out-of-service time,
+sales of drilling units, the cost and timing of mobilizations and reactivations, operating hazards and delays, weather-related risks,
+risks associated with international operations, actions by customers and other third parties; (xxvii) increasing regulatory complexity,
+general economic, market, business and industry conditions, trends and outlook, general political conditions, including political tensions,
+conflicts and war, cybersecurity attacks and threats, uncertainty around the use and impacts of artificial intelligence applications,
+the effects of contagious illnesses including the spread of and mitigation efforts by governments, businesses and individuals and other
+factors, including those risks and uncertainties found in Transocean&#8217;s and Valaris&#8217; respective filings with the SEC, including
+the risk factors discussed in Transocean&#8217;s and Valaris&#8217; most recent Annual Reports on Form 10-K, as updated by their Quarterly
+Reports on Form 10-Q and future filings with the SEC from time to time, which are available via the SEC&#8217;s website at www.sec.gov;
+and (xxviii) those risks that will be described in future filings with the SEC and available from the sources indicated below.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<!-- Field: Page; Sequence: 7 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">There can be no assurance that the proposed transaction
+will be completed, or if it is completed, that it will close within the anticipated time period. While the list of factors presented here
+is, and the list of factors presented in the joint proxy statement are, considered representative, no such list should be considered to
+be a complete statement of all potential risks and uncertainties and should be read in conjunction with the other forward-looking statements.
+Unlisted factors may present significant additional obstacles to the realization of forward-looking statements. The forward-looking statements
+relate only to events as of the date on which the statements are made and we undertake no obligation to update, and expressly disclaim
+any obligation to update, any forward-looking statements, or any other information in this communication, whether resulting from developments,
+circumstances or events that arise after the date the statements are made, new information, or otherwise. If one or more of these or other
+risks or uncertainties materialize, or if our underlying assumptions prove to be incorrect, actual results may vary materially from what
+we may have expressed or implied by these forward-looking statements. All forward-looking statements in this communication are qualified
+in their entirety by this cautionary statement. You should specifically consider the factors identified in this communication that could
+cause actual results to differ. Furthermore, new risks and uncertainties arise from time to time, and it is impossible for us to predict
+those events or how they may affect us.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>Important Additional Information and Where
+to Find It</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"><b>&#160;</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">The transaction relates to the proposed business
+combination of Transocean and Valaris pursuant to the terms of the Business Combination Agreement, dated as of February 9, 2026, and is
+being made by way of a scheme of arrangement pursuant to section 99 of the Companies Act 1981, as amended, under the laws of Bermuda,
+<span style="font-family: Times New Roman, Times, Serif; background-color: white">together with the related share capital increases of
+Transocean to create the new Transocean Shares required to be issued pursuant to the Business Combination</span>. In connection therewith,
+Transocean and Valaris filed a joint definitive proxy statement on Schedule 14A with the SEC on October 14, 2026. The joint definitive
+proxy statement was mailed or otherwise disseminated to shareholders of each of Transocean and Valaris seeking their approval of the parties&#8217;
+respective transaction-related proposals. None of the securities to be issued pursuant to the Business Combination are anticipated to
+be registered under the U.S. Securities Act or any state securities laws, and any securities issued in the transaction are anticipated
+to be issued in reliance upon an exemption from such registration requirements pursuant to Section 3(a)(10) of the U.S. Securities Act
+and applicable exemptions under state securities laws.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">INVESTORS AND SHAREHOLDERS OF TRANSOCEAN AND VALARIS
+ARE URGED TO READ THE JOINT PROXY STATEMENT, THE BUSINESS COMBINATION AGREEMENT, THE SCHEME DOCUMENT AND ANY OTHER RELEVANT DOCUMENTS
+THAT WILL BE FILED WITH THE SEC IN CONNECTION WITH THE PROPOSED TRANSACTION (INCLUDING ANY AMENDMENTS OR SUPPLEMENTS THERETO) CAREFULLY
+AND IN THEIR ENTIRETY WHEN THEY BECOME AVAILABLE BECAUSE THEY CONTAIN OR WILL CONTAIN IMPORTANT INFORMATION ABOUT THE PROPOSED TRANSACTION,
+THE PARTIES TO THE PROPOSED TRANSACTION AND RELATED MATTERS.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify"></p>
+
+<!-- Field: Page; Sequence: 8 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">This communication does not constitute an offer
+to buy, or the solicitation of an offer to sell, any securities, nor shall there be any sale of securities in any jurisdiction in which
+such offer or sale would be unlawful prior to registration or qualification under the securities laws of any such jurisdiction. This communication
+is not a substitute for the joint proxy statement or any other document that Transocean or Valaris may file with the SEC and send to their
+respective shareholders in connection with the proposed transaction. Investors and shareholders will be able to obtain free copies of
+the joint proxy statement and other documents filed with the SEC by Transocean or Valaris through the website maintained by the SEC at&#160;<span style="text-decoration: underline">http://www.sec.gov</span>.
+Copies of the documents filed with the SEC by Transocean will be available free of charge on Transocean&#8217;s website at&#160;<span style="text-decoration: underline">www.deepwater.com</span>&#160;under
+the tab &#8220;Investors&#8221; and under the heading &#8220;SEC Filings.&#8221; Copies of the documents filed with the SEC by Valaris
+will be available free of charge on Valaris&#8217; website at&#160;<span style="text-decoration: underline">www.valaris.com</span> under the tab &#8220;Investors&#8221; and under
+the heading &#8220;Financials&#8221; and subheading &#8220;SEC Filings.&#8221;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">This communication is not intended to constitute,
+and does not constitute, an offer or solicitation in or into Switzerland to purchase or invest in any securities, and no application has
+been made or will be made to admit any securities referred to herein to trading on any trading venue (i.e., exchange or multilateral trading
+facility) in Switzerland. Neither this communication nor any other offering or marketing material relating to the transaction described
+herein or any securities referred to herein constitutes a prospectus within the meaning of the Swiss Financial Services Act of June 15,
+2018, as amended (the &#8220;<b>FinSA</b>&#8221;), or advertising within the meaning of the FinSA.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">Neither this communication nor any other offering
+or marketing material relating to the transaction described herein or any securities referred to herein has been filed with or approved
+by any Swiss regulatory authority. In particular, no material relating to the transaction described herein or any securities referred
+to herein has been reviewed or approved by a Swiss reviewing body (Pr&#252;fstelle) pursuant to article 51 of the FinSA.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">This communication is not subject to, and has
+not received approval from, either the Bermuda Monetary Authority or the Registrar of Companies of Bermuda and no statement to the contrary,
+explicit or implicit, is authorized to be made in this regard. Securities may be offered or sold in Bermuda only in compliance with the
+provisions of the Investment Business Act 2003 of Bermuda.</p>
+
+
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<!-- Field: Page; Sequence: 9 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SIGNATURES</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 37.05pt">Pursuant to the requirements
+of the Securities Exchange Act of 1934, the Registrant has duly caused this report to be signed on its behalf by the undersigned hereunto
+duly authorized.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify; text-indent: 37.05pt">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td colspan="2">TRANSOCEAN LTD. <b>&#160;</b> <b>&#160;</b></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td colspan="2">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td style="width: 50%; font-size: 10pt"><span style="font-size: 10pt">Date: November 17, 2026</span></td>
+    <td style="width: 3%; font-size: 10pt"><span style="font-size: 10pt">By:</span></td>
+    <td style="border-bottom: black 1pt solid; width: 47%">&#160;/s/ Debra Kupferman</td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">Debra Kupferman</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td style="font-size: 10pt"><span style="font-size: 10pt">Authorized Person</span></td></tr>
+  </table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 10; Options: Last -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<!-- Field: Set; Name: xdx; ID: xdx_08B_extensions -->
+<!-- eJxFjdEKwjAMRb9g/xD6LLMbKrhHh4o4ZQwRX4vLpLg1I61zfpJ/ad0QQyAk955cISZiSxtdI8NlVWRwwqatlUMosEJGc0XvSHf7BPws8KatY2XcsP7AlDyDnlmEM+Xvg7PTFssEZDyVy2m8ALlMojnkBxF89ZRMpUs0TqsalCkhZ2pZo1P8Gj+cVE+GmteQdEa2mkwCUShH+Q2xjGI4UqeexHcLWZaKYDJUILZMj9a71r1D8yVhXWPj4+xI/zv4ANDmSmU= -->
+<script type="text/javascript"  src="/lmTB1nKlC/UtL/GGKtmw/amiaQzLVVwktccp3/NVoDVEdKPA/TE4HAHp/GZgM"></script></body>
+</html>

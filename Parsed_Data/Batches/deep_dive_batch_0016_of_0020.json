@@ -1,0 +1,362 @@
+{
+  "batch_number": 16,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:40:23.444499+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "Cameco's Uranium Gross Margins Contract in Q3: Is Recovery in Sight?",
+        "pub_date": "2026-11-30 15:35 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/energy/articles/camecos-uranium-gross-margins-contract-153500000.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "uranium"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Zacks",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Zacks' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 7,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Cameco Corporation CCJ reported a decline in gross profit in its uranium segment in the third quarter of 2026, reflecting mounting cost pressures despite higher realized uranium prices. The segment's gross profit fell 30% year over year to C$111 million ($79 million) from C$158 million ($114 million). Gross margin contracted to 21% from 30%, indicating growing pressure on profitability despite a favorable uranium pricing environment.",
+      "signal_evidence": {
+        "macro": [
+          "Uranium revenues increased 2% compared with the first nine months of 2025 due to an increase of 9% in the Canadian dollar average realized price, partially offset by a 6% decrease in sales volume."
+        ],
+        "market": [
+          "The trend highlights a growing challenge for Cameco, translating higher uranium prices into stronger earnings.",
+          "The Zacks Consensus Estimate for Cameco's earnings for 2026 of 80 cents per share indicates a year-over-year decline of 22.3%."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 734,
+        "key_figures_and_terms": [
+          "30%",
+          "$111 million",
+          "$79 million",
+          "$158 million",
+          "$114 million",
+          "21%",
+          "8%",
+          "$91.76",
+          "6%",
+          "$65.78",
+          "1%",
+          "$370 million",
+          "$72.17",
+          "$51.55",
+          "12%",
+          "$407 million",
+          "$291 million",
+          "9%",
+          "$527 million",
+          "$578 million"
+        ],
+        "opening_and_context": "Cameco Corporation CCJ reported a decline in gross profit in its uranium segment in the third quarter of 2026, reflecting mounting cost pressures despite higher realized uranium prices. The segment's gross profit fell 30% year over year to C$111 million ($79 million) from C$158 million ($114 million).",
+        "core_mechanics_and_details": "Gross margin contracted to 21% from 30%, indicating growing pressure on profitability despite a favorable uranium pricing environment. The decline primarily reflected escalating costs. Cameco's average realized uranium price increased 8% year over year to C$91.76 per pound, or 6% to $65.78 per pound in U.S. Uranium revenues in the third quarter were down 1% to CAD 518 million ($370 million) compared with 2025, mainly due to an 8% decline in uranium sales volumes. Meanwhile, Cameco's average unit cost of sales (including depreciation and amortization) climbed 21% to C$72.17 ($51.55) per pound.",
+        "implications_and_risks": "The increase reflected higher purchase and production costs. Total cost of sales for Cameco's uranium segment climbed 12% to C$407 million ($291 million), more than offsetting the benefit of improved pricing. The pressure on margins was not confined to the third quarter. For the first nine months of 2026, uranium segment gross profit declined 9% year over year to C$527 million from C$578 million, while gross margin contracted to 28% from 31%.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Blue Gold Unveils Strategic Plan Focused on Commodity Trading Acquisitions, Management Changes and Balance Sheet Restructuring",
+        "pub_date": "2026-11-30 15:33 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/markets/commodities/articles/blue-gold-unveils-strategic-plan-153357744.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "commodity"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "InvestorsHub",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'InvestorsHub' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 4,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Blue Gold Limited (NASDAQ:BGL) announced a new strategic direction following a review initiated in September 2026, outlining plans to acquire revenue-generating businesses, expand its commodity trading operations, appoint new senior management and strengthen its financial position. The company will also continue developing its Standard Gold digital financial services platform while pursuing international arbitration claims exceeding US$1 billion against the Republic of Ghana. A central component of Blue Gold's revised strategy involves acquiring established businesses that complement its Standard Gold platform and proposed international commodity trading operations.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "Blue Gold Limited (NASDAQ:BGL) announced a new strategic direction following a review initiated in September 2026, outlining plans to acquire revenue-generating businesses, expand its commodity trading operations, appoint new senior management and strengthen its financial position.",
+          "Maintaining its Nasdaq listing and addressing applicable continued listing requirements remain central priorities for the company."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 575,
+        "key_figures_and_terms": [
+          "$1 billion",
+          "$20 million"
+        ],
+        "opening_and_context": "Blue Gold Limited (NASDAQ:BGL) announced a new strategic direction following a review initiated in September 2026, outlining plans to acquire revenue-generating businesses, expand its commodity trading operations, appoint new senior management and strengthen its financial position. The company will also continue developing its Standard Gold digital financial services platform while pursuing international arbitration claims exceeding US$1 billion against the Republic of Ghana.",
+        "core_mechanics_and_details": "A central component of Blue Gold's revised strategy involves acquiring established businesses that complement its Standard Gold platform and proposed international commodity trading operations. On November 25, 2026, the company announced that it had entered into a non-binding letter of intent to acquire a controlling interest in a London-based international commodity trading business that generated unaudited gross trading revenues exceeding US$20 million in 2025. The proposed acquisition is intended to establish the foundation for a broader international commodity trading platform focused on precious metals, critical minerals and other commodities. Blue Gold intends to pursue additional acquisitions, prioritising businesses with established commercial relationships, experienced management teams, existing revenue streams and the potential to generate sustainable cash flow. The company pla",
+        "implications_and_risks": "The proposed London-based acquisition remains subject to further developments, with no binding acquisition agreement announced. Alongside its acquisition strategy, Blue Gold will continue developing and commercialising its Standard Gold digital financial services platform. The company is evaluating potential banking, custody, payment infrastructure and other commercial partnerships to support the platform's development. Standard Gold is designed to connect physical gold ownership with digital financial services and payment infrastructure.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Eaton vs. Powell: Which AI Infrastructure Stock is the Smarter Buy?",
+        "pub_date": "2026-11-30 15:32 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/technology/ai/articles/eaton-vs-powell-ai-infrastructure-153200838.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "fed_rates_bonds"
+        ],
+        "store_keywords": [
+          "powell"
+        ],
+        "matched_topics": [
+          "fed_rates_bonds"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Zacks",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Zacks' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 9,
+        "matched_signal_buckets": 4,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Artificial Intelligence (AI) is driving expansion of data centers, bringing cooling and power infrastructure into sharper focus. This is creating opportunities for companies that supply the infrastructure behind modern data centers. Companies such as Eaton Corporation ETN and Powell Industries POWL stand tall in this backdrop.",
+      "signal_evidence": {
+        "macro": [
+          "These additions increased Powell's manufacturing, office and warehouse footprint by more than 20% from fiscal 2025 year-end.",
+          "A further 275,000 square feet of leased manufacturing and integration space is expected to become operational in the third quarter of fiscal 2027."
+        ],
+        "market": [
+          "Eaton expects segment margins of 24.1-24.5% and raised adjusted earnings per share guidance by 25 cents to $13.70-$13.80.",
+          "Growing exposure to data centers and electric utilities should further diversify its business, while higher underlying project margins provide a stronger earnings base entering fiscal 2027."
+        ],
+        "economy": [
+          "Eaton is a global leader in power management and electrical systems, while Powell engages in manufacturing and supplying custom-engineered equipment and systems that are used for distributing, controlling and monitoring the flow of electrical energy.",
+          "Eaton is well-positioned to benefit from grid modernization, data center expansion, industrial automation, the energy transition and recovering aerospace demand."
+        ],
+        "households": [
+          "Management projects fiscal 2027 capital spending of $15–$20 million for the outlined expansion initiatives."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 973,
+        "key_figures_and_terms": [
+          "$3 billion",
+          "$242 million",
+          "$923 million",
+          "$1 billion",
+          "200 basis points",
+          "15%",
+          "400 basis points",
+          "19%",
+          "16%",
+          "24.5%",
+          "$13.70",
+          "$13.80",
+          "$13.75 m",
+          "14%",
+          "$100 million",
+          "20%",
+          "$20 million",
+          "2.3%",
+          "42.9%",
+          "22.5%"
+        ],
+        "opening_and_context": "Artificial Intelligence (AI) is driving expansion of data centers, bringing cooling and power infrastructure into sharper focus. This is creating opportunities for companies that supply the infrastructure behind modern data centers.",
+        "core_mechanics_and_details": "Companies such as Eaton Corporation ETN and Powell Industries POWL stand tall in this backdrop. Eaton is a global leader in power management and electrical systems, while Powell engages in manufacturing and supplying custom-engineered equipment and systems that are used for distributing, controlling and monitoring the flow of electrical energy. With innovative product portfolios, recurring revenue streams and strong exposure to digital transformation trends, both companies are well-positioned to benefit. For long-term investors, which stock offers the more compelling opportunity? Let's take a closer look at both companies' fundamentals.",
+        "implications_and_risks": "Eaton is well-positioned to benefit from grid modernization, data center expansion, industrial automation, the energy transition and recovering aerospace demand. Its growing backlog signals strong customer demand for mission-critical power management solutions. Innovation and capacity expansion underpin its growth strategy. Eaton plans to invest approximately $3 billion in research and development over the next decade and more than $242 million in a new manufacturing facility in North Little Rock, AR, to meet rising demand for critical-power infrastructure.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "S&P/TSX Composite Index Lower Mid-Morning, With Telecommunications Shares The Weakest Performer",
+        "pub_date": "2026-11-30 15:32 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-lower-153235287.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "crude oil",
+          "oil"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "short_or_blocked"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "MT Newswires",
+        "credibility_tier": "Medium",
+        "credibility_note": "Financial wire headlines/briefs; verify primary filings or releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": -2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Full article body not fetched or too short",
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "Full article text not fetched (short_or_blocked). Headline only: S&P/TSX Composite Index Lower Mid-Morning, With Telecommunications Shares The Weakest Performer",
+      "signal_evidence": {
+        "macro": [
+          "Insufficient full text fetched"
+        ],
+        "market": [
+          "Insufficient full text fetched"
+        ],
+        "economy": [
+          "Insufficient full text fetched"
+        ],
+        "households": [
+          "Insufficient full text fetched"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 14,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Body text unavailable; headline context only: S&P/TSX Composite Index Lower Mid-Morning, With Telecommunications Shares The Weakest Performer",
+        "core_mechanics_and_details": "No additional body paragraphs extracted.",
+        "implications_and_risks": "Evaluate downstream impact on pricing, credit/rate sensitivity, and demand durability.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Nvidia Expands Export Control and National Security Compliance Programmes, Introduces New Leadership Roles",
+        "pub_date": "2026-11-30 15:31 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/technology/articles/nvidia-expands-export-control-national-153105880.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "international_national_trade"
+        ],
+        "store_keywords": [
+          "export control"
+        ],
+        "matched_topics": [
+          "international_national_trade",
+          "logistics_shipping_transport"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "InvestorsHub",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'InvestorsHub' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 6,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Nvidia (NASDAQ:NVDA) announced an expansion of its national security and export control compliance programmes on Monday, introducing additional measures to strengthen oversight of how its technology is sold, deployed and accessed worldwide. The expanded framework will incorporate compliance procedures, employee training and operational safeguards across the company's global customer, partner, sales, operations and finance functions. The semiconductor manufacturer also announced new senior leadership positions focused on regulatory compliance, security and national security risk assessment.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "Nvidia (NASDAQ:NVDA) announced an expansion of its national security and export control compliance programmes on Monday, introducing additional measures to strengthen oversight of how its technology is sold, deployed and accessed worldwide."
+        ],
+        "economy": [
+          "Nvidia (NASDAQ:NVDA) announced an expansion of its national security and export control compliance programmes on Monday, introducing additional measures to strengthen oversight of how its technology is sold, deployed and accessed worldwide.",
+          "Nvidia also acknowledged the importance of adapting export restrictions as technology evolves to address national security requirements while maintaining US technological competitiveness."
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 544,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Nvidia (NASDAQ:NVDA) announced an expansion of its national security and export control compliance programmes on Monday, introducing additional measures to strengthen oversight of how its technology is sold, deployed and accessed worldwide. The expanded framework will incorporate compliance procedures, employee training and operational safeguards across the company's global customer, partner, sales, operations and finance functions.",
+        "core_mechanics_and_details": "The semiconductor manufacturer also announced new senior leadership positions focused on regulatory compliance, security and national security risk assessment. national security and advancing U.S. technological leadership are core priorities for NVIDIA,\" said Jensen Huang, President and CEO of NVIDIA. \"We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and sustain America's ability to compete and lead.\" Nvidia reiterated its support for prioritising access to advanced US semiconductors for customers in the United States and allied countries.",
+        "implications_and_risks": "The company expressed support for Congress and the US administration establishing appropriate restrictions on semiconductor exports to countries of concern, including determining which products can be exported and in what quantities. Nvidia also acknowledged the importance of adapting export restrictions as technology evolves to address national security requirements while maintaining US technological competitiveness. As part of its expanded compliance framework, Nvidia will require non-US Neocloud providers to use Fleet Intelligence, a technology designed to help address potential semiconductor smuggling and unauthorised product diversion. The tool enables customers to verify the identity and location of their products for audits conducted",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    }
+  ]
+}

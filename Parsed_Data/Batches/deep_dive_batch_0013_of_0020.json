@@ -1,0 +1,351 @@
+{
+  "batch_number": 13,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:40:11.762434+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December",
+        "pub_date": "2026-11-30 15:48 UTC",
+        "live_age_days": 0.16,
+        "url": "https://finance.yahoo.com/economy/policy/articles/latest-inflation-data-seals-deal-154801241.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "fed_rates_bonds",
+          "inflation_prices"
+        ],
+        "store_keywords": [
+          "inflation",
+          "interest rates"
+        ],
+        "matched_topics": [
+          "fed_rates_bonds",
+          "inflation_prices"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Motley Fool",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Motley Fool' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 9,
+        "matched_signal_buckets": 3,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Last week, the latest inflation numbers came out, and they confirmed that the situation isn't getting any better for consumers. In fact, it looks to be getting worse. The seasonally adjusted inflation rate came in at 3.8%, based on the personal consumption expenditures (PCE) price index.",
+      "signal_evidence": {
+        "macro": [
+          "Last week, the latest inflation numbers came out, and they confirmed that the situation isn't getting any better for consumers.",
+          "The seasonally adjusted inflation rate came in at 3.8%, based on the personal consumption expenditures (PCE) price index."
+        ],
+        "market": [
+          "Back in 2022, when the Fed raised rates aggressively, the S&P 500 (SNPINDEX:^GSPC) fell by more than 19%.",
+          "Before you buy stock in S&P 500 Index, consider this:"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "The index is still in positive territory this year, but it has been shaky of late, as investors appear to be a bit more concerned about a slowdown in the future, especially with many tech companies spending feverishly on computing power and needing to raise debt to do so."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 650,
+        "key_figures_and_terms": [
+          "3.8%",
+          "2%",
+          "3.3%",
+          "19%",
+          "$1,000",
+          "$328,591",
+          "$924,693",
+          "791%",
+          "201%"
+        ],
+        "opening_and_context": "Last week, the latest inflation numbers came out, and they confirmed that the situation isn't getting any better for consumers. In fact, it looks to be getting worse.",
+        "core_mechanics_and_details": "The seasonally adjusted inflation rate came in at 3.8%, based on the personal consumption expenditures (PCE) price index. The Federal Reserve's long-run target is for inflation to be around 2%. While higher commodity prices are to blame in large part for higher costs, even when excluding food and energy, the core PCE came in at 3.3%, which was slightly higher than what was expected. With the Fed making its next interest rate decision next week, it all but seals the deal that another hike is coming. Here's what that could mean for the stock market.",
+        "implications_and_risks": "This Rare Signal Is Flashing Again. In 2009, a \"Double Down\" signal flashed for a little-known chipmaker called Nvidia. For the first time in years, that same \"Total Conviction\" signal is flashing for a company 1/100th the size of Nvidia. Stocks typically don't do well when interest rates are rising.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Workman picks Taiwan for first overseas expansion in 2027",
+        "pub_date": "2026-11-30 15:47 UTC",
+        "live_age_days": 0.16,
+        "url": "https://finance.yahoo.com/news/workman-picks-taiwan-first-overseas-154707361.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "world_geopolitics"
+        ],
+        "store_keywords": [
+          "overseas",
+          "taiwan"
+        ],
+        "matched_topics": [
+          "world_geopolitics"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Retail Insight Network",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Retail Insight Network' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Japanese workwear retailer Workman will enter Taiwan in September 2027, with a long-term target of 30 stores and Y20bn ($125.3m) in Taiwan sales. The company said it chose Taiwan as its first overseas market because of the country's large community of campers, mountaineers, and hikers. The company has not set a timetable for reaching that target.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 292,
+        "key_figures_and_terms": [
+          "$125.3m"
+        ],
+        "opening_and_context": "Japanese workwear retailer Workman will enter Taiwan in September 2027, with a long-term target of 30 stores and Y20bn ($125.3m) in Taiwan sales. The company said it chose Taiwan as its first overseas market because of the country's large community of campers, mountaineers, and hikers.",
+        "core_mechanics_and_details": "The company has not set a timetable for reaching that target. It will begin with three Workman Colors stores in Kaohsiung, Taipei and Taichung, followed by a fourth in New Taipei City in November or December. The first store is due to open on 1 September 2027 at Mitsui Shopping Park LaLaport Kaohsiung. Covering 840m², it will be the company's largest store globally. A 400m² store is scheduled to open on 10 September at Mitsui Shopping Park LaLaport Taipei Nangang, which Workman expects to deliver the highest sales among the initial stores.",
+        "implications_and_risks": "The Taichung store, at 525m², is planned for around 21 September, at a site still under negotiation. The 410m² New Taipei City store is expected to open around November or December, with its location also under negotiation. Workman expects the four stores to generate Y3bn in sales in their first year. The company established a wholly-owned Taiwanese subsidiary in September 2026.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Global Advanced Weather Monitoring Systems Market Report 2026-2031 | US$3.5 Billion Outlook as IoT, Early-Warning, and Renewable-Energy Demand Drive 7.6% CAGR",
+        "pub_date": "2026-11-30 15:47 UTC",
+        "live_age_days": 0.16,
+        "url": "https://finance.yahoo.com/energy/articles/global-advanced-weather-monitoring-systems-154700796.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "weather_power_storms_shortages"
+        ],
+        "store_keywords": [
+          "weather"
+        ],
+        "matched_topics": [
+          "logistics_shipping_transport",
+          "politics_policy_taxes",
+          "sovereign_banking_liquidity_stress",
+          "weather_power_storms_shortages",
+          "world_geopolitics"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": -2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Press release / wire distribution",
+          "Niche / non-US regional or market-sizing item"
+        ]
+      },
+      "article_summary": "Suppliers combining hardware, data and services can capture more value as dense sensors, advanced radar, wind LiDAR and cloud analytics outpace stand-alone tools. 30, 2026 (GLOBE NEWSWIRE) -- \"Global Advanced Weather Monitoring Systems Market: Industry Intelligence Report 2026 Edition\" has been added to ResearchAndMarkets.com's offering. The global advanced weather monitoring systems market is valued at US$ 2.2 Billion in 2025 and is forecast to reach US$ 3.5 Billion by 2031.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 845,
+        "key_figures_and_terms": [
+          "$ 2.2 Billion",
+          "$ 3.5 Billion",
+          "7.6%",
+          "33%",
+          "$ 646 Million",
+          "9.5%",
+          "38%",
+          "46%",
+          "75%",
+          "31%"
+        ],
+        "opening_and_context": "Suppliers combining hardware, data and services can capture more value as dense sensors, advanced radar, wind LiDAR and cloud analytics outpace stand-alone tools. 30, 2026 (GLOBE NEWSWIRE) -- \"Global Advanced Weather Monitoring Systems Market: Industry Intelligence Report 2026 Edition\" has been added to ResearchAndMarkets.com's offering.",
+        "core_mechanics_and_details": "The global advanced weather monitoring systems market is valued at US$ 2.2 Billion in 2025 and is forecast to reach US$ 3.5 Billion by 2031. According to the report, the market is expected to grow at a 7.6% CAGR from 2026 to 2031, supported by increasing climate-driven extreme weather events, early-warning investments and the expanding observation requirements of renewable-energy projects. Governments, infrastructure operators and commercial organizations are strengthening weather observation capabilities to improve forecasting, operational planning and climate resilience. This investment is accelerating demand for advanced weather stations, radar systems, remote sensing technologies, connected sensors and cloud-based data platforms. The transition from isolated equipment toward integrated monitoring networks is also creating opportunities for suppliers capable of combining instrumentati",
+        "implications_and_risks": "North America represents the largest regional market, accounting for 33% of global revenue in 2025. The United States leads regional demand with an estimated market value of US$ 646 Million. Its position reflects sustained investment in public weather services, environmental monitoring, emergency preparedness, infrastructure protection and renewable-energy operations. Asia Pacific is forecast to be the fastest-growing region, advancing at a 9.5% CAGR.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Albemarle to Face Earnings Pressure from Lower Lithium Prices in 2026 and 2027, BofA Says",
+        "pub_date": "2026-11-30 15:45 UTC",
+        "live_age_days": 0.16,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/albemarle-face-earnings-pressure-lower-154503543.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "lithium"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "short_or_blocked"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "MT Newswires",
+        "credibility_tier": "Medium",
+        "credibility_note": "Financial wire headlines/briefs; verify primary filings or releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": -2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Full article body not fetched or too short",
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "Full article text not fetched (short_or_blocked). Headline only: Albemarle to Face Earnings Pressure from Lower Lithium Prices in 2026 and 2027, BofA Says",
+      "signal_evidence": {
+        "macro": [
+          "Insufficient full text fetched"
+        ],
+        "market": [
+          "Insufficient full text fetched"
+        ],
+        "economy": [
+          "Insufficient full text fetched"
+        ],
+        "households": [
+          "Insufficient full text fetched"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 18,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Body text unavailable; headline context only: Albemarle to Face Earnings Pressure from Lower Lithium Prices in 2026 and 2027, BofA Says",
+        "core_mechanics_and_details": "No additional body paragraphs extracted.",
+        "implications_and_risks": "Evaluate downstream impact on pricing, credit/rate sensitivity, and demand durability.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "CoreWeave launches $4.3 billion Meta-backed loan with investment-grade rating expected",
+        "pub_date": "2026-11-30 15:45 UTC",
+        "live_age_days": 0.16,
+        "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-launches-4-3-billion-154500240.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "high_yield_credit"
+        ],
+        "store_keywords": [
+          "investment grade"
+        ],
+        "matched_topics": [
+          "high_yield_credit",
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Proactive",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Proactive' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 9,
+        "matched_signal_buckets": 3,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "CoreWeave (NASDAQ:CRWV) shares rose 6% to $46.77 on Monday as the artificial intelligence infrastructure provider launched a $4.3 billion, six-year loan backed by chips deployed under a contract with Meta Platforms. Morgan Stanley (NYSE:MS) and Mitsubishi UFJ Financial Group are underwriting the financing, which will partially fund the purchase and installation of graphics processing units (GPUs) and related infrastructure. The investment-grade rating expected for the facility contrasts with CoreWeave's junk-rated corporate debt, reflecting the value of the underlying assets and contractual revenues.",
+      "signal_evidence": {
+        "macro": [
+          "Initial pricing indicates an interest rate of 3.25 percentage points, equivalent to 325 basis points, above the Secured Overnight Financing Rate (SOFR).",
+          "The loan is being offered at 98.50 to 99 cents on the dollar, meaning investors will purchase the debt below its face value."
+        ],
+        "market": [
+          "CoreWeave (NASDAQ:CRWV) shares rose 6% to $46.77 on Monday as the artificial intelligence infrastructure provider launched a $4.3 billion, six-year loan backed by chips deployed under a contract with Meta Platforms."
+        ],
+        "economy": [
+          "This arrangement provides lenders with greater visibility over future revenue, while the GPUs securing the loan offer additional protection against default."
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 288,
+        "key_figures_and_terms": [
+          "6%",
+          "$46.77",
+          "$4.3 billion",
+          "325 basis points",
+          "$50 billion"
+        ],
+        "opening_and_context": "CoreWeave (NASDAQ:CRWV) shares rose 6% to $46.77 on Monday as the artificial intelligence infrastructure provider launched a $4.3 billion, six-year loan backed by chips deployed under a contract with Meta Platforms. Morgan Stanley (NYSE:MS) and Mitsubishi UFJ Financial Group are underwriting the financing, which will partially fund the purchase and installation of graphics processing units (GPUs) and related infrastructure.",
+        "core_mechanics_and_details": "The investment-grade rating expected for the facility contrasts with CoreWeave's junk-rated corporate debt, reflecting the value of the underlying assets and contractual revenues. The financing will support CoreWeave's take-or-pay computing agreement with Meta, a structure requiring customers to pay for contracted capacity even when they do not use it fully. This arrangement provides lenders with greater visibility over future revenue, while the GPUs securing the loan offer additional protection against default. Initial pricing indicates an interest rate of 3.25 percentage points, equivalent to 325 basis points, above the Secured Overnight Financing Rate (SOFR). The loan is being offered at 98.50 to 99 cents on the dollar, meaning investors will purchase the debt below its face value.",
+        "implications_and_risks": "Orders are due by Thursday, December 3, with final pricing and lender commitments still to be established. The transaction highlights how CoreWeave is using customer contracts and dedicated asset-backed financing to fund its costly artificial intelligence infrastructure expansion. However, the arrangement comes amid growing investor concerns about the company's borrowing requirements and the returns available from massive artificial intelligence infrastructure investments. Reuters reported in October that CoreWeave had accumulated roughly $50 billion in debt to finance its expansion, as concerns about its leverage weighed on its shares and bonds.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    }
+  ]
+}

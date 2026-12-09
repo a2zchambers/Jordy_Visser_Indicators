@@ -1,0 +1,79 @@
+================================================================================
+MACRO REGIME & EQUITY FACTOR DASHBOARD - UPGRADE ROADMAP
+================================================================================
+
+PHASE 1: NEWS & MACRO CONTEXT USABILITY (QUICK WIN)
+Goal: Make primary sources immediately accessible so you can verify catalysts in one click.
+
+- Ticker News Clickability: Update your etf_ticker_news.py rendering layer. If using st.dataframe, map the URL column with st.column_config.LinkColumn("Source", display_text="Read"). If rendering cards/lists, format items as Markdown links ([Headline](url) - Publisher).
+- Macro Context Links: Add a source_url field to your sector_context.py / macro context items so macro commentary links directly to underlying Fed releases, BLS reports, or market articles.
+- URL Validation Guard: Filter or fallback malformed/relative URLs from yfinance (url if url and url.startswith("http") else None) so broken links never render.
+- Definition of Done: Every news item and macro note opens its external source in a new tab with zero dead links.
+
+--------------------------------------------------------------------------------
+
+PHASE 2: EVENT-ANNOTATED TIME-SERIES CHARTS
+Goal: Overlay the "why" onto technical inflection points without cluttering price action.
+
+- Centralized Catalyst Store (catalysts.json or macro_events.py): Create a structured schema for dated market drivers:
+  {
+    "date": "2026-11-20",
+    "label": "RSI Capitulation / Tech Unwind",
+    "summary": "S&P 500 4h RSI hit 15.74 (-11.6% off high) on hawkish FOMC minutes and AI capex jitters.",
+    "targets": ["SPX_RSI", "DXY", "COPPER_GOLD"]
+  }
+- Chart Integration Helper: Write a single reusable Plotly helper (add_catalyst_overlays(fig, target_key, show_events=True)) that attaches vertical dashed lines (add_vline) and hover-enabled markers (go.Scatter with hovertemplate) across:
+  1. Interactive S&P 500 RSI Time Series (14d / 20d / 50d / 200d)
+  2. U.S. Dollar Index (DXY) vs. 20-Day MA
+  3. Copper / Gold Ratio & 20-Day SMA
+- UI Toggle: Add a sidebar or chart-header toggle (st.toggle("Overlay Macro Catalysts", value=True)) so you can switch between raw technicals and annotated narrative mode.
+- Definition of Done: Hovering over key inflection dates on any of the three charts displays the exact macro catalyst driving the move.
+
+--------------------------------------------------------------------------------
+
+PHASE 3: 3-SCENARIO PREDICTIVE REGIME ENGINE
+Goal: Translate multi-gate technical and macro data into structured probabilities and confirmation checklists.
+
+- Build regime_engine.py (Single Source of Truth):
+  * Gate Evaluation: Score each indicator (^GSPC MAs/RSI, DXY vs. 20d MA, Copper/Gold vs. 20d SMA, BAA10Y, VIX6M, LSTA) as Bullish (+1), Neutral (0), or Bearish (-1).
+  * Confirmation Filter: Distinguish Triggered (1-day cross/spike) from Confirmed (>= 2 consecutive daily closes or weekly macro confirmation) and Invalidated (opposite threshold breached).
+  * Likelihood Calculation: Convert composite gate weights into normalized probabilities across three scenarios:
+    - Upside (Risk-On / Reflation)
+    - Stay Flat / Neutral (Range-Bound Chop)
+    - Downside (Risk-Off / Tightening Squeeze)
+- Dashboard UI Block: Render a 3-column summary card at the top of your dashboard showing each scenario's Likelihood (%), Primary Thesis, and an expandable Evidence Checklist tagged with Confirmed vs. Unconfirmed badges.
+- Definition of Done: The dashboard automatically updates scenario probabilities and evidence statuses on each data refresh.
+
+--------------------------------------------------------------------------------
+
+PHASE 4: AUTOMATED ALERT DISPATCHER
+Goal: Send high-signal alerts only when regime probabilities shift or key evidence flips to Confirmed.
+
+- State Persistence (regime_state.json or SQLite): Store the previous run's scenario probabilities, confirmed gate statuses, and timestamps so the system knows what changed rather than re-alerting on static conditions.
+- Alert Trigger Rules:
+  1. Dominant Regime Flip: Trigger when the highest-probability bucket changes (e.g., Downside overtakes Neutral above 50%) with >= 2 confirmed cross-asset gates.
+  2. Key Gate Confirmation / Invalidation: Trigger when a primary gate flips status (e.g., DXY confirms 2 closes above 20d MA while Copper/Gold confirms below 20d SMA).
+  3. Extreme Exhaustion Alert: Trigger when ^GSPC RSI exits extreme oversold (<20 -> >30) alongside a DXY stall.
+- Noise Controls & Delivery: Add a 24-hour cooldown per alert rule, include a direct link back to your Streamlit dashboard plus the top 2-3 confirmed reasons in the message payload, and route to your preferred channel (Email, Slack, Discord, or Telegram).
+- Definition of Done: Alerts fire cleanly on genuine regime transitions without duplicate spam during sideways market chop.
+
+--------------------------------------------------------------------------------
+
+SUMMARY SEQUENCING
+
+Phase 1: Clickable news & macro links
+- Primary Files: etf_ticker_news.py, sector_context.py, main UI
+- Dependency: None
+
+Phase 2: Catalyst hover annotations on 3 charts
+- Primary Files: macro_events.py, Plotly chart builders
+- Dependency: None
+
+Phase 3: 3-Scenario probability & evidence engine
+- Primary Files: regime_engine.py, dashboard header UI
+- Dependency: Uses indicators from Phase 2
+
+Phase 4: State-tracked regime & gate alerts
+- Primary Files: alert_dispatcher.py, regime_state.json
+- Dependency: Requires regime_engine.py (Phase 3)
+================================================================================

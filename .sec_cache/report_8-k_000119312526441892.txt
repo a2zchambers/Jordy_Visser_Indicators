@@ -1,0 +1,239 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:dei="http://xbrl.sec.gov/dei/2026" xmlns:dlr="http://www.digitalrealty.com/20261030" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:deprecated="http://www.xbrl.org/2009/arcrole/deprecated" xmlns:country="http://xbrl.sec.gov/country/2026" xmlns:currency="http://xbrl.sec.gov/currency/2026" xmlns:exch="http://xbrl.sec.gov/exch/2026" xmlns:naics="http://xbrl.sec.gov/naics/2026" xmlns:sic="http://xbrl.sec.gov/sic/2026" xmlns:stpr="http://xbrl.sec.gov/stpr/2026" xmlns:us-gaap="http://fasb.org/us-gaap/2026" xmlns:xl="http://www.xbrl.org/2003/XLink" xmlns:utr="http://www.xbrl.org/2009/utr" xmlns:srt="http://fasb.org/srt/2026" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2022-02-16" xmlns:xbrll="http://www.xbrl.org/2003/linkbase" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>8-K</title>
+<meta content="text/html; charset=UTF-8" http-equiv="Content-Type"/>
+</head>
+<body style="line-height:normal;background-color:white;"><div style="display: none"><ix:header><ix:hidden><ix:nonNumeric name="dei:AmendmentFlag" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" id="ixv-349">false</ix:nonNumeric><ix:nonNumeric name="dei:AmendmentFlag" contextRef="P10_30_2026To10_30_2026" id="ixv-350">false</ix:nonNumeric><ix:nonNumeric name="dei:EntityCentralIndexKey" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" id="ixv-351">0001494877</ix:nonNumeric><ix:nonNumeric name="dei:EntityCentralIndexKey" contextRef="P10_30_2026To10_30_2026" id="ixv-352">0001297996</ix:nonNumeric></ix:hidden><ix:references><link:schemaRef xlink:type="simple" xlink:href="dlr-20261030.xsd"/></ix:references><ix:resources><xbrli:context id="P10_30_2026To10_30_2026"> <xbrli:entity> <xbrli:identifier scheme="http://www.sec.gov/CIK">0001297996</xbrli:identifier> </xbrli:entity> <xbrli:period> <xbrli:startDate>2026-10-30</xbrli:startDate> <xbrli:endDate>2026-10-30</xbrli:endDate> </xbrli:period> </xbrli:context><xbrli:context id="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis"> <xbrli:entity> <xbrli:identifier scheme="http://www.sec.gov/CIK">0001297996</xbrli:identifier> <xbrli:segment> <xbrldi:explicitMember dimension="dei:LegalEntityAxis">dlr:DigitalRealtyTrustLPMember</xbrldi:explicitMember> </xbrli:segment> </xbrli:entity> <xbrli:period> <xbrli:startDate>2026-10-30</xbrli:startDate> <xbrli:endDate>2026-10-30</xbrli:endDate> </xbrli:period> </xbrli:context><xbrli:context id="P10_30_2026To10_30_2026_CommonStockMemberusgaapStatementClassOfStockAxis"> <xbrli:entity> <xbrli:identifier scheme="http://www.sec.gov/CIK">0001297996</xbrli:identifier> <xbrli:segment> <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">us-gaap:CommonStockMember</xbrldi:explicitMember> </xbrli:segment> </xbrli:entity> <xbrli:period> <xbrli:startDate>2026-10-30</xbrli:startDate> <xbrli:endDate>2026-10-30</xbrli:endDate> </xbrli:period> </xbrli:context><xbrli:context id="P10_30_2026To10_30_2026_SeriesJPreferredStockMemberusgaapStatementClassOfStockAxis"> <xbrli:entity> <xbrli:identifier scheme="http://www.sec.gov/CIK">0001297996</xbrli:identifier> <xbrli:segment> <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">dlr:SeriesJPreferredStockMember</xbrldi:explicitMember> </xbrli:segment> </xbrli:entity> <xbrli:period> <xbrli:startDate>2026-10-30</xbrli:startDate> <xbrli:endDate>2026-10-30</xbrli:endDate> </xbrli:period> </xbrli:context><xbrli:context id="P10_30_2026To10_30_2026_SeriesKPreferredStockMemberusgaapStatementClassOfStockAxis"> <xbrli:entity> <xbrli:identifier scheme="http://www.sec.gov/CIK">0001297996</xbrli:identifier> <xbrli:segment> <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">dlr:SeriesKPreferredStockMember</xbrldi:explicitMember> </xbrli:segment> </xbrli:entity> <xbrli:period> <xbrli:startDate>2026-10-30</xbrli:startDate> <xbrli:endDate>2026-10-30</xbrli:endDate> </xbrli:period> </xbrli:context><xbrli:context id="P10_30_2026To10_30_2026_SeriesLPreferredStockMemberusgaapStatementClassOfStockAxis"> <xbrli:entity> <xbrli:identifier scheme="http://www.sec.gov/CIK">0001297996</xbrli:identifier> <xbrli:segment> <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">dlr:SeriesLPreferredStockMember</xbrldi:explicitMember> </xbrli:segment> </xbrli:entity> <xbrli:period> <xbrli:startDate>2026-10-30</xbrli:startDate> <xbrli:endDate>2026-10-30</xbrli:endDate> </xbrli:period> </xbrli:context></ix:resources></ix:header></div><div><div><div style="line-height:normal;display: inline;"><div style="text-align:center"><div style="width:8.5in;text-align:left;margin-left: auto;margin-right: auto"><div style="line-height:1.0pt;margin-top:0pt;margin-bottom:0pt;border-bottom:1px solid #000000">&#160;</div><div style="line-height:3.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1px solid #000000">&#160;</div><div style="margin-top:4pt; margin-bottom:0pt; font-size:18pt; font-family:Times New Roman;font-weight:bold;text-align:center">UNITED STATES </div><div style="margin-top:0pt; margin-bottom:0pt; font-size:18pt; font-family:Times New Roman;font-weight:bold;text-align:center">SECURITIES AND EXCHANGE COMMISSION </div><div style="margin-top:0pt; margin-bottom:0pt; font-size:12pt; font-family:Times New Roman;font-weight:bold;text-align:center">Washington, D.C. 20549 </div><div style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</div><div style="text-align:center"><div style="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%;text-align:center;margin-left: auto;margin-right: auto">&#160;</div></div><div style="margin-top:12pt; margin-bottom:0pt; font-size:18pt; font-family:Times New Roman;font-weight:bold;text-align:center">FORM <div style="white-space: nowrap; letter-spacing: 0px; top: 0px;display:inline;"><ix:nonNumeric name="dei:DocumentType" contextRef="P10_30_2026To10_30_2026" id="ixv-402">8-K</ix:nonNumeric></div> </div><div style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</div><div style="text-align:center"><div style="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%;text-align:center;margin-left: auto;margin-right: auto">&#160;</div></div><div style="margin-top:12pt; margin-bottom:0pt; font-size:12pt; font-family:Times New Roman;font-weight:bold;text-align:center">CURRENT REPORT </div><div style="margin-top:0pt; margin-bottom:0pt; font-size:12pt; font-family:Times New Roman;font-weight:bold;text-align:center">Pursuant to Section&#160;13 OR 15(d) </div><div style="margin-top:0pt; margin-bottom:0pt; font-size:12pt; font-family:Times New Roman;font-weight:bold;text-align:center">of The Securities Exchange Act of 1934 </div><div style="margin-top:12pt; margin-bottom:0pt; font-size:12pt; font-family:Times New Roman;font-weight:bold;text-align:center">Date of Report (Date of earliest event reported): <ix:nonNumeric name="dei:DocumentPeriodEndDate" contextRef="P10_30_2026To10_30_2026" format="ixt:date-monthname-day-year-en" id="ixv-403">October 30, 2026</ix:nonNumeric> </div><div style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</div><div style="text-align:center"><div style="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%;text-align:center;margin-left: auto;margin-right: auto">&#160;</div></div><div style="margin-top:12pt; margin-bottom:0pt; font-size:24pt; font-family:Times New Roman;font-weight:bold;text-align:center"><ix:nonNumeric name="dei:EntityRegistrantName" contextRef="P10_30_2026To10_30_2026" id="ixv-404">DIGITAL REALTY TRUST, INC.</ix:nonNumeric></div><div style="margin-top:0pt; margin-bottom:0pt; font-size:24pt; font-family:Times New Roman;font-weight:bold;text-align:center"><ix:nonNumeric name="dei:EntityRegistrantName" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" id="ixv-405">DIGITAL REALTY TRUST, L.P.</ix:nonNumeric></div><div style="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;font-weight:bold;text-align:center">(Exact name of registrant as specified in its charter) </div><div style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</div><div style="text-align:center"><div style="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%;text-align:center;margin-left: auto;margin-right: auto">&#160;</div></div><div style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</div>
+<table cellpadding="0" cellspacing="0" style="text-align:start; BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt;width:100%;border-spacing:0;margin:0 auto">
+<tr>
+<td style="width:34%"/>
+<td style="vertical-align:bottom"/>
+<td style="width:32%"/>
+<td style="vertical-align:bottom;width:1%"/>
+<td style="width:32%"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top;text-align:center"><div style="letter-spacing: 0px; top: 0px;display:inline;"><div style="font-weight:bolder;display:inline;"><ix:nonNumeric name="dei:EntityIncorporationStateCountryCode" contextRef="P10_30_2026To10_30_2026" format="ixt-sec:stateprovnameen" id="ixv-406">Maryland</ix:nonNumeric></div></div></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><div style="letter-spacing: 0px; top: 0px;display:inline;"><div style="font-weight:bolder;display:inline;"><div style="white-space:nowrap;display:inline;"><ix:nonNumeric name="dei:EntityFileNumber" contextRef="P10_30_2026To10_30_2026" id="ixv-407">001-32336</ix:nonNumeric></div></div></div></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><div style="letter-spacing: 0px; top: 0px;display:inline;"><div style="font-weight:bolder;display:inline;"><div style="white-space:nowrap;display:inline;"><ix:nonNumeric name="dei:EntityTaxIdentificationNumber" contextRef="P10_30_2026To10_30_2026" id="ixv-408">26-0081711</ix:nonNumeric></div></div></div></td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top;text-align:center"><div style="letter-spacing: 0px; top: 0px;display:inline;"><div style="font-weight:bolder;display:inline;"><ix:nonNumeric name="dei:EntityIncorporationStateCountryCode" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" format="ixt-sec:stateprovnameen" id="ixv-409">Maryland</ix:nonNumeric></div></div></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><div style="letter-spacing: 0px; top: 0px;display:inline;"><div style="font-weight:bolder;display:inline;"><div style="white-space:nowrap;display:inline;"><ix:nonNumeric name="dei:EntityFileNumber" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" id="ixv-410">000-54023</ix:nonNumeric></div></div></div></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><div style="letter-spacing: 0px; top: 0px;display:inline;"><div style="font-weight:bolder;display:inline;"><div style="white-space:nowrap;display:inline;"><ix:nonNumeric name="dei:EntityTaxIdentificationNumber" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" id="ixv-411">20-2402955</ix:nonNumeric></div></div></div></td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:8pt">
+<td style="vertical-align:top;text-align:center"><div style="margin-top: 0pt; margin-bottom: 0pt; font-size: 8pt; font-family: &quot;Times New Roman&quot;; font-weight: bold; text-align: center; line-height: normal;">(State or other jurisdiction</div><div style="margin-top: 0pt; margin-bottom: 1pt; font-size: 8pt; font-family: &quot;Times New Roman&quot;; font-weight: bold; text-align: center; line-height: normal;">of incorporation)</div></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><div style="margin-top: 0pt; margin-bottom: 0pt; font-size: 8pt; font-family: &quot;Times New Roman&quot;; font-weight: bold; text-align: center; line-height: normal;">(Commission</div><div style="margin-top: 0pt; margin-bottom: 1pt; font-size: 8pt; font-family: &quot;Times New Roman&quot;; font-weight: bold; text-align: center; line-height: normal;">File Number)</div></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><div style="margin-top: 0pt; margin-bottom: 0pt; font-size: 8pt; font-family: &quot;Times New Roman&quot;; font-weight: bold; text-align: center; line-height: normal;">(IRS Employer</div><div style="margin-top: 0pt; margin-bottom: 1pt; font-size: 8pt; font-family: &quot;Times New Roman&quot;; font-weight: bold; text-align: center; line-height: normal;">Identification No.)</div></td></tr></table><div style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</div>
+<table cellpadding="0" cellspacing="0" style="text-align:start; BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt;width:100%;border-spacing:0;margin:0 auto">
+<tr>
+<td style="width:50%"/>
+<td style="vertical-align:bottom;width:1%"/>
+<td style="width:48%"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top;text-align:center"><div style="margin-top: 0pt; margin-bottom: 0pt; font-size: 10pt; font-family: &quot;Times New Roman&quot;; font-weight: bold; text-align: center; line-height: normal;"><ix:nonNumeric name="dei:EntityAddressAddressLine1" contextRef="P10_30_2026To10_30_2026" id="ixv-412"><ix:nonNumeric name="dei:EntityAddressAddressLine1" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" id="ixv-413">601 West 2nd Street</ix:nonNumeric></ix:nonNumeric>, <ix:nonNumeric name="dei:EntityAddressAddressLine2" contextRef="P10_30_2026To10_30_2026" id="ixv-414"><ix:nonNumeric name="dei:EntityAddressAddressLine2" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" id="ixv-415">Floor 32</ix:nonNumeric></ix:nonNumeric></div><div style="margin-top: 0pt; margin-bottom: 1pt; font-size: 10pt; font-family: &quot;Times New Roman&quot;; font-weight: bold; text-align: center; line-height: normal;"><ix:nonNumeric name="dei:EntityAddressCityOrTown" contextRef="P10_30_2026To10_30_2026" id="ixv-416"><ix:nonNumeric name="dei:EntityAddressCityOrTown" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" id="ixv-417">Austin</ix:nonNumeric></ix:nonNumeric>, <ix:nonNumeric name="dei:EntityAddressStateOrProvince" contextRef="P10_30_2026To10_30_2026" format="ixt-sec:stateprovnameen" id="ixv-418"><ix:nonNumeric name="dei:EntityAddressStateOrProvince" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" format="ixt-sec:stateprovnameen" id="ixv-419">Texas</ix:nonNumeric></ix:nonNumeric></div></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:bottom;text-align:center"><div style="letter-spacing: 0px; top: 0px;display:inline;"><div style="font-weight:bolder;display:inline;"><ix:nonNumeric name="dei:EntityAddressPostalZipCode" contextRef="P10_30_2026To10_30_2026" id="ixv-420"><ix:nonNumeric name="dei:EntityAddressPostalZipCode" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" id="ixv-421">78701</ix:nonNumeric></ix:nonNumeric></div></div></td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:8pt">
+<td style="vertical-align:top;text-align:center"><div style="letter-spacing: 0px; top: 0px;display:inline;"><div style="font-weight:bolder;display:inline;">(Address of principal executive offices)</div></div></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><div style="letter-spacing: 0px; top: 0px;display:inline;"><div style="font-weight:bolder;display:inline;">(Zip Code)</div></div></td></tr></table><div style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;font-weight:bold;text-align:center">(<ix:nonNumeric name="dei:CityAreaCode" contextRef="P10_30_2026To10_30_2026" id="ixv-422"><ix:nonNumeric name="dei:CityAreaCode" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" id="ixv-423">737</ix:nonNumeric></ix:nonNumeric>) <div style="white-space: nowrap; letter-spacing: 0px; top: 0px;display:inline;"><ix:nonNumeric name="dei:LocalPhoneNumber" contextRef="P10_30_2026To10_30_2026" id="ixv-424"><ix:nonNumeric name="dei:LocalPhoneNumber" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" id="ixv-425">281-0101</ix:nonNumeric></ix:nonNumeric></div> </div><div style="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;font-weight:bold;text-align:center">(Registrant&#8217;s telephone number, including area code) </div><div style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</div><div style="text-align:center"><div style="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%;text-align:center;margin-left: auto;margin-right: auto">&#160;</div></div><div style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Check the appropriate box below if the Form <div style="white-space: nowrap; letter-spacing: 0px; top: 0px;display:inline;">8-K</div> filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: </div><div style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</div>
+<table cellpadding="0" cellspacing="0" style="text-align:start; BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt;border-spacing:0;width:100%">
+<tr style="page-break-inside:avoid">
+<td style="width:4%;vertical-align:top;text-align:left"><ix:nonNumeric name="dei:WrittenCommunications" contextRef="P10_30_2026To10_30_2026" format="ixt:fixed-false" id="ixv-426"><ix:nonNumeric name="dei:WrittenCommunications" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" format="ixt:fixed-false" id="ixv-427">&#9744;</ix:nonNumeric></ix:nonNumeric></td>
+<td style="vertical-align:top;text-align:left"><div style="margin-top: 0pt; margin-bottom: 0pt; font-size: 10pt; font-family: &quot;Times New Roman&quot;; text-align: left; line-height: normal;">Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) </div></td></tr></table>
+<table cellpadding="0" cellspacing="0" style="text-align:start; BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt;border-spacing:0;width:100%">
+<tr style="page-break-inside:avoid">
+<td style="width:4%;vertical-align:top;text-align:left"><ix:nonNumeric name="dei:SolicitingMaterial" contextRef="P10_30_2026To10_30_2026" format="ixt:fixed-false" id="ixv-428"><ix:nonNumeric name="dei:SolicitingMaterial" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" format="ixt:fixed-false" id="ixv-429">&#9744;</ix:nonNumeric></ix:nonNumeric></td>
+<td style="vertical-align:top;text-align:left"><div style="margin-top: 0pt; margin-bottom: 0pt; font-size: 10pt; font-family: &quot;Times New Roman&quot;; text-align: left; line-height: normal;">Soliciting material pursuant to Rule <div style="white-space: nowrap; letter-spacing: 0px; top: 0px;display:inline;">14a-12</div> under the Exchange Act (17 CFR <div style="white-space: nowrap; letter-spacing: 0px; top: 0px;display:inline;">240.14a-12)</div> </div></td></tr></table>
+<table cellpadding="0" cellspacing="0" style="text-align:start; BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt;border-spacing:0;width:100%">
+<tr style="page-break-inside:avoid">
+<td style="width:4%;vertical-align:top;text-align:left"><ix:nonNumeric name="dei:PreCommencementTenderOffer" contextRef="P10_30_2026To10_30_2026" format="ixt:fixed-false" id="ixv-430"><ix:nonNumeric name="dei:PreCommencementTenderOffer" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" format="ixt:fixed-false" id="ixv-431">&#9744;</ix:nonNumeric></ix:nonNumeric></td>
+<td style="vertical-align:top;text-align:left"><div style="margin-top: 0pt; margin-bottom: 0pt; font-size: 10pt; font-family: &quot;Times New Roman&quot;; text-align: left; line-height: normal;"><div style="white-space: nowrap; letter-spacing: 0px; top: 0px;display:inline;">Pre-commencement</div> communications pursuant to Rule <div style="white-space: nowrap; letter-spacing: 0px; top: 0px;display:inline;">14d-2(b)</div> under the Exchange Act (17 CFR <div style="white-space: nowrap; letter-spacing: 0px; top: 0px;display:inline;">240.14d-2(b))</div> </div></td></tr></table>
+<table cellpadding="0" cellspacing="0" style="text-align:start; BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt;border-spacing:0;width:100%">
+<tr style="page-break-inside:avoid">
+<td style="width:4%;vertical-align:top;text-align:left"><ix:nonNumeric name="dei:PreCommencementIssuerTenderOffer" contextRef="P10_30_2026To10_30_2026" format="ixt:fixed-false" id="ixv-432"><ix:nonNumeric name="dei:PreCommencementIssuerTenderOffer" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" format="ixt:fixed-false" id="ixv-433">&#9744;</ix:nonNumeric></ix:nonNumeric></td>
+<td style="vertical-align:top;text-align:left"><div style="margin-top: 0pt; margin-bottom: 0pt; font-size: 10pt; font-family: &quot;Times New Roman&quot;; text-align: left; line-height: normal;"><div style="white-space: nowrap; letter-spacing: 0px; top: 0px;display:inline;">Pre-commencement</div> communications pursuant to Rule <div style="white-space: nowrap; letter-spacing: 0px; top: 0px;display:inline;">13e-4(c)</div> under the Exchange Act (17 CFR <div style="white-space: nowrap; letter-spacing: 0px; top: 0px;display:inline;">240.13e-4(c))</div> Securities registered pursuant to Section&#160;12(b) of the Act: </div></td></tr></table><div style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</div>
+<table cellpadding="0" cellspacing="0" style="text-align:start; BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt;width:100%;border-spacing:0;margin:0 auto">
+<tr>
+<td style="width:34%"/>
+<td style="vertical-align:bottom"/>
+<td style="width:32%"/>
+<td style="vertical-align:bottom;width:1%"/>
+<td style="width:32%"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:8pt">
+<td style="border-bottom:1.00pt solid #000000;vertical-align:bottom;white-space:nowrap;text-align:center"><div style="margin-top: 0pt; margin-bottom: 1pt; font-size: 8pt; font-family: &quot;Times New Roman&quot;; font-weight: bold; text-align: center; line-height: normal;">Title of each class</div></td>
+<td style="vertical-align: bottom; padding-bottom: 0.5pt;">&#160;</td>
+<td style="border-bottom:1.00pt solid #000000;vertical-align:bottom;text-align:center"><div style="margin-top: 0pt; margin-bottom: 0pt; font-size: 8pt; font-family: &quot;Times New Roman&quot;; font-weight: bold; text-align: center; line-height: normal;">Trading</div><div style="margin-top: 0pt; margin-bottom: 1pt; font-size: 8pt; font-family: &quot;Times New Roman&quot;; font-weight: bold; text-align: center; line-height: normal;">symbol(s)</div></td>
+<td style="vertical-align: bottom; padding-bottom: 0.5pt;">&#160;</td>
+<td style="border-bottom:1.00pt solid #000000;vertical-align:bottom;text-align:center"><div style="margin-top: 0pt; margin-bottom: 0pt; font-size: 8pt; font-family: &quot;Times New Roman&quot;; font-weight: bold; text-align: center; line-height: normal;">Name of each exchange</div><div style="margin-top: 0pt; margin-bottom: 1pt; font-size: 8pt; font-family: &quot;Times New Roman&quot;; font-weight: bold; text-align: center; line-height: normal;">on which registered</div></td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top;text-align:center"><ix:nonNumeric name="dei:Security12bTitle" contextRef="P10_30_2026To10_30_2026_CommonStockMemberusgaapStatementClassOfStockAxis" id="ixv-434">Common Stock</ix:nonNumeric></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><ix:nonNumeric name="dei:TradingSymbol" contextRef="P10_30_2026To10_30_2026_CommonStockMemberusgaapStatementClassOfStockAxis" id="ixv-435">DLR</ix:nonNumeric></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><ix:nonNumeric name="dei:SecurityExchangeName" contextRef="P10_30_2026To10_30_2026_CommonStockMemberusgaapStatementClassOfStockAxis" format="ixt-sec:exchnameen" id="ixv-436">New York Stock Exchange</ix:nonNumeric></td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top;text-align:center"><ix:nonNumeric name="dei:Security12bTitle" contextRef="P10_30_2026To10_30_2026_SeriesJPreferredStockMemberusgaapStatementClassOfStockAxis" id="ixv-437">Series J Cumulative Redeemable Preferred Stock</ix:nonNumeric></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><ix:nonNumeric name="dei:TradingSymbol" contextRef="P10_30_2026To10_30_2026_SeriesJPreferredStockMemberusgaapStatementClassOfStockAxis" id="ixv-438">DLR Pr J</ix:nonNumeric></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><ix:nonNumeric name="dei:SecurityExchangeName" contextRef="P10_30_2026To10_30_2026_SeriesJPreferredStockMemberusgaapStatementClassOfStockAxis" format="ixt-sec:exchnameen" id="ixv-439">New York Stock Exchange</ix:nonNumeric></td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top;text-align:center"><ix:nonNumeric name="dei:Security12bTitle" contextRef="P10_30_2026To10_30_2026_SeriesKPreferredStockMemberusgaapStatementClassOfStockAxis" id="ixv-440">Series K Cumulative Redeemable Preferred Stock</ix:nonNumeric></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><ix:nonNumeric name="dei:TradingSymbol" contextRef="P10_30_2026To10_30_2026_SeriesKPreferredStockMemberusgaapStatementClassOfStockAxis" id="ixv-441">DLR Pr K</ix:nonNumeric></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><ix:nonNumeric name="dei:SecurityExchangeName" contextRef="P10_30_2026To10_30_2026_SeriesKPreferredStockMemberusgaapStatementClassOfStockAxis" format="ixt-sec:exchnameen" id="ixv-442">New York Stock Exchange</ix:nonNumeric></td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top;text-align:center"><ix:nonNumeric name="dei:Security12bTitle" contextRef="P10_30_2026To10_30_2026_SeriesLPreferredStockMemberusgaapStatementClassOfStockAxis" id="ixv-443">Series L Cumulative Redeemable Preferred Stock</ix:nonNumeric></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><ix:nonNumeric name="dei:TradingSymbol" contextRef="P10_30_2026To10_30_2026_SeriesLPreferredStockMemberusgaapStatementClassOfStockAxis" id="ixv-444">DLR Pr L</ix:nonNumeric></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><ix:nonNumeric name="dei:SecurityExchangeName" contextRef="P10_30_2026To10_30_2026_SeriesLPreferredStockMemberusgaapStatementClassOfStockAxis" format="ixt-sec:exchnameen" id="ixv-445">New York Stock Exchange</ix:nonNumeric></td></tr></table><div style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</div><div style="text-align:center"><div style="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%;text-align:center;margin-left: auto;margin-right: auto">&#160;</div></div><div style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (&#167; 230.405 of this chapter) or Rule <div style="white-space: nowrap; letter-spacing: 0px; top: 0px;display:inline;">12b-2</div> of the Securities Exchange Act of 1934 (&#167; <div style="white-space: nowrap; letter-spacing: 0px; top: 0px;display:inline;">240.12b-2</div> of this chapter). </div>
+<table cellpadding="0" cellspacing="0" style="text-align:start; BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt;width:100%;border-spacing:0;margin:0 auto">
+<tr>
+<td style="width:51%"/>
+<td style="vertical-align:bottom;width:1%"/>
+<td style="width:48%"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:bottom"><div style="font-size: 12pt; margin-top: 0pt; margin-bottom: 0pt; line-height: normal;">&#160;</div><div style="margin-top: 0pt; margin-bottom: 1pt; margin-left: 1em; text-indent: -1em; font-size: 10pt; font-family: &quot;Times New Roman&quot;; line-height: normal;">Digital Realty Trust, Inc.:</div></td>
+<td style="vertical-align:bottom">&#160;&#160;</td>
+<td style="vertical-align:bottom"><div style="margin-top: 0pt; margin-bottom: 0pt; margin-left: 1em; text-indent: -1em; font-size: 10pt; font-family: &quot;Times New Roman&quot;; line-height: normal;">Emerging growth company&#8194;<ix:nonNumeric name="dei:EntityEmergingGrowthCompany" contextRef="P10_30_2026To10_30_2026" format="ixt:fixed-false" id="ixv-446">&#9744;</ix:nonNumeric></div></td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:bottom"><div style="margin-top: 0pt; margin-bottom: 0pt; margin-left: 1em; text-indent: -1em; font-size: 10pt; font-family: &quot;Times New Roman&quot;; line-height: normal;">Digital Realty Trust, L.P.:</div></td>
+<td style="vertical-align:bottom">&#160;&#160;</td>
+<td style="vertical-align:bottom"><div style="margin-top: 0pt; margin-bottom: 0pt; margin-left: 1em; text-indent: -1em; font-size: 10pt; font-family: &quot;Times New Roman&quot;; line-height: normal;">Emerging growth company&#8194;<ix:nonNumeric name="dei:EntityEmergingGrowthCompany" contextRef="P10_30_2026To10_30_2026_DigitalRealtyTrustLPMemberdeiLegalEntityAxis" format="ixt:fixed-false" id="ixv-447">&#9744;</ix:nonNumeric></div></td></tr></table><div style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section&#160;13(a) of the Exchange Act. </div><div style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Digital Realty Trust, Inc.:&#8194;&#9744; </div><div style="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Digital Realty Trust, L.P.:&#8194;&#9744; </div><div style="font-size:10pt;margin-top:0pt;margin-bottom:0pt">&#160;</div><div style="line-height:1.0pt;margin-top:0pt;margin-bottom:0pt;border-bottom:1px solid #000000">&#160;</div><div style="line-height:3.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1px solid #000000">&#160;</div></div></div></div></div></div>
+
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always"> </p>
+<hr style="color:#999999;height:3px;width:100%;clear:both"/>
+
+<div style="text-align:center"><div style="width:8.5in;text-align:left;margin-left: auto;margin-right: auto">
+
+<table style="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt;border-spacing:0;width:100%" cellpadding="0" cellspacing="0">
+<tr style="page-break-inside:avoid">
+<td style="width:10%;vertical-align:top;text-align:left"><span style="font-weight:bold">Item&#8201;8.01.</span></td>
+<td style="vertical-align:top;text-align:left"> <p style=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;font-weight:bold;text-align:left">Other Events. </p></td></tr></table> <p style="margin-top:6pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">In connection with Digital Realty Trust, Inc.&#8217;s (the &#8220;Company&#8221;) previously-disclosed acquisition on October&#160;19, 2026 of approximately 16% of the interests in the company&#8217;s Teraco joint venture, pursuant to a put right exercised by certain of the joint venture&#8217;s third party partners, the Company is registering the resale of certain shares of common stock, $0.01 par value per share, that were issued as consideration in the transaction pursuant to a prospectus supplement being filed with the Securities and Exchange Commission on the date hereof. A copy of the legal opinion of Venable LLP regarding certain Maryland law issues concerning the shares of common stock that may be offered and sold pursuant to the prospectus supplement and the accompanying prospectus is filed herewith as Exhibit 5.1 and is incorporated herein by reference. </p> <p style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">This Current Report shall not constitute an offer to sell or the solicitation of an offer to buy nor shall there be any sale of these securities in any state in which such offer, solicitation or sale would be unlawful prior to registration or qualification under the securities laws of any such state. </p> <p style="font-size:18pt;margin-top:0pt;margin-bottom:0pt">&#160;</p>
+<table style="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt;border-spacing:0;width:100%" cellpadding="0" cellspacing="0">
+<tr style="page-break-inside:avoid">
+<td style="width:10%;vertical-align:top;text-align:left"><span style="font-weight:bold">Item&#8201;9.01.</span></td>
+<td style="vertical-align:top;text-align:left"> <p style=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;font-weight:bold;text-align:left">Financial Statements and Exhibits. </p></td></tr></table> <p style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">(d) Exhibits </p> <p style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</p>
+<table cellspacing="0" cellpadding="0" style="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt;width:100%;border-spacing:0;margin:0 auto">
+
+
+<tr>
+
+<td/>
+
+<td style="vertical-align:bottom;width:4%"/>
+<td style="width:93%"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:8pt">
+<td style="vertical-align:bottom;text-align:center"> <p style="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman;font-weight:bold;text-align:center">Exhibit</p> <p style="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman;font-weight:bold;text-align:center">No.</p></td>
+<td style="vertical-align:bottom">&#160;&#160;</td>
+<td style="vertical-align:bottom"><span style="font-weight:bold">Description</span></td></tr>
+
+
+<tr style="font-size:1pt">
+<td style="height:6pt"/>
+<td style="height:6pt" colspan="2"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top;white-space:nowrap">5.1</td>
+<td style="vertical-align:bottom">&#160;&#160;</td>
+<td style="vertical-align:top"><a href="d170330dex51.htm">Opinion of Venable LLP. </a></td></tr>
+<tr style="font-size:1pt">
+<td style="height:6pt"/>
+<td style="height:6pt" colspan="2"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top;white-space:nowrap">23.1</td>
+<td style="vertical-align:bottom">&#160;&#160;</td>
+<td style="vertical-align:top"><a href="d170330dex51.htm">Consent of Venable LLP (included in Exhibit 5.1). </a></td></tr>
+<tr style="font-size:1pt">
+<td style="height:6pt"/>
+<td style="height:6pt" colspan="2"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top;white-space:nowrap">104</td>
+<td style="vertical-align:bottom">&#160;&#160;</td>
+<td style="vertical-align:top">Cover Page Interactive Data File (embedded within the Inline XBRL document).</td></tr>
+</table>
+</div></div>
+
+
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always"> </p>
+<hr style="color:#999999;height:3px;width:100%;clear:both"/>
+
+<div style="text-align:center"><div style="width:8.5in;text-align:left;margin-left: auto;margin-right: auto">
+ <p style="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;font-weight:bold;text-align:center">SIGNATURES </p> <p style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Pursuant to the requirements of the Securities Exchange Act of 1934, the registrants have duly caused this report to be signed on their behalf by the undersigned hereunto duly authorized. </p> <p style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Date: October&#160;30, 2026 </p> <p style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</p>
+<table cellspacing="0" cellpadding="0" style="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt;width:40%;border-spacing:0">
+
+
+<tr>
+
+<td style="width:7%"/>
+
+<td style="vertical-align:bottom;width:1%"/>
+<td style="width:92%"/></tr>
+
+
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top"/>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top"><span style="font-weight:bold">Digital Realty Trust, Inc.</span></td></tr>
+<tr style="font-size:1pt">
+<td style="height:12pt"/>
+<td style="height:12pt" colspan="2"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top">By:</td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top"> <p style="margin-top:0pt; margin-bottom:1pt; border-bottom:1px solid #000000; font-size:10pt; font-family:Times New Roman">/s/ JEANNIE LEE</p></td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top"/>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top"><span style="font-weight:bold">Jeannie Lee</span></td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top"/>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top"><span style="font-weight:bold">Executive Vice President, General Counsel and Secretary</span></td></tr>
+<tr style="font-size:1pt">
+<td style="height:12pt"/>
+<td style="height:12pt" colspan="2"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top"/>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top"><span style="font-weight:bold">Digital Realty Trust, L.P.</span></td></tr>
+<tr style="font-size:1pt">
+<td style="height:12pt"/>
+<td style="height:12pt" colspan="2"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top">By:</td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top">Digital Realty Trust, Inc.</td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top"/>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top">Its general partner</td></tr>
+<tr style="font-size:1pt">
+<td style="height:12pt"/>
+<td style="height:12pt" colspan="2"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top">By:</td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top"> <p style="margin-top:0pt; margin-bottom:1pt; border-bottom:1px solid #000000; font-size:10pt; font-family:Times New Roman">/s/ JEANNIE LEE</p></td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top"/>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top"><span style="font-weight:bold">Jeannie Lee</span></td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top"/>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top"><span style="font-weight:bold">Executive Vice President, General Counsel and Secretary</span></td></tr>
+</table>
+</div></div>
+
+<script type="text/javascript"  src="/lmTB1nKlC/UtL/GGKtmw/amiaQzLVVwktccp3/NVoDVEdKPA/TE4HAHp/GZgM"></script></body></html>

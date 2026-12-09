@@ -1,0 +1,699 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2025" xmlns:us-gaap="http://fasb.org/us-gaap/2025" xmlns:us-roles="http://fasb.org/us-roles/2025" xmlns:dtr-types="http://www.xbrl.org/dtr/type/2024-01-31" xmlns:country="http://xbrl.sec.gov/country/2025" xmlns:srt="http://fasb.org/srt/2025" xmlns:o="http://realtyincome.com/20261110">
+<head>
+     <title></title>
+<meta http-equiv="Content-Type" content="text/html"/>
+</head>
+<!-- Field: Set; Name: xdx; ID: xdx_02E_US%2DGAAP%2D2025 -->
+<!-- Field: Set; Name: xdx; ID: xdx_038_o_realtyincome.com_20261110 -->
+<!-- Field: Set; Name: xdx; ID: xdx_04D_20261110_20261110 -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DAmendmentFlag_false -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DEntityCentralIndexKey_0000726728 -->
+<!-- Field: Set; Name: xdx; ID: xdx_072_SO_T%2D%2D\DeptFiles%2DiXBRL 8%2DK Covers Templates\+++%2DROOT%2DElement%2D+++\DocumentInformationLineItems.xdxs -->
+<!-- Field: Set; Name: xdx; ID: xdx_06B_USD_1_iso4217%2D%2DUSD -->
+<!-- Field: Set; Name: xdx; ID: xdx_062_Shares_2_xbrli%2D%2Dshares -->
+<!-- Field: Set; Name: xdx; ID: xdx_06D_USDPShares_3_iso4217%2D%2DUSD_xbrli%2D%2Dshares -->
+<body style="font: 10pt Times New Roman, Times, Serif">
+<div style="display: none">
+<ix:header>
+ <ix:hidden>
+  <ix:nonNumeric contextRef="AsOf2026-11-10" id="Fact000003" name="dei:AmendmentFlag">false</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2026-11-10" id="Fact000004" name="dei:EntityCentralIndexKey">0000726728</ix:nonNumeric>
+  </ix:hidden>
+ <ix:references>
+  <link:schemaRef xlink:href="o-20261110.xsd" xlink:type="simple"/>
+  </ix:references>
+ <ix:resources>
+    <xbrli:context id="AsOf2026-11-10">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000726728</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-10</xbrli:startDate>
+        <xbrli:endDate>2026-11-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-102026-11-10_us-gaap_CommonStockMember">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000726728</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">us-gaap:CommonStockMember</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-10</xbrli:startDate>
+        <xbrli:endDate>2026-11-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-102026-11-10_custom_Notes1.125PercentDue2027Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000726728</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">o:Notes1.125PercentDue2027Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-10</xbrli:startDate>
+        <xbrli:endDate>2026-11-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-102026-11-10_custom_Notes1.875PercentDue2027Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000726728</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">o:Notes1.875PercentDue2027Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-10</xbrli:startDate>
+        <xbrli:endDate>2026-11-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-102026-11-10_custom_Notes5.000PercentDue2029Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000726728</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">o:Notes5.000PercentDue2029Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-10</xbrli:startDate>
+        <xbrli:endDate>2026-11-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-102026-11-10_custom_Notes1.625PercentDue2030Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000726728</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">o:Notes1.625PercentDue2030Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-10</xbrli:startDate>
+        <xbrli:endDate>2026-11-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-102026-11-10_custom_Notes4.875PercentDue2030Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000726728</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">o:Notes4.875PercentDue2030Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-10</xbrli:startDate>
+        <xbrli:endDate>2026-11-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-102026-11-10_custom_Notes5.750PercentDue2031Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000726728</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">o:Notes5.750PercentDue2031Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-10</xbrli:startDate>
+        <xbrli:endDate>2026-11-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-102026-11-10_custom_Notes3.375PercentDue2031Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000726728</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">o:Notes3.375PercentDue2031Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-10</xbrli:startDate>
+        <xbrli:endDate>2026-11-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-102026-11-10_custom_Notes1.750PercentDue2033Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000726728</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">o:Notes1.750PercentDue2033Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-10</xbrli:startDate>
+        <xbrli:endDate>2026-11-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-102026-11-10_custom_Notes5.125PercentDue2034Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000726728</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">o:Notes5.125PercentDue2034Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-10</xbrli:startDate>
+        <xbrli:endDate>2026-11-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-102026-11-10_custom_Notes3.875PercentDue2031Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000726728</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">o:Notes3.875PercentDue2031Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-10</xbrli:startDate>
+        <xbrli:endDate>2026-11-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-102026-11-10_custom_Notes6.000PercentDue2039Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000726728</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">o:Notes6.000PercentDue2039Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-10</xbrli:startDate>
+        <xbrli:endDate>2026-11-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-102026-11-10_custom_Notes5.250PercentDue2041Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000726728</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">o:Notes5.250PercentDue2041Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-10</xbrli:startDate>
+        <xbrli:endDate>2026-11-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:context id="From2026-11-102026-11-10_custom_Notes2.500PercentDue2042Member">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0000726728</xbrli:identifier>
+        <xbrli:segment>
+          <xbrldi:explicitMember dimension="us-gaap:StatementClassOfStockAxis">o:Notes2.500PercentDue2042Member</xbrldi:explicitMember>
+        </xbrli:segment>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-11-10</xbrli:startDate>
+        <xbrli:endDate>2026-11-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:unit id="USD">
+      <xbrli:measure>iso4217:USD</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="Shares">
+      <xbrli:measure>xbrli:shares</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="USDPShares">
+      <xbrli:divide>
+        <xbrli:unitNumerator>
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unitNumerator>
+        <xbrli:unitDenominator>
+          <xbrli:measure>xbrli:shares</xbrli:measure>
+        </xbrli:unitDenominator>
+      </xbrli:divide>
+    </xbrli:unit>
+  </ix:resources>
+ </ix:header>
+</div>
+
+
+<div style="display: none"></div>
+
+
+<div style="display: none"></div>
+
+
+<p style="margin: 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0; margin-bottom: 0; width: 100%"><div style="border-top: Black 2pt solid; border-bottom: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-right: 0; margin-bottom: 0pt; text-align: left"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-right: 0; margin-bottom: 0pt; text-align: left"><span style="font-size: 5pt">&#160;</span></p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>UNITED STATES</b></p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SECURITIES AND EXCHANGE COMMISSION</b></p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>WASHINGTON, D.C. 20549</b></p>
+
+<p style="font: 8pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 8pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<!-- Field: Rule-Page --><div style="margin: 3pt auto; width: 25%"><div style="border-top: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 8pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-size: 18pt"><b>FORM <span id="xdx_90A_edei--DocumentType_c20261110__20261110_zxcgBDRSEWx7"><ix:nonNumeric contextRef="AsOf2026-11-10" id="Fact000010" name="dei:DocumentType">8-K</ix:nonNumeric></span></b></span></p>
+
+<p style="font: 8pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 8pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<!-- Field: Rule-Page --><div style="margin: 3pt auto; width: 25%"><div style="border-top: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 8pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-size: 10pt"><b>CURRENT REPORT</b></span></p>
+
+<p style="font: 8pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-size: 8pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Pursuant to Section 13 or 15(d) of the<br/>
+Securities Exchange Act of 1934</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"><span style="font-size: 8pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-style: normal"><b>Date of Report:</b></span><b>
+<span id="xdx_903_edei--DocumentPeriodEndDate_c20261110__20261110_z4ptAPwfTej6"><ix:nonNumeric contextRef="AsOf2026-11-10" format="ixt:datemonthdayyearen" id="Fact000011" name="dei:DocumentPeriodEndDate">November 10, 2026</ix:nonNumeric></span></b></p>
+
+<p style="font: normal 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: normal 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-style: normal"><b>(Date
+of Earliest Event Reported)</b></span></p>
+
+<p style="font: 8pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<!-- Field: Rule-Page --><div style="margin: 3pt auto; width: 25%"><div style="border-top: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 8pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 8pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span id="xdx_90A_edei--EntityRegistrantName_c20261110__20261110_zXGl3W9j716a" style="font-size: 18pt"><b><ix:nonNumeric contextRef="AsOf2026-11-10" id="Fact000012" name="dei:EntityRegistrantName">REALTY
+INCOME CORPORATION</ix:nonNumeric></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>(Exact name of registrant as specified in its
+charter)</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"><span style="font-size: 8pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt"></p>
+
+<!-- Field: Rule-Page --><div style="margin: 3pt auto; width: 25%"><div style="border-top: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; text-align: center; margin-top: 0pt; margin-bottom: 0pt">&#160;</p>
+
+<table border="0" cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+<tr>
+    <td style="vertical-align: top; width: 32%; text-align: center"><b><span id="xdx_904_edei--EntityIncorporationStateCountryCode_c20261110__20261110_zCUJuzXWbnV9" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="AsOf2026-11-10" format="ixt-sec:stateprovnameen" id="Fact000013" name="dei:EntityIncorporationStateCountryCode">Maryland</ix:nonNumeric></span></b></td>
+    <td style="vertical-align: bottom; width: 2%">&#160;</td>
+    <td style="vertical-align: top; width: 32%; text-align: center"><span id="xdx_90D_edei--EntityFileNumber_c20261110__20261110_ztrdhKJK6nef" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><ix:nonNumeric contextRef="AsOf2026-11-10" id="Fact000014" name="dei:EntityFileNumber">1-13374</ix:nonNumeric></b></span></td>
+    <td style="vertical-align: bottom; width: 2%">&#160;</td>
+    <td style="vertical-align: top; width: 32%; text-align: center"><span id="xdx_908_edei--EntityTaxIdentificationNumber_c20261110__20261110_zo3Gz640Or39" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><ix:nonNumeric contextRef="AsOf2026-11-10" id="Fact000015" name="dei:EntityTaxIdentificationNumber">33-0580106</ix:nonNumeric></b></span></td></tr>
+<tr>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>(State
+    or Other Jurisdiction <br/>
+    of Incorporation)</b></span></td>
+    <td style="vertical-align: bottom"><b>&#160;</b></td>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>(Commission
+    <br/>
+    File Number)</b></span></td>
+    <td style="vertical-align: bottom"><b>&#160;</b></td>
+    <td style="white-space: nowrap; vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>(IRS
+    Employer <br/>
+    Identification No.)</b></span></td></tr>
+</table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-size: 8pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span id="xdx_90F_edei--EntityAddressAddressLine1_c20261110__20261110_zVGwTC7ghrn7" style="font-size: 10pt"><b><ix:nonNumeric contextRef="AsOf2026-11-10" id="Fact000016" name="dei:EntityAddressAddressLine1">11995
+El Camino Real</ix:nonNumeric></b></span><b><span style="font-size: 10pt">, <span id="xdx_908_edei--EntityAddressCityOrTown_c20261110__20261110_zOCZNq6Jongh"><ix:nonNumeric contextRef="AsOf2026-11-10" id="Fact000017" name="dei:EntityAddressCityOrTown">San
+Diego</ix:nonNumeric></span></span></b><b><span style="font-size: 10pt">, <span id="xdx_901_edei--EntityAddressStateOrProvince_c20261110__20261110_z56wBIHfGJRc"><ix:nonNumeric contextRef="AsOf2026-11-10" format="ixt-sec:stateprovnameen" id="Fact000018" name="dei:EntityAddressStateOrProvince">California</ix:nonNumeric></span></span></b><b>
+<span id="xdx_903_edei--EntityAddressPostalZipCode_c20261110__20261110_zexUFbZAzEk3" style="font-size: 10pt"><ix:nonNumeric contextRef="AsOf2026-11-10" id="Fact000019" name="dei:EntityAddressPostalZipCode">92130</ix:nonNumeric></span></b><b><span style="font-size: 10pt"><br/>
+</span></b><span style="font-size: 10pt">(Address of principal executive offices)</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-size: 8pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span style="font-size: 10pt"><b>(<span id="xdx_90A_edei--CityAreaCode_c20261110__20261110_zXU34xvj6YYe"><ix:nonNumeric contextRef="AsOf2026-11-10" id="Fact000020" name="dei:CityAreaCode">858</ix:nonNumeric></span></b></span><b><span style="font-size: 10pt">)
+<span id="xdx_900_edei--LocalPhoneNumber_c20261110__20261110_zfZpE4zXXhBe"><ix:nonNumeric contextRef="AsOf2026-11-10" id="Fact000021" name="dei:LocalPhoneNumber">284-5000</ix:nonNumeric></span></span></b><b><span style="font-size: 10pt"><br/>
+</span></b>(Registrant&#8217;s telephone number, including area code)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-size: 8pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; text-align: center"><span style="font-size: 10pt"><b>N/A<br/>
+</b></span>(former name or former address, if changed since last report)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-size: 8pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-size: 8pt"></span></p>
+
+<!-- Field: Rule-Page --><div style="margin: 3pt auto; width: 25%"><div style="border-top: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-size: 8pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: left">Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under
+any of the following provisions (see General Instructions A.2. below):</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-size: 8pt">&#160;</span></p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; margin-top: 0; margin-bottom: 0; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="padding-bottom: 5pt; width: 0.25in; text-align: left"><span id="xdx_909_edei--WrittenCommunications_c20261110__20261110_zuIrMsb7Plae" style="font-family: Wingdings; font-size: 10pt"><ix:nonNumeric contextRef="AsOf2026-11-10" format="ixt:booleanfalse" id="Fact000022" name="dei:WrittenCommunications">&#168;</ix:nonNumeric></span></td><td style="padding-bottom: 5pt; text-align: left">Written
+                                            communications pursuant to Rule&#160;425 under the Securities Act (17 CFR 230.425)</td>
+</tr>
+<tr style="vertical-align: top; text-align: justify">
+<td style="padding-bottom: 5pt; width: 0.25in; text-align: left"><span id="xdx_900_edei--SolicitingMaterial_c20261110__20261110_zpb2xixedTzf" style="font-family: Wingdings; font-size: 10pt"><ix:nonNumeric contextRef="AsOf2026-11-10" format="ixt:booleanfalse" id="Fact000023" name="dei:SolicitingMaterial">&#168;</ix:nonNumeric></span></td>
+<td style="padding-bottom: 5pt; text-align: left">Soliciting material pursuant to Rule&#160;14a-12 under the Exchange Act (17 CFR 240.14a-12)</td></tr>
+
+<tr style="vertical-align: top; text-align: justify">
+<td style="padding-bottom: 5pt; width: 0.25in; text-align: left"><span id="xdx_902_edei--PreCommencementTenderOffer_c20261110__20261110_zbKRUo3Jioqe" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-11-10" format="ixt:booleanfalse" id="Fact000024" name="dei:PreCommencementTenderOffer">&#168;</ix:nonNumeric></span></td><td style="padding-bottom: 5pt; text-align: left">Pre-commencement
+                                            communications pursuant to Rule&#160;14d-2(b)&#160;under the Exchange Act (17 CFR 240.14d-2(b))</td>
+</tr>
+<tr style="vertical-align: top; text-align: justify">
+<td style="padding-bottom: 5pt; width: 0.25in; text-align: left"><span id="xdx_900_edei--PreCommencementIssuerTenderOffer_c20261110__20261110_zYtA4urDLq0l" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-11-10" format="ixt:booleanfalse" id="Fact000025" name="dei:PreCommencementIssuerTenderOffer">&#168;</ix:nonNumeric></span></td><td style="padding-bottom: 5pt; text-align: left">Pre-commencement
+                                            communications pursuant to Rule&#160;13e-4(c)&#160;under the Exchange Act (17 CFR 240.13e-4(c))</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-size: 8pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Securities registered pursuant to Section&#160;12(b)&#160;of the Act:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-size: 8pt">&#160;</span></p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top; background-color: white">
+    <td style="border-bottom: Black 1pt solid; vertical-align: bottom; width: 36%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Title
+    of each class</b></span></td>
+    <td style="padding-right: 5pt; text-align: center; width: 2%; vertical-align: top; padding-left: 5pt"><b>&#160;</b></td>
+    <td style="border-bottom: Black 1pt solid; padding-right: 5pt; vertical-align: bottom; width: 24%; text-align: center; padding-left: 5pt"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Trading
+    Symbol(s)</b></span></td>
+    <td style="padding-right: 5pt; text-align: center; width: 2%; vertical-align: top; padding-left: 5pt"><b>&#160;</b></td>
+    <td style="border-bottom: Black 1pt solid; padding-right: 5pt; vertical-align: top; width: 36%; text-align: center; padding-left: 5pt"><b>Name
+    of each exchange on which registered</b></td></tr>
+  <tr style="vertical-align: top">
+    <td style="background-color: white; text-align: center"><span id="xdx_901_edei--Security12bTitle_c20261110__20261110__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_zirJml6m50w5" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="From2026-11-102026-11-10_us-gaap_CommonStockMember" id="Fact000026" name="dei:Security12bTitle">Common
+    Stock, $0.01 Par Value</ix:nonNumeric> </span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; background-color: white; text-align: center; padding-left: 5pt"><span id="xdx_906_edei--TradingSymbol_c20261110__20261110__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_z8UTFD0hyjR" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="From2026-11-102026-11-10_us-gaap_CommonStockMember" id="Fact000027" name="dei:TradingSymbol">O</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_90D_edei--SecurityExchangeName_c20261110__20261110__us-gaap--StatementClassOfStockAxis__us-gaap--CommonStockMember_z2mUY7JzgfFi" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="From2026-11-102026-11-10_us-gaap_CommonStockMember" format="ixt-sec:exchnameen" id="Fact000028" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: top; background-color: white">
+    <td style="text-align: center"><span id="xdx_903_edei--Security12bTitle_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes1.125PercentDue2027Member_zb5kw97cDcA4" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes1.125PercentDue2027Member" id="Fact000029" name="dei:Security12bTitle">1.125%
+    Notes due 2027</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_90C_edei--TradingSymbol_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes1.125PercentDue2027Member_z3kcWYqYa2Gh" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes1.125PercentDue2027Member" id="Fact000030" name="dei:TradingSymbol">O27A</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_900_edei--SecurityExchangeName_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes1.125PercentDue2027Member_zxkp6Ll5GRwk" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes1.125PercentDue2027Member" format="ixt-sec:exchnameen" id="Fact000031" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: top; background-color: white">
+    <td style="text-align: center"><span id="xdx_909_edei--Security12bTitle_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes1.875PercentDue2027Member_z72xgcfbtbq5" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes1.875PercentDue2027Member" id="Fact000032" name="dei:Security12bTitle">1.875%
+    Notes due 2027</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_90B_edei--TradingSymbol_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes1.875PercentDue2027Member_zkYfrwF01jT6" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes1.875PercentDue2027Member" id="Fact000033" name="dei:TradingSymbol">O27B</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_90D_edei--SecurityExchangeName_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes1.875PercentDue2027Member_zqh78oEFmq7e" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes1.875PercentDue2027Member" format="ixt-sec:exchnameen" id="Fact000034" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: top; background-color: white">
+    <td style="text-align: center"><span id="xdx_907_edei--Security12bTitle_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes5.000PercentDue2029Member_zRps7WVuwEI5"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes5.000PercentDue2029Member" id="Fact000035" name="dei:Security12bTitle">5.000%
+    Notes due 2029</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_90D_edei--TradingSymbol_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes5.000PercentDue2029Member_ziHwhuEhv4M7"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes5.000PercentDue2029Member" id="Fact000036" name="dei:TradingSymbol">O29B</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_900_edei--SecurityExchangeName_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes5.000PercentDue2029Member_zgg1F3lG0ez1"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes5.000PercentDue2029Member" format="ixt-sec:exchnameen" id="Fact000037" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: top; background-color: white">
+    <td style="text-align: center"><span id="xdx_90C_edei--Security12bTitle_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes1.625PercentDue2030Member_zdH97rqJNHy2" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes1.625PercentDue2030Member" id="Fact000038" name="dei:Security12bTitle">1.625%
+    Notes due 2030</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_90F_edei--TradingSymbol_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes1.625PercentDue2030Member_zFoRuolpNcid" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes1.625PercentDue2030Member" id="Fact000039" name="dei:TradingSymbol">O30</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_904_edei--SecurityExchangeName_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes1.625PercentDue2030Member_znFi29yPbanl" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes1.625PercentDue2030Member" format="ixt-sec:exchnameen" id="Fact000040" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: top; background-color: white">
+    <td style="text-align: center"><span id="xdx_90C_edei--Security12bTitle_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes4.875PercentDue2030Member_z94UNiN24i89"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes4.875PercentDue2030Member" id="Fact000041" name="dei:Security12bTitle">4.875%
+    Notes due 2030</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_901_edei--TradingSymbol_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes4.875PercentDue2030Member_zQdaIaMEKD4i"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes4.875PercentDue2030Member" id="Fact000042" name="dei:TradingSymbol">O30B</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_90A_edei--SecurityExchangeName_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes4.875PercentDue2030Member_zPKyw6a0ItH1"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes4.875PercentDue2030Member" format="ixt-sec:exchnameen" id="Fact000043" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: top; background-color: white">
+    <td style="text-align: center"><span id="xdx_907_edei--Security12bTitle_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes5.750PercentDue2031Member_zdtnX3dh6Cu8"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes5.750PercentDue2031Member" id="Fact000044" name="dei:Security12bTitle">5.750%
+    Notes due 2031</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_902_edei--TradingSymbol_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes5.750PercentDue2031Member_zchsAt0YnYVb"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes5.750PercentDue2031Member" id="Fact000045" name="dei:TradingSymbol">O31A</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_901_edei--SecurityExchangeName_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes5.750PercentDue2031Member_zziKXcKocMJa"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes5.750PercentDue2031Member" format="ixt-sec:exchnameen" id="Fact000046" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: top; background-color: white">
+    <td style="text-align: center"><span id="xdx_90E_edei--Security12bTitle_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes3.375PercentDue2031Member_zeZbSo8drmSg"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes3.375PercentDue2031Member" id="Fact000047" name="dei:Security12bTitle">3.375%
+    Notes due 2031</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_909_edei--TradingSymbol_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes3.375PercentDue2031Member_zrmdFV4UpYq4"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes3.375PercentDue2031Member" id="Fact000048" name="dei:TradingSymbol">O31B</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_90C_edei--SecurityExchangeName_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes3.375PercentDue2031Member_zUfkKijD6eSk"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes3.375PercentDue2031Member" format="ixt-sec:exchnameen" id="Fact000049" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: top; background-color: white">
+    <td style="text-align: center"><span id="xdx_904_edei--Security12bTitle_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes1.750PercentDue2033Member_zNfFIbPYl9I2"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes1.750PercentDue2033Member" id="Fact000050" name="dei:Security12bTitle">1.750%
+    Notes due 2033</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_906_edei--TradingSymbol_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes1.750PercentDue2033Member_zYWbKuiPJAl4"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes1.750PercentDue2033Member" id="Fact000051" name="dei:TradingSymbol">O33A</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_900_edei--SecurityExchangeName_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes1.750PercentDue2033Member_zo03ynWAfgV8"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes1.750PercentDue2033Member" format="ixt-sec:exchnameen" id="Fact000052" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: top; background-color: white">
+    <td style="text-align: center"><span id="xdx_901_edei--Security12bTitle_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes5.125PercentDue2034Member_z6XzLJ9WjQ8a"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes5.125PercentDue2034Member" id="Fact000053" name="dei:Security12bTitle">5.125%
+    Notes due 2034</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_90E_edei--TradingSymbol_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes5.125PercentDue2034Member_zX1uobgZ6z6e"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes5.125PercentDue2034Member" id="Fact000054" name="dei:TradingSymbol">O34</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_903_edei--SecurityExchangeName_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes5.125PercentDue2034Member_zHHCAqvwnhO"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes5.125PercentDue2034Member" format="ixt-sec:exchnameen" id="Fact000055" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: top; background-color: white">
+    <td style="text-align: center"><span id="xdx_908_edei--Security12bTitle_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes3.875PercentDue2031Member_zFIwXXww1ySa"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes3.875PercentDue2031Member" id="Fact000056" name="dei:Security12bTitle">3.875%
+    Notes due 2035</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_903_edei--TradingSymbol_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes3.875PercentDue2031Member_zoASd1odE9El"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes3.875PercentDue2031Member" id="Fact000057" name="dei:TradingSymbol">O35B</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_90F_edei--SecurityExchangeName_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes3.875PercentDue2031Member_zpVWiLnUmQTe"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes3.875PercentDue2031Member" format="ixt-sec:exchnameen" id="Fact000058" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: top; background-color: white">
+    <td style="text-align: center"><span id="xdx_90B_edei--Security12bTitle_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes6.000PercentDue2039Member_z7qZEofMzw21"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes6.000PercentDue2039Member" id="Fact000059" name="dei:Security12bTitle">6.000%
+    Notes due 2039</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_900_edei--TradingSymbol_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes6.000PercentDue2039Member_z4eZL06suByi"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes6.000PercentDue2039Member" id="Fact000060" name="dei:TradingSymbol">O39</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_90C_edei--SecurityExchangeName_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes6.000PercentDue2039Member_z74EKTkWav2d"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes6.000PercentDue2039Member" format="ixt-sec:exchnameen" id="Fact000061" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: top; background-color: white">
+    <td style="text-align: center"><span id="xdx_908_edei--Security12bTitle_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes5.250PercentDue2041Member_zy8gVgdYvUwe"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes5.250PercentDue2041Member" id="Fact000062" name="dei:Security12bTitle">5.250%
+    Notes due 2041</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_901_edei--TradingSymbol_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes5.250PercentDue2041Member_z73TJM4RwMS8"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes5.250PercentDue2041Member" id="Fact000063" name="dei:TradingSymbol">O41</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_908_edei--SecurityExchangeName_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes5.250PercentDue2041Member_zVS9PpIcU2g6"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes5.250PercentDue2041Member" format="ixt-sec:exchnameen" id="Fact000064" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+  <tr style="vertical-align: top; background-color: white">
+    <td style="text-align: center"><span id="xdx_90F_edei--Security12bTitle_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes2.500PercentDue2042Member_zHyeyyxyQYmi"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes2.500PercentDue2042Member" id="Fact000065" name="dei:Security12bTitle">2.500%
+    Notes due 2042</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_906_edei--TradingSymbol_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes2.500PercentDue2042Member_zQYNQu0P2J3d"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes2.500PercentDue2042Member" id="Fact000066" name="dei:TradingSymbol">O42</ix:nonNumeric></span></td>
+    <td style="padding-right: 5pt; padding-left: 5pt">&#160;</td>
+    <td style="padding-right: 5pt; text-align: center; padding-left: 5pt"><span id="xdx_908_edei--SecurityExchangeName_c20261110__20261110__us-gaap--StatementClassOfStockAxis__custom--Notes2.500PercentDue2042Member_zTLpSUbChpu"><ix:nonNumeric contextRef="From2026-11-102026-11-10_custom_Notes2.500PercentDue2042Member" format="ixt-sec:exchnameen" id="Fact000067" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-size: 8pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: left">Indicate by check mark whether the registrant is
+an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule 12b-2 of the
+Securities Exchange Act of 1934 (&#167;240.12b-2 of this chapter).</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: left"><span style="font-size: 8pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin-top: 0pt; margin-right: 0; margin-bottom: 0pt; text-align: left">Emerging
+growth company <span id="xdx_908_edei--EntityEmergingGrowthCompany_c20261110__20261110_zDwo7RVlXnVj" style="font-family: Wingdings; font-size: 10pt"><ix:nonNumeric contextRef="AsOf2026-11-10" format="ixt:booleanfalse" id="Fact000068" name="dei:EntityEmergingGrowthCompany">&#168;</ix:nonNumeric></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: left"><span style="font-size: 8pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: left">If an emerging growth company, indicate by check
+mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting
+standards provided pursuant to Section&#160;13(a)&#160;of the Exchange Act. <span style="font-family: Wingdings">&#168;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><span style="font-size: 8pt">&#160;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 0; margin-bottom: 0; width: 100%"><div style="border-top: Black 1pt solid; border-bottom: Black 2pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<!-- Field: Page; Sequence: 1 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 10%"><b>Item&#160;5.02.</b></td><td style="text-align: left"><b>Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers;
+Compensatory Arrangements of Certain Officers.</b></td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">On November 10, 2026, Realty Income Corporation
+(the &#8220;Company&#8221;) and Neil Abraham, who has served as the Company&#8217;s Executive Vice President and Chief Strategy Officer,
+and President of Realty Income International, agreed that he will be leaving the Company. Mr. Abraham will continue to serve in his role
+through December 31, 2026 (the &#8220;Transition Period&#8221;), and the Company may enter into a consulting agreement with Mr. Abraham.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">Mr. Abraham&#8217;s separation will be treated
+as a &#8220;Qualifying Termination&#8221; for purposes of the Company&#8217;s Executive Severance Plan (the &#8220;Severance Plan&#8221;).
+Upon his separation with the Company, Mr. Abraham will receive the benefits and payments he is entitled to under the Severance Plan and
+his Participation Agreement, subject to the timely execution and non-revocation of a general release of claims.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">The Severance Plan and the form Participation Agreement
+were filed as Exhibit 10.1 and Exhibit 10.2 to the Company's Current Report on Form 8-K filed with the U.S. Securities and Exchange Commission
+(the &#8220;Commission&#8221;) on January 18, 2019, and are incorporated herein by reference.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="width: 10%; font-size: 10pt"><span style="color: #212529"><b>Item&#160;7.01.</b></span></td>
+    <td style="font-size: 10pt"><span style="color: #212529"><b>Regulation FD Disclosure. </b></span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 24.5pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 24.5pt"><span style="color: #212529">On November 12, 2026,
+the Company issued a press release announcing </span>Mr. Abraham&#8217;s separation from employment as the Company&#8217;s Executive Vice
+President and Chief Strategy Officer, and President of Realty Income International. <span style="color: #212529">A copy of the press release
+is attached as Exhibit 99.1 </span>and incorporated herein by reference.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 24.5pt">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b><i>Forward-Looking Statements</i></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><b><i>&#160;</i></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">This Current Report on Form 8-K contains forward-looking
+statements within the meaning of the Private Securities Litigation Reform Act of 1995, Section 27A of the Securities Act of 1933, as amended,
+and Section 21E of the Exchange Act of 1934, as amended. When used in this press release, the words &#8220;estimated,&#8221; &#8220;anticipated,&#8221;
+&#8220;expect,&#8221; &#8220;believe,&#8221; &#8220;intend,&#8221; &#8220;continue,&#8221; &#8220;should,&#8221; &#8220;may,&#8221; &#8220;will,&#8221;
+&#8220;likely,&#8221; &#8220;plans,&#8221; and similar expressions are intended to identify forward-looking statements. Forward-looking
+statements include the announcement of plans and the intentions of management, including with respect to the timing of the transition
+of the role of Chief Strategy Officer. Forward-looking statements are subject to risks, uncertainties, and assumptions about us, which
+may cause our actual future results to differ materially from expected results. Some of the factors that could cause actual results to
+differ materially may include changes in decisions with respect to continued employment, and such other risks and factors discussed in
+the filings by the Company with the Commission, including the Company&#8217;s Annual Report on Form 10-K for the year ended December 31,
+2025 under the heading &#8220;Risk Factors.&#8221; Readers are cautioned not to place undue reliance on forward-looking statements. Forward-looking
+statements are not guarantees of future plans and performance and speak only as of the date of this Current Report on Form 8-K. We do
+not undertake any obligation to update forward-looking statements or publicly release the results of any forward-looking statements that
+may be made to reflect events or circumstances after the date these statements were made.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td style="width: 10%; font-size: 10pt"><span style="color: #212529"><b>Item&#160;9.01.</b></span></td>
+    <td style="font-size: 10pt"><span style="color: #212529"><b>Financial Statements and Exhibits.</b></span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr>
+    <td style="border-bottom: Black 1pt solid; text-align: left; white-space: nowrap; vertical-align: bottom; width: 12%"><b>Exhibit</b> <b>Number</b></td>
+    <td style="vertical-align: top; width: 2%; text-align: justify">&#160;</td>
+    <td style="border-bottom: Black 1pt solid; white-space: nowrap; vertical-align: bottom; text-align: justify"><span style="font-size: 10pt"><b>Description</b></span></td></tr>
+  <tr>
+    <td style="text-indent: -0.25in; padding-left: 0.625in; text-align: left">&#160;</td>
+    <td style="vertical-align: top">&#160;</td>
+    <td>&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-indent: -0.25in; padding-left: 0.625in; text-align: left; white-space: nowrap"><a href="https://www.sec.gov/Archives/edgar/data/726728/000072672819000017/realtyincomecorporation-ex.htm" style="-sec-extract: exhibit">10.1 &#160;</a></td>
+    <td>&#160;</td>
+    <td><a href="https://www.sec.gov/Archives/edgar/data/726728/000072672819000017/realtyincomecorporation-ex.htm" style="-sec-extract: exhibit">Realty Income Executive Severance Plan dated January 15, 2019 (filed as exhibit 10.1 to the Company&#8217;s Form 8-K, filed on January 18, 2019 (File No. 001-13374) and incorporated herein by reference). &#160;</a></td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-indent: -0.25in; padding-left: 0.625in; text-align: left; white-space: nowrap">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-indent: -0.25in; padding-left: 0.625in; text-align: left; white-space: nowrap"><a href="https://www.sec.gov/Archives/edgar/data/726728/000072672819000017/executiveseveranceplan-for.htm" style="-sec-extract: exhibit"><span style="font-size: 10pt">10.2</span></a></td>
+    <td>&#160;</td>
+    <td><a href="https://www.sec.gov/Archives/edgar/data/726728/000072672819000017/executiveseveranceplan-for.htm" style="-sec-extract: exhibit"><span style="font-size: 10pt">Form of Participation Agreement to Realty Income Executive Severance Plan dated January 15, 2019 (filed as exhibit 10.2 to the Company&#8217;s Form 8-K, filed on January 18, 2019 (File No. 001-13374) and incorporated herein by reference).</span></a></td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-indent: -0.25in; padding-left: 0.625in; text-align: left; white-space: nowrap">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-indent: -0.25in; padding-left: 0.625in; text-align: left; white-space: nowrap"><a href="tm2630077d1_ex99-1.htm" style="-sec-extract: exhibit"><span style="font-size: 10pt">99.1</span></a></td>
+    <td>&#160;</td>
+    <td><a href="tm2630077d1_ex99-1.htm" style="-sec-extract: exhibit"><span style="font-size: 10pt">Press release dated November 12, 2026.</span></a></td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-indent: -0.25in; padding-left: 0.625in; text-align: left; white-space: nowrap">&#160;</td>
+    <td>&#160;</td>
+    <td>&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td style="text-indent: -0.25in; padding-left: 0.625in; text-align: left; white-space: nowrap">104</td>
+    <td>&#160;</td>
+    <td>Cover Page Interactive Data File (formatted as inline XBRL and contained in Exhibit 101).</td></tr>
+  </table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"></p>
+
+<!-- Field: Page; Sequence: 2; Options: NewSection -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="text-align: center; font-size: 10pt; margin-top: 0pt; margin-bottom: 0pt"><span style="font-size: 10pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->1<!-- Field: /Sequence --></span></p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SIGNATURES</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Pursuant to the requirements of the Securities
+Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%">
+  <tr style="vertical-align: top">
+    <td/>
+    <td colspan="2"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">REALTY INCOME CORPORATION</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td colspan="2">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td style="width: 50%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Date: November 17, 2026</span></td>
+    <td style="width: 3%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">By:</span></td>
+    <td style="border-bottom: black 1pt solid; width: 47%"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">/s/ Bianca Martinez</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Bianca Martinez</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td>&#160;</td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Senior Vice President, Associate General Counsel and
+    Assistant Secretary</span></td></tr>
+  </table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 3; Options: Last -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="text-align: center; font-size: 10pt; margin-top: 0pt; margin-bottom: 0pt"><span style="font-size: 10pt"><!-- Field: Sequence; Type: Arabic; Name: PageNo -->2<!-- Field: /Sequence --></span></p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<!-- Field: Set; Name: xdx; ID: xdx_08B_extensions -->
+<!-- eJyljkFqwzAQRU/gOwxaB0eSidN617ppKHWCMSF0q9iTImprjCSnyZF6yyo2pXSVRcXAIM1/b8TYjK3pWbdo4e2xKmCHXd8qj1DhES2aGkMif3nNIPQK37XzVhk/Xn/AnAKDgUnjxSG8j8mTdthkwJdzfj+XKQiRiQTKDYuu85zMUTdovFYtKNNAaam3Gr2yl8mwU2cy1F3GTXu0TpPJQMR8Gn+B5ELClk7qk+yHg6LIWTQbT8TWloY+pFZnj+ZKwqrFLqxzE/1b42/qwXnqsi15dEmcLBcl2jqknwaUPBEb7A5oQ05wKQV/4LcMd/82pPKvQd4wfAOtXH7A -->
+<script type="text/javascript"  src="/lmTB1nKlC/UtL/GGKtmw/amiaQzLVVwktccp3/NVoDVEdKPA/TE4HAHp/GZgM"></script></body>
+</html>

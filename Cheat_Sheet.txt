@@ -1,0 +1,1097 @@
+================================================================================
+
+VISSER DECISION-SUPPORT DASHBOARD — COMPLETE PLAIN-ENGLISH GUIDE & EXAMPLES
+
+================================================================================
+
+
+
+--------------------------------------------------------------------------------
+
+0. HOW TO READ TIMING & WHAT THE INDICATORS ACTUALLY MEASURE
+
+--------------------------------------------------------------------------------
+
+Before looking at individual gates, it helps to know how time horizons work in
+
+this dashboard and what each category of indicator is actually watching.
+
+
+
+A. Timing Horizons (Fast vs. Slow Signals)
+
+   - Intraday / Daily Check (4:05 PM ET workflow):
+
+     Used for checking updated market readings, logging daily state, and
+
+     spotting short-term swings (14d and 20d RSI). Good for *when* to enter
+
+     or trim, not for changing your big-picture view on a single bad day.
+
+   - Multi-Day Streaks & 48-Hour Flips (Gate 2):
+
+     Looks at whether a signal sticks for several days or flips rapidly within
+
+     48 hours. A one-day wiggle matters much less than a persistent multi-day
+
+     trend or a sudden cluster of 3+ signal flips in two days.
+
+   - Weekly & Monthly Windows (CP10, 50d RSI, 200d RSI):
+
+     Slower windows filter out daily noise. A 50d RSI (~1 quarter) tracks
+
+     intermediate trend, while 200d RSI (~10 months) and multi-month macro
+
+     series (like credit spreads, jobless claims, and profit margins) show
+
+     whether the broader environment is healthy or breaking down.
+
+   - Trade Holding Windows (Gate 4):
+
+     Matches how closely you watch a position to how long you have held it:
+
+     Days 1–14 (entry & early follow-through), Days 15–45 (style rotation &
+
+     momentum), and Days 46+ (longer hold & structural risk).
+
+
+
+   Timing Example:
+
+   Suppose a stock drops 4% on a Tuesday and its 14d RSI falls to 28, while
+
+   its 200d RSI is still healthy at 56 and Gate 1 is all green. The *timing*
+
+   clue is that short-term selling is stretched while the longer-term trend
+
+   has not broken—so you watch for stabilization rather than assuming the
+
+   entire multi-month uptrend is over.
+
+
+
+B. What Each Indicator Actually Measures (No Mystery Jargon)
+
+   - Volatility / Fear Gauges (VIX & VIX6M):
+
+     Measures how much price movement traders are pricing into index options—
+
+     VIX for near-term (~30-day) nervousness and VIX6M for six-month expected
+
+     volatility. It looks at option prices on the S&P 500, not oil, gold, or
+
+     currencies.
+
+   - Credit & Borrowing Stress (BAA10Y & LSTA Leveraged Loans):
+
+     BAA10Y measures the extra yield corporate borrowers pay over U.S.
+
+     Treasuries; LSTA tracks leveraged loan prices/trends. Together they show
+
+     whether credit markets are calm and open or tightening up.
+
+   - Economic & Earnings Health (Jobless Claims, S&P YoY Return, Margins):
+
+     Tracks whether layoffs are spreading (initial jobless claims), whether
+
+     the index is up or down over a full year (S&P YoY), and whether
+
+     companies are keeping profit margins intact.
+
+   - Style & Factor Rotation (QMJ, BAB, VME & Factor V):
+
+     Compares investing styles—such as high quality vs. lower quality ("junk"),
+
+     low-beta/defensive vs. higher risk, and value vs. momentum—using AQR
+
+     factor data.
+
+   - Price Momentum & Breadth (14d/20d/50d/200d RSI & Breadth RSI):
+
+     RSI compares recent up-moves vs. down-moves on closing prices; Breadth RSI
+
+     tracks momentum across the broader group of stocks rather than just one
+
+     ticker.
+
+   - 2-Year Real & Nominal Interest Rates (Forward Fed & Growth/Inflation Gauge):
+
+     Nominal 2-year Treasury yields show market expectations for short-term
+
+     interest rates over the next two years; 2-year *real* rates strip out
+
+     expected inflation (using TIPS/inflation expectations) to show the true
+
+     inflation-adjusted cost of money. Because bond traders price shifting
+
+     growth and inflation ahead of central bank policy moves, falling 2-year
+
+     real and nominal rates often signal that the market expects the Federal
+
+     Reserve to ease or pivot before the Fed officially changes tone.
+
+   - Financial Conditions:
+
+     A broad measure of how easy or tight it is to borrow, raise money, and
+
+     take risk in the economy—combining borrowing costs, credit spreads,
+
+     currencies, and market volatility. When financial conditions weaken
+
+     (tighten), money gets more expensive and liquidity feels tighter.
+
+
+
+--------------------------------------------------------------------------------
+
+1. GATE 0: THE BIG-PICTURE MARKET ENVIRONMENT SWITCHES
+
+--------------------------------------------------------------------------------
+
+Gate 0 checks whether the overall market backdrop matches the concentrated
+
+mega-cap/AI playbook before you look at individual stocks.
+
+
+
+A. Mag7 + NVDA + AVGO % of S&P 500 Market Cap
+
+   - What it is: Combined weight of Apple, Microsoft, Alphabet, Amazon, Meta,
+
+     Tesla, Nvidia, and Broadcom inside the S&P 500.
+
+   - Bullish / Playbook Active (> 50%):
+
+     Example: Mega-cap AI and tech names rally for six months and reach 52% of
+
+     the S&P 500's total market cap. Even if mid-cap stocks are flat, the index
+
+     is driven by concentrated mega-cap leaders. Gate 0 stays OPEN, allowing you
+
+     to move to Gate 1.
+
+   - Rotation / Playbook Paused (< 50%):
+
+     Example: Mega-cap tech stalls while industrials, financials, and small caps
+
+     rally, pulling the Mag7+NVDA+AVGO share down to 47%. Leadership has
+
+     broadened out, so Gate 0 STOPS the mega-cap playbook from misfiring in a
+
+     broad-rotation market.
+
+
+
+B. Factor V Mode (Style Rotation Gauge)
+
+   - What it is: Computes 36-month cumulative returns for defensive/fundamental
+
+     styles (quality from QMJ, low-beta from BAB, and value from VME) and
+
+     divides their average by momentum (VME Momentum) x 100.
+
+   - Elevated / Rising from Lows (> 1.03 x 6m min):
+
+     Example: Investors grow nervous about high-flying growth stocks and rotate
+
+     into steady dividend payers, low-volatility utilities, and cheap value
+
+     stocks. Because quality, BAB, and value beat momentum, Factor V climbs from
+
+     95 to 102. Takeaway: Chasing high-beta momentum breakouts carries higher
+
+     trap risk; favor defensive or higher-quality setups.
+
+   - Normalized / Falling from Highs (< 0.97 x 6m max):
+
+     Example: Risk appetite returns and high-momentum leaders surge ahead of
+
+     slow-moving defensive stocks. Factor V drops from 108 back down to 99.
+
+     Takeaway: Momentum is back in the driver's seat, making trend-following
+
+     setups much more reliable.
+
+
+
+C. Copper / Gold Ratio (Growth vs. Fear Gauge)
+
+   - What it is: The price of Copper (industrial demand) divided by Gold
+
+     (safety or inflation hedging).
+
+   - Rising:
+
+     Example: Global manufacturing picks up—Copper rises 8% while Gold stays
+
+     flat. The ratio climbs, confirming real economic demand and supporting
+
+     fuller position sizing in Gate 3.
+
+   - Falling:
+
+     Example: Economic data weakens—Copper drops 6% while investors pile into
+
+     Gold (+5%). The ratio falls, acting as a caution flag that trims position
+
+     sizing in Gate 3.
+
+
+
+D. DXY vs. 20-Day Moving Average (U.S. Dollar Pressure)
+
+   - What it is: Whether the U.S. Dollar Index (DXY) is trading above or below
+
+     its 20-day moving average.
+
+   - Rising / Above 20d MA:
+
+     Example: DXY jumps from 103.5 to 105.2 (above its 20-day average of 103.8).
+
+     A stronger dollar tightens global financial conditions and creates a
+
+     headwind for stocks.
+
+   - Falling / Below 20d MA:
+
+     Example: DXY slips from 105.0 to 102.8 (below its 20-day average of 104.1).
+
+     Dollar pressure eases, loosening liquidity and creating a tailwind for
+
+     equities.
+
+
+
+--------------------------------------------------------------------------------
+
+2. GATE 1: MUST-PASS SAFETY VETO (AND LOGIC)
+
+--------------------------------------------------------------------------------
+
+Gate 1 acts as an all-green safety filter across four big-picture health checks.
+
+It uses AND logic: ALL FOUR checks must pass to move into Gate 2. If even one
+
+check turns RED, you pause rather than buy and re-check later.
+
+
+
+A. BAA Spread (bps) — Corporate Credit Stress
+
+   - Green (Pass): <= 600 bps
+
+     Example: The Moody's Baa corporate bond spread over the 10-year Treasury
+
+     sits at 520 bps (or 575 bps on watch). Credit markets are functioning
+
+     normally and companies can still borrow without severe distress.
+
+   - Red (Stop / Veto): > 600 bps
+
+     Example: Economic fears hit corporate debt and the BAA spread jumps from
+
+     220 bps to 625 bps. Borrowing becomes significantly more expensive and
+
+     stressful for lower-tier investment-grade companies, blocking new buys.
+
+
+
+B. Initial Jobless Claims — Labor Market Trend
+
+   - Green (Pass): Flat/Down
+
+     Example: Weekly first-time unemployment claims come in at 218k, then 212k,
+
+     then 215k. Claims are flat or drifting lower, showing layoffs are not
+
+     snowballing.
+
+   - Red (Stop / Veto): Rising 3+ weeks
+
+     Example: Weekly claims climb for three straight weeks—215k -> 228k ->
+
+     244k -> 259k. A sustained multi-week climb signals softening labor demand
+
+     and trips a RED veto.
+
+
+
+C. S&P 500 YoY Return — 1-Year Market Direction
+
+   - Green (Pass): Positive (> 0%)
+
+     Example: Over the past 12 months, the S&P 500 is up +11.4%. Even if there
+
+     was a rough patch last month, the year-over-year trend remains positive.
+
+   - Red (Stop / Veto): Negative (< 0%)
+
+     Example: Over the past 12 months, the S&P 500 is down -6.2%. Because the
+
+     framework is not designed to treat a negative YoY market like a routine
+
+     dip, Gate 1 turns RED.
+
+
+
+D. S&P 500 Profit Margins — Corporate Earnings Cushion
+
+   - Green (Pass): Rising / not declining 3+ months
+
+     Example: Aggregate S&P 500 profit margins edge up from 12.1% to 12.6% (or
+
+     hold steady rather than sliding for 3+ months). Companies are protecting
+
+     profitability relative to sales.
+
+   - Red (Stop / Veto): Declining 3+ months
+
+     Example: Rising input, wage, or financing costs push aggregate margins down
+
+     three months in a row—12.4% -> 11.9% -> 11.3% -> 10.8%. Sustained margin
+
+     erosion trips a RED veto.
+
+
+
+E. How the "AND" Rule Works Together & Timing Note
+
+   - All 4 Green (520 bps, Flat/Down, Positive, Rising):
+
+     You pass Gate 1 and move on to score setups in Gate 2.
+
+   - Even 1 Red (520 bps, Rising 3+ weeks, Positive, Rising):
+
+     Even though credit spreads, S&P YoY return, and margins look fine, rising
+
+     jobless claims for 3+ weeks triggers a STOP—you hold off on new buys.
+
+   - Timing Note: Because Gate 1 tracks structural safety, a single day's
+
+     market dip does not flip Gate 1 by itself; you re-check on your regular
+
+     cadence (or wait two weeks if stopped) rather than overreacting to daily
+
+     noise.
+
+
+
+--------------------------------------------------------------------------------
+
+3. GATE 2: SETUP SCORECARD (CP5–CP10, STREAKS & 48-HOUR FLIPS)
+
+--------------------------------------------------------------------------------
+
+Once Gate 1 passes, Gate 2 scores six secondary checkpoints (CP5 through CP10),
+
+accounts for how long a signal has lasted ("Days") or whether it hit an
+
+extreme level ("Extreme"), and checks for rapid 48-hour flips ("Confluence").
+
+The combined score maps to a base position size percentage.
+
+
+
+A. CP5: Inverted Quality (QMJ)
+
+   - What it means: Compares high-quality companies (strong profitability,
+
+     low debt/risk) against lower-quality ("junk") companies using AQR's
+
+     Quality Minus Junk factor. When "inverted," lower-quality/riskier names
+
+     are beating quality—often a sign of aggressive risk appetite or late-cycle
+
+     speculation.
+
+   - Example (Normal / Supportive): Quality stocks hold their own or lead while
+
+     junk isn't running away ahead of them—scored constructively.
+
+   - Example (Inverted / Caution): Traders pile into speculative, lower-quality
+
+     stocks and beat quality over recent months—flagged as inverted, adding
+
+     caution to the scorecard.
+
+
+
+B. CP6: Breadth RSI < 25
+
+   - What it means: Measures the RSI of market breadth across S&P 500 stocks.
+
+     A reading below 25 signals broad washout/oversold conditions where
+
+     selling across the market has been heavy (often a contrarian buy/scale
+
+     zone when Gate 1 is safe), whereas very high readings (> 85) show stretched
+
+     conditions.
+
+   - Example (Oversold Washout < 25): A broad pullback pushes Breadth RSI to
+
+     22.4 after 4 days of weakness. Selling is widespread rather than isolated
+
+     to one stock, supporting a stronger tactical setup if Gate 1 is green.
+
+   - Example (Stretched > 85): Breadth RSI hits 87 after a long rally, signaling
+
+     overheated breadth where chasing is less attractive.
+
+
+
+C. CP7: Factor V Falling from Highs
+
+   - What it means: Watches whether the Factor V ratio (defensive/value/quality
+
+     relative to momentum) is rolling over from higher levels. When Factor V
+
+     falls from highs, growth/momentum leadership is reasserting itself over
+
+     defensive positioning.
+
+   - Example (Falling from Highs): Factor V drops from 107 to 98 over recent
+
+     months as momentum leaders outperform defensive stocks—supportive for the
+
+     growth/momentum playbook.
+
+   - Example (Rising from Lows): Defensive factors climb from the lows as
+
+     investors seek safety—less favorable for aggressive momentum chasing.
+
+
+
+D. CP8: Leveraged Loan Rally (LSTA)
+
+   - What it means: Tracks the Morningstar LSTA Leveraged Loan index trend.
+
+     Because leveraged loans sit in the corporate credit market, a rising loan
+
+     index shows credit investors are comfortable with risk, while a falling
+
+     trend warns that credit stress is building.
+
+   - Example (Rising / Rally): The LSTA loan index climbs steadily over the
+
+     last 20 observations (+1.8%), showing credit markets are healthy and
+
+     supporting risk-taking.
+
+   - Example (Falling): The LSTA loan index slips below prior levels as loan
+
+     demand softens, signaling credit caution.
+
+
+
+E. CP9: VIX Skew (6th Mo / VIX6M)
+
+   - What it means: Looks at six-month expected volatility (VIX6M). Low
+
+     readings (< 20) point to calm/complacent 6-month volatility pricing; high
+
+     readings (> 30) show investors are pricing in heavy stress over the next
+
+     half-year.
+
+   - Example (Calm / < 20): VIX6M sits at 17.4 with steady upward drift in
+
+     equities—six-month volatility expectations are calm.
+
+   - Example (Elevated Stress > 30): VIX6M jumps to 32.5 as traders pay up for
+
+     six-month protection—signaling forward-looking stress.
+
+
+
+F. CP10: Momentum RSI W+M > 70
+
+   - What it means: Checks whether BOTH weekly RSI and monthly RSI on a stock
+
+     are above 70. When a stock is stretched on both weekly and monthly time
+
+     frames at the same time, medium- and long-term momentum is extended and
+
+     the risk of lagging over the next 12 months rises.
+
+   - Example (Stretched W+M > 70): A stock rallies for months until its weekly
+
+     RSI is 74 and its monthly RSI is 72. Even if daily action looks strong,
+
+     both slower windows are stretched—a warning not to chase blindly.
+
+   - Example (Not Both > 70): Weekly RSI is 68 and monthly RSI is 59—momentum
+
+     is solid without both longer horizons being overheated above 70.
+
+
+
+G. Timing, Streaks & 48-Hour Confluence in Gate 2
+
+   - Why "Days" Matter: Fresh signals (1–3 days) carry full weight; signals
+
+     that drag on for many days (past the half-weight window) lose weight so
+
+     stale conditions don't dominate today's decision.
+
+   - Why "Extreme" Matters: Readings beyond extreme thresholds (such as very
+
+     low/high Breadth RSI or high VIX6M) can boost the magnitude of a checkpoint
+
+     score.
+
+   - 48-Hour Confluence Rule: If 3+ signals flip GREEN within 48 hours, it adds
+
+     a confluence bonus to the score; if 3+ signals flip RED within 48 hours,
+
+     it is a rapid deterioration warning ("ESCALATE — exit within 24 hours").
+
+
+
+   Gate 2 Example:
+
+   Suppose CP6 (Breadth RSI) is 23.0 for 2 days (green + extreme), CP8 (LSTA)
+
+   is rising, and CP9 (VIX6M) is 18.5 (green). Three checkpoints are green with
+
+   fresh timing, pushing the Gate 2 score high enough to support a large base
+
+   position size (for example, 85%–100% of intended max size). Conversely, if
+
+   3 checkpoints flip red within 48 hours, the rapid shift overrides normal
+
+   patience.
+
+
+
+--------------------------------------------------------------------------------
+
+4. GATES 3–5: EXECUTION, HOLDING TIMING & EXIT DISCIPLINE
+
+--------------------------------------------------------------------------------
+
+Gates 3, 4, and 5 turn Gate 2's score into an actual trade, manage how you
+
+watch it over time, and define when to step aside.
+
+
+
+A. Gate 3: Execution & Position Sizing
+
+   - What it does: Takes Gate 2's base size and adjusts it using:
+
+     1) Copper/Gold confirmation (if Copper/Gold is falling, sizing is capped—
+
+        e.g., at 70%—rather than full size).
+
+     2) Your confidence level (0–100% slider).
+
+     3) Entry price relative to the 200-day moving average (plus/minus 2%
+
+        entry anchor zone, or avoiding chasing far above the trend).
+
+   - Timing & Sizing Example:
+
+     Suppose Gate 2 gives an 85% base size, Copper/Gold is rising (full cap),
+
+     your confidence is 80%, and the stock is pulling back right near its
+
+     200d MA (+/- 2%). You scale in gradually over 2–3 weeks rather than going
+
+     all-in on one tick. If Copper/Gold were falling instead, the cap trims your
+
+     planned size before you enter.
+
+
+
+B. Gate 4: Holding Schedule (How Timing Changes as a Trade Ages)
+
+   - Days 1–14 (Entry Phase):
+
+     Focus on Gate 2 daily and 20/50 MA behavior on holdings; do not overreact
+
+     to Gate 1 on day one. You are testing whether your entry timing works.
+
+   - Days 15–45 (Rotation Phase):
+
+     Focus on Momentum RSI, Factor V, and leadership alignment (such as Mag7
+
+     50d alignment). The emphasis is on *rotating* between themes if leadership
+
+     shifts rather than panicking out.
+
+   - Days 46+ (Hold Phase):
+
+     Focus on Gate 1 safety and 20/50/200-day trend/stop rules rather than
+
+     micro-managing daily Gate 2 noise.
+
+   - Holding Example:
+
+     You buy a setup near its 200d MA. On Day 4, a 20d dip tests your patience—
+
+     you watch short-term momentum closely (Entry phase). By Day 25, leadership
+
+     rotates—you check Factor V and momentum rather than trading every tick
+
+     (Rotation phase). By Day 55, you are in a steady trend—you watch Gate 1
+
+     and the major moving-average stop instead of tinkering every day (Hold
+
+     phase).
+
+
+
+C. Gate 5: Exit Triggers & "NOT Exit" Sanity Check
+
+   - Exit 1 (Thesis Broken): Any Gate 1 checkpoint stays RED for 3+ consecutive
+
+     days -> EXIT within 24 hours.
+
+   - Exit 2 (Mechanical Stop): 20d below 50d AND 200d turning down -> EXIT
+
+     100%.
+
+   - Partial Trim: 20d below 50d while 200d is still up -> REDUCE 50%.
+
+   - What Are NOT Exits (Sanity Check):
+
+     A "Bad Monday," a "Factor V new high," "Breadth RSI < 25," or a "VIX
+
+     spike while Gate 1 is green" are explicitly NOT exit triggers on their own.
+
+   - Exit Example:
+
+     Suppose a stock has a rough Monday and VIX spikes to 26, but Gate 1 is
+
+     completely green and 20d is still above 50d. Checking the sanity list
+
+     reminds you this is noise, not an exit. Later, however, 20d crosses below
+
+     50d and 200d turns down—that meets the mechanical stop rule for a clean
+
+     exit.
+
+
+
+--------------------------------------------------------------------------------
+
+5. INDIVIDUAL STOCK SPEEDOMETERS: MULTI-TIMEFRAME RSI, CROSSOVERS & TABLE FIELDS
+
+--------------------------------------------------------------------------------
+
+Your constituent RSI table tracks individual stocks across four RSI windows,
+
+compares them to SPY, measures trend spreads and momentum slopes, classifies
+
+crossovers ("intercepts"), and filters out noise.
+
+
+
+A. The Four RSI Timeframes
+
+   - RSI 14d (~3 trading weeks): Fast tactical swing gauge. < 30 is often
+
+     watched as short-term oversold/pullback territory; > 70 as stretched/
+
+     overbought.
+
+   - RSI 20d (~1 trading month): Smooths single-week news spikes to show whether
+
+     a move has multi-week follow-through.
+
+   - RSI 50d (~1 quarter): Intermediate trend gauge and the primary moving-
+
+     style RSI line compared against the 200d RSI.
+
+   - RSI 200d (~10 months): Long-term baseline (> 52 generally constructive/
+
+     bullish, 48–52 neutral/transitional, < 48 weaker/bearish).
+
+
+
+B. What Happens When One RSI Goes Above or Dips Below Another
+
+   1. Faster RSI Goes ABOVE Slower RSI (e.g., 14d > 20d, 20d > 50d, or 50d > 200d):
+
+      - What it means: Recent momentum over the shorter window is stronger than
+
+        the longer window—buying pressure is picking up or recovering relative
+
+        to the prior trend.
+
+      - When 50d RSI crosses ABOVE 200d RSI ("50d_cross_above_200d"):
+
+        The quarterly momentum gauge overtakes the 10-month baseline. It is
+
+        most constructive when happening near or above 50 with a steady/rising
+
+        200d line and expanding spread—not when 50d merely ticks up inside
+
+        sideways chop or below 42 while 200d is falling hard.
+
+      - Example (Bullish Cross): A stock's 50d RSI rises from 49.4 to 51.8
+
+        while its 200d RSI is 50.6, lifting 50d above 200d as momentum
+
+        improves.
+
+   2. Faster RSI DIPS BELOW Slower RSI (e.g., 14d < 20d, 20d < 50d, or 50d < 200d):
+
+      - What it means: Recent momentum over the shorter window has cooled or
+
+        weakened faster than the longer window—either a healthy pullback inside
+
+        an uptrend or fading trend strength.
+
+      - When 14d dips below 20d or 50d while 50d and 200d stay > 50:
+
+        Often a *pullback inside an uptrend* (a dip/reset to watch rather than
+
+        automatic structural ruin).
+
+      - When 50d RSI dips BELOW 200d RSI ("50d_cross_below_200d"):
+
+        Intermediate momentum has slipped under the long-term baseline. If it
+
+        happens below 50 with weak breadth, trend pressure is turning defensive;
+
+        if 50d is just cooling from a high reading (like 65 down to 58) while
+
+        200d is still strong, it can simply be momentum cooling off from overbought
+
+        levels.
+
+      - Example (Pullback vs. Breakdown): A leader with 200d RSI at 57 sees
+
+        14d RSI dip from 64 to 33 (below 20d and 50d) on a two-week breather
+
+        -> short-term dip in an uptrend. By contrast, a stock with 200d RSI at
+
+        45 sees 50d RSI drop from 46.2 to 43.8 (below 200d) -> weakening
+
+        intermediate trend below the 50 midline.
+
+
+
+C. Composite Signal Tags (Signal_Tag)
+
+   1. Full Bullish Stack (14d > 20d > 50d > 200d, with 50d & 200d > 50)
+
+      Example: 14d = 66, 20d = 62, 50d = 58, 200d = 54. Every timeframe is
+
+      aligned upward and above the 50 midline—classic trend continuation.
+
+   2. Pullback in Uptrend (14d < 35 while 50d > 50 and 200d > 50)
+
+      Example: A strong leader dips for two weeks on mild profit-taking
+
+      (14d = 31), while its quarterly (50d = 54) and long-term (200d = 56)
+
+      trends stay healthy. Flags a buy-the-dip watch candidate once 14d/20d
+
+      stops falling.
+
+   3. Counter-Trend Bounce (14d > 65 while 50d < 48 and 200d < 48)
+
+      Example: A beaten-down stock jumps 10% in a week on short covering
+
+      (14d = 68), but its 50d (42) and 200d (44) are still underwater. Warns
+
+      not to mistake a relief rally for a new bull trend.
+
+   4. Compression / Coil (All 4 windows within <= 4.0 points)
+
+      Example: 14d = 51.2, 20d = 50.8, 50d = 49.5, 200d = 50.1 (total spread
+
+      1.7 points). Momentum has coiled tightly like a spring—watch for
+
+      whichever direction breaks out next.
+
+   5. Full Bearish Stack (14d < 20d < 50d < 200d, with 50d & 200d < 50)
+
+      Example: 14d = 32, 20d = 37, 50d = 43, 200d = 47. Selling pressure is
+
+      cascading across every timeframe—avoid catching a falling knife.
+
+   6. Mixed / Transitional
+
+      Example: 14d = 55, 20d = 49, 50d = 52, 200d = 51. The windows are not in
+
+      a clean stack or coil—wait for clearer alignment or confirmation.
+
+
+
+D. Crossovers ("Intercepts") & Noise Filtering
+
+   - High-Conviction Cross:
+
+     A stock's 50d RSI crosses above 200d RSI at 54.0 while the 200d line is
+
+     sloping upward and the spread widens past 3.5 points -> Tagged
+
+     "High Conviction".
+
+   - 50-Line Chop Trap (Filtered Out):
+
+     50d RSI (50.4) crosses 200d RSI (49.8) inside the 47.5–52.5 sideways zone
+
+     with only a 0.6-point spread -> Tagged "Superficial / Noise" so you don't
+
+     trade sideways drift.
+
+   - Dead-Cat Cross (Filtered Out):
+
+     50d RSI crosses above 200d RSI at 39.0 while the 200d baseline is still
+
+     falling steeply (slope < -0.5) -> Tagged "Superficial / Noise".
+
+   - Single-Shock Distortion (Filtered Out):
+
+     A stock misses earnings by 1% and drops for two days, pushing 14d RSI to
+
+     26 while 20d RSI stays calm at 49 -> Tagged "Superficial / Noise".
+
+
+
+E. Additional Table & Pipeline Indicators (From Your Constituent Exports)
+
+   - Ticker, Sector & Close: The stock symbol, GICS sector group, and latest
+
+     closing price used to calculate RSI.
+
+   - vs SPY, vs SPY 20d, vs SPY 50d, vs SPY 200d: Stock RSI minus SPY's RSI on
+
+     that same window. Positive means the stock's RSI is higher than the S&P
+
+     500's (relative momentum strength); negative means it is lower/weaker
+
+     than SPY on that timeframe.
+
+     Example: A stock has RSI 14d = 38 while SPY 14d RSI = 52 -> "vs SPY" is
+
+     -14.0, meaning the stock's short-term momentum is lagging SPY by 14 RSI
+
+     points.
+
+   - Spread_50_200: `RSI 50d - RSI 200d`. Positive means the 50d RSI is above
+
+     the 200d RSI; negative means 50d RSI is below 200d RSI. Larger absolute
+
+     values show a wider gap between intermediate and long-term momentum.
+
+   - Days_In_Current_Regime (Days in Current Trend): How many consecutive
+
+     trading days `RSI 50d` has stayed above (or below) `RSI 200d`. A streak
+
+     of `1` or `2` days is brand new and more prone to flipping back; a streak
+
+     of `25` days is an established trend state.
+
+   - Intercept_Event, Intercept_Level & Intercept_Why: Names the crossover
+
+     event (such as `50d_cross_above_200d`, `50d_cross_below_200d`,
+
+     `20d_cross_50d`, `14d_cross_20d`, or `None`), gives the approximate RSI
+
+     level where it happened, and explains why in plain words.
+
+   - Signal_Summary & Signal_Action: Short takeaway of what the current setup
+
+     means and what action or watch condition fits it.
+
+   - Signal_Quality & Ignored_Reason: Ranks signals into `High Conviction`,
+
+     `Early / Watch`, or `Superficial / Noise` (hidden by default in the table),
+
+     and `Ignored_Reason` explains why a signal was flagged as noise.
+
+   - Breadth_Alignment: Shows whether the stock's trend lines up with broader
+
+     market/sector breadth (such as moving with a macro tailwind or headwind,
+
+     showing relative strength despite weak breadth, or experiencing an isolated
+
+     stock-specific drop).
+
+   - Data_Status & Bars_Available: Tells you how much price history was loaded
+
+     and whether the row is `OK` (fresh history available), `Stale` (date lags
+
+     behind the latest run date), `Partial_History` (fewer bars than the full
+
+     history target), or `Missing` (no price bars loaded—so do not mistake a
+
+     blank/missing row for a real trading signal).
+
+
+
+--------------------------------------------------------------------------------
+
+6. RENATO MEETING NOTES, PRICE MOVING AVERAGES & HISTORICAL PERSPECTIVE
+
+--------------------------------------------------------------------------------
+
+Notes from your discussion with Renato on trend breaks, moving-average
+
+crossovers, breadth extremes, interest rates, financial conditions, and
+
+historical market episodes that put these mechanics into perspective.
+
+
+
+A. Price Moving Averages & Trend Breaks (Copper/Gold, Stocks & TSM)
+
+   - Breaking the 20-Day MA (1st Warning Sign):
+
+     Price slipping below its ~1-month (20-day) moving average is the earliest
+
+     tactical warning that short-term momentum is cooling or rolling over. On
+
+     its own, it can be a normal pullback—not yet a full trend failure.
+
+   - Breaking the 50-Day MA (Intermediate Trend Test):
+
+     Price dropping below its ~1-quarter (50-day) moving average shows the
+
+     intermediate uptrend is under real pressure and buyers are losing control
+
+     of pullbacks.
+
+   - When the 20-Day & 50-Day MAs Cross (Major Signal):
+
+     When the faster 20-day MA crosses below the slower 50-day MA, short-term
+
+     weakness has lasted long enough to shift the intermediate trend posture
+
+     defensively (and conversely, a 20d crossing above 50d signals improving
+
+     intermediate momentum).
+
+   - Copper/Gold Ratio Trend Breaks:
+
+     Applying the 20d break, 50d break, and 20d/50d cross lens to the
+
+     Copper/Gold ratio helps track whether industrial growth/risk appetite is
+
+     holding up or rolling over into caution.
+
+   - TSM Upward Slope & Action Item (Renato's 50-Stock List):
+
+     Watching Taiwan Semiconductor (TSM) for an upward slope highlights
+
+     semiconductor/AI supply-chain leadership and momentum health. Action item:
+
+     ask Renato for his list of 50 stocks so you can compare his core names
+
+     against your multi-timeframe RSI, moving-average, and gate signals.
+
+
+
+B. RSI, Distance from 200-Day MA & The "20% Under 200d MA" Bottom Rule
+
+   - RSI vs. Distance from 200-Day MA:
+
+     RSI measures the internal speed/balance of up vs. down moves, while
+
+     distance from the 200-day moving average measures how far price has
+
+     stretched above or below its long-term trend line (and how much snapback
+
+     or mean-reversion room exists).
+
+   - Only ~20% of Stocks Under the 200d MA as a Bottom Sign:
+
+     When only around 20% of stocks are below their 200-day moving average
+
+     (meaning roughly 80% are still above it), broad market participation is
+
+     strong—pullbacks in that setting are much more likely to mark a healthy
+
+     bottom/reset rather than a deep bear market where most stocks are broken.
+
+
+
+C. 2-Year Real vs. Nominal Rates, Hawkish Fed vs. Deflation & Financial Conditions
+
+   - 2-Year Real & Nominal Rates Falling = Bullish / Forward Fed Signal:
+
+     Markets are forward-looking and usually price shifts in growth and policy
+
+     before the Federal Reserve changes its official message. When 2-year
+
+     nominal rates and especially 2-year *real* (inflation-adjusted) rates
+
+     start coming down, it often signals easing rate expectations ahead of a
+
+     less restrictive Fed—a constructive tailwind when paired with healthy
+
+     credit/macro safety.
+
+   - Fed Still Hawkish While Data Shows Deflation / Disinflation:
+
+     Central banks often sound hawkish or hold tight policy even after
+
+     economic growth or price pressures begin cooling/deflating. Watching the
+
+     gap between a hawkish Fed tone and cooling/deflationary data helps you
+
+     avoid assuming policy will stay tight forever once disinflation takes hold.
+
+   - Weaker (Tighter) Financial Conditions:
+
+     When financial conditions weaken, borrowing costs, credit spreads, dollar
+
+     strength, or market swings tighten liquidity—making leveraged or fragile
+
+     setups more vulnerable even if headline news looks calm.
+
+
+
+D. Real-Life Historical Examples That Put These Ideas into Perspective
+
+   1. 2022 Rate-Hike & Tightening Cycle (Hawkish Fed & Tighter Financial Conditions):
+
+      As the Fed aggressively raised interest rates to fight high inflation,
+
+      2-year nominal and real yields surged and financial conditions tightened
+
+      sharply. High-multiple growth and long-duration assets faced heavy
+
+      headwinds while defensive/value and cash-flow protection mattered far
+
+      more—illustrating why rising rates and tighter financial conditions
+
+      pressure risk assets.
+
+   2. Late-2023 Bond-Yield Peak & Pivot Shift (Rates Rolling Over Ahead of the Fed):
+
+      In autumn 2023, Treasury yields spiked to multi-year highs and then
+
+      rolled over as inflation cooled and markets began pricing in future rate
+
+      cuts before the Fed formally pivoted to cutting rates in 2024—a classic
+
+      example of bond yields moving ahead of official Fed policy.
+
+   3. 2020 COVID Shock vs. Rebound (Extreme Breadth Washout & Rapid Policy/Liquidity Shift):
+
+      In early 2020, credit spreads blew out, volatility spiked, and broad
+
+      breadth collapsed before aggressive monetary and fiscal support and
+
+      improving breadth fueled a sharp recovery—showing how quickly macro
+
+      safety and breadth extremes can flip from crisis to recovery.
+
+   4. AI / Semiconductor Leadership & Pullbacks (TSM, Mega-Cap Concentration & 20d/50d Breaks):
+
+      During strong AI/semiconductor cycles, leaders like TSM and mega-cap
+
+      tech can trend higher with upward slopes for extended stretches, while
+
+      routine pullbacks first test the 20-day MA, then the 50-day MA, and only
+
+      signal deeper trend erosion when crossovers and broader breadth confirm
+
+      the shift.

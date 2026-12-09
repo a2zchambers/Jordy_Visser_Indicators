@@ -1,0 +1,340 @@
+{
+  "batch_number": 12,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:40:07.770538+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "Luca Mining Q3 Adjusted Earnings Rises YoY",
+        "pub_date": "2026-11-30 15:57 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/luca-mining-q3-adjusted-earnings-155716562.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "mining"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "short_or_blocked"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "MT Newswires",
+        "credibility_tier": "Medium",
+        "credibility_note": "Financial wire headlines/briefs; verify primary filings or releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": -2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Full article body not fetched or too short",
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "Full article text not fetched (short_or_blocked). Headline only: Luca Mining Q3 Adjusted Earnings Rises YoY",
+      "signal_evidence": {
+        "macro": [
+          "Insufficient full text fetched"
+        ],
+        "market": [
+          "Insufficient full text fetched"
+        ],
+        "economy": [
+          "Insufficient full text fetched"
+        ],
+        "households": [
+          "Insufficient full text fetched"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 16,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Body text unavailable; headline context only: Luca Mining Q3 Adjusted Earnings Rises YoY",
+        "core_mechanics_and_details": "No additional body paragraphs extracted.",
+        "implications_and_risks": "Evaluate downstream impact on pricing, credit/rate sensitivity, and demand durability.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "CEO.CA's Inside the Boardroom: Honey Badger Silver is More Than One Silver Mine Restart",
+        "pub_date": "2026-11-30 15:54 UTC",
+        "live_age_days": 0.16,
+        "url": "https://finance.yahoo.com/markets/commodities/articles/ceo-cas-inside-boardroom-honey-155400442.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "store_keywords": [
+          "mine"
+        ],
+        "matched_topics": [
+          "oil_mines_commodities_copper"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "TMX Newsfile",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'TMX Newsfile' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 5,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Toronto, Ontario--(Newsfile Corp. - November 30, 2026) - CEO.CA (\"CEO.CA\") , the leading investor social network in junior resource and venture stocks, shares exclusive updates with CEOs of junior mining explorers. Founded in 2012, CEO.CA, a wholly owned subsidiary of EarthLabs, Inc.",
+      "signal_evidence": {
+        "macro": [
+          "Factors that could cause actual results to differ materially from such forward-looking information include, but are not limited to, capital and operating costs varying significantly from estimates, the preliminary nature of metallurgical test results, delays in obtaining or failures to obtain requir"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 763,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Toronto, Ontario--(Newsfile Corp. - November 30, 2026) - CEO.CA (\"CEO.CA\") , the leading investor social network in junior resource and venture stocks, shares exclusive updates with CEOs of junior mining explorers.",
+        "core_mechanics_and_details": "Founded in 2012, CEO.CA, a wholly owned subsidiary of EarthLabs, Inc. , is one of the most popular free financial websites and apps in Canada and for investors globally - with industry leading audience engagement and mobile functionality. Millions of people visit CEO.CA each year to connect with investors from around the world, share knowledge and view impactful stories about stocks, commodities, and emerging companies. Meet the Executive Shaping the Mining Landscape 'Inside the Boardroom' is more than just an interview series - it's a chance to gain firsthand knowledge from industry leaders, understanding their vision, challenges, and strategy.",
+        "implications_and_risks": "We caught up with Chad Williams, Chairman and CEO of Honey Badger Silver Inc. (TSXV: TUF) (OTCQB: HBEIF) (FSE: 1QA), to discuss the planned phased restart of the fully permitted PC Silver mine in the Northwest Territories. Williams discusses mill restart estimates, funding considerations and the broader portfolio, including germanium identified at Nanisivik in Nunavut. See what investors have to say about the company: https://ceo.ca/tuf .",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "New law changes some terms around claiming Social Security to help seniors better understand options",
+        "pub_date": "2026-11-30 15:50 UTC",
+        "live_age_days": 0.16,
+        "url": "https://finance.yahoo.com/economy/article/new-law-changes-some-terms-around-claiming-social-security-to-help-seniors-better-understand-options-155050469.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "law"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Yahoo Finance",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Yahoo Finance' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 9,
+        "matched_signal_buckets": 3,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "A majority of working Americans start their Social Security benefits before they can get the biggest monthly checks for years to come. The Claiming Age Clarity Act﻿ tweaks three terms the Social Security Administration (SSA) has used on its website and in other communications to describe the ages at which people can claim monthly benefits. It requires new language explaining how your claiming age affects your monthly payments.",
+      "signal_evidence": {
+        "macro": [
+          "The upside of delaying Social Security until at least your full retirement age — if you don't need the money to pay the bills right now — is that the larger benefit you get by waiting is guaranteed, risk-free from market slumps, and delivers an automatic annual inflation adjustment."
+        ],
+        "market": [
+          "The size of your Social Security check depends on your work history, lifetime earnings, retirement age, and the year you start claiming benefits."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "A majority of working Americans start their Social Security benefits before they can get the biggest monthly checks for years to come.",
+          "The Claiming Age Clarity Act﻿ tweaks three terms the Social Security Administration (SSA) has used on its website and in other communications to describe the ages at which people can claim monthly benefits."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 685,
+        "key_figures_and_terms": [
+          "30%",
+          "8%",
+          "$2,000",
+          "$25,000"
+        ],
+        "opening_and_context": "A majority of working Americans start their Social Security benefits before they can get the biggest monthly checks for years to come. The Claiming Age Clarity Act﻿ tweaks three terms the Social Security Administration (SSA) has used on its website and in other communications to describe the ages at which people can claim monthly benefits.",
+        "core_mechanics_and_details": "It requires new language explaining how your claiming age affects your monthly payments. Nothing changes regarding Social Security eligibility, the size of benefits, or how that amount is calculated. \"Deciding when to apply for Social Security is one of the most important financial decisions people can make, but confusing language means many are making that choice without the full picture,\" according to Bill Sweeney, AARP's senior vice president of government affairs. The size of your Social Security check depends on your work history, lifetime earnings, retirement age, and the year you start claiming benefits. You can begin as early as age 62, but doing so reduces the amount you receive by up to 30% compared with what it would be at your full retirement age (FRA).",
+        "implications_and_risks": "For anyone born in 1960 or later, your full retirement age is 67. Read more: How much do you really need to save for retirement? If you push back benefits from your full retirement age until age 70, you earn delayed retirement credits. Those come to roughly an 8% increase for each year until you hit 70, when the credits stop accruing.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Global Rent-to-Own (RTO) Market Size, Share, Trends, and Forecast 2026-2031 | Virtual Lease-to-Own and Asia Pacific Growth Propel Market to US$ 20.8 Billion by 2031",
+        "pub_date": "2026-11-30 15:50 UTC",
+        "live_age_days": 0.16,
+        "url": "https://finance.yahoo.com/real-estate/articles/global-rent-own-rto-market-155000512.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "labor_housing_indirect",
+          "world_geopolitics"
+        ],
+        "store_keywords": [
+          "asia",
+          "rent"
+        ],
+        "matched_topics": [
+          "labor_housing_indirect",
+          "politics_policy_taxes",
+          "world_geopolitics"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 1,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Press release / wire distribution",
+          "Niche / non-US regional or market-sizing item"
+        ]
+      },
+      "article_summary": "Virtual lease-to-own expansion, flexible credit access and Asia Pacific growth drive demand, while furniture leads and top players dominate a concentrated market. 30, 2026 (GLOBE NEWSWIRE) -- \"Global Rent-To-Own (RTO) Market: Industry Intelligence Report 2026 Edition\" has been added to ResearchAndMarkets.com's offering. The Global Rent-To-Own (RTO) Market is valued at US$ 14.8 Billion in 2025 and is forecast to reach US$ 20.8 Billion by 2031, representing a 5.8% CAGR during 2026-2031.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "30, 2026 (GLOBE NEWSWIRE) -- \"Global Rent-To-Own (RTO) Market: Industry Intelligence Report 2026 Edition\" has been added to ResearchAndMarkets.com's offering.",
+          "The Global Rent-To-Own (RTO) Market is valued at US$ 14.8 Billion in 2025 and is forecast to reach US$ 20.8 Billion by 2031, representing a 5.8% CAGR during 2026-2031."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 814,
+        "key_figures_and_terms": [
+          "$ 14.8 Billion",
+          "$ 20.8 Billion",
+          "5.8%",
+          "84%",
+          "$ 11.81 billion",
+          "10.9%",
+          "34.0%",
+          "22.0%",
+          "20.0%",
+          "46.0%",
+          "42.0%",
+          "73%",
+          "55%",
+          "11%",
+          "$ 1.2 Billion",
+          "$ 4.70",
+          "$ 2.41 Billion"
+        ],
+        "opening_and_context": "Virtual lease-to-own expansion, flexible credit access and Asia Pacific growth drive demand, while furniture leads and top players dominate a concentrated market. 30, 2026 (GLOBE NEWSWIRE) -- \"Global Rent-To-Own (RTO) Market: Industry Intelligence Report 2026 Edition\" has been added to ResearchAndMarkets.com's offering.",
+        "core_mechanics_and_details": "The Global Rent-To-Own (RTO) Market is valued at US$ 14.8 Billion in 2025 and is forecast to reach US$ 20.8 Billion by 2031, representing a 5.8% CAGR during 2026-2031. According to the report, growth is being supported by the expanding availability of virtual lease-to-own services across retail and e-commerce channels. Demand also remains strong among consumers with limited access to conventional credit who are seeking flexible purchasing options for furniture, electronics, appliances and other household goods. North America maintains a dominant market position , accounting for 84% of global revenue in 2025. The United States leads the region with a market value of US$ 11.81 billion, supported by an established Rent-To-Own retail network, extensive virtual lease-to-own adoption and a large customer base.",
+        "implications_and_risks": "While North America remains the principal revenue contributor, Asia Pacific is projected to record the fastest expansion. The region is expected to grow at a 10.9% CAGR, with India and Indonesia emerging as important markets as consumer demand, retail access and alternative payment solutions continue to develop. Furniture remains the leading product category , generating 34.0% of market revenue. Consumer electronics represent 22.0%, while appliances account for 20.0%.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Toll Brothers Fiscal 2027 Earnings Likely to Miss Estimates Amid Lower Home Deliveries, Margin Pressure, Oppenheimer Says",
+        "pub_date": "2026-11-30 15:50 UTC",
+        "live_age_days": 0.16,
+        "url": "https://finance.yahoo.com/real-estate/articles/toll-brothers-fiscal-2027-earnings-155035431.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "fiscal"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "short_or_blocked"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "MT Newswires",
+        "credibility_tier": "Medium",
+        "credibility_note": "Financial wire headlines/briefs; verify primary filings or releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": -2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Full article body not fetched or too short",
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "Full article text not fetched (short_or_blocked). Headline only: Toll Brothers Fiscal 2027 Earnings Likely to Miss Estimates Amid Lower Home Deliveries, Margin Pressure, Oppenheimer Says",
+      "signal_evidence": {
+        "macro": [
+          "Insufficient full text fetched"
+        ],
+        "market": [
+          "Insufficient full text fetched"
+        ],
+        "economy": [
+          "Insufficient full text fetched"
+        ],
+        "households": [
+          "Insufficient full text fetched"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 16,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Body text unavailable; headline context only: Toll Brothers Fiscal 2027 Earnings Likely to Miss Estimates Amid Lower Home Deliveries, Margin Pressure, Oppenheimer Says",
+        "core_mechanics_and_details": "No additional body paragraphs extracted.",
+        "implications_and_risks": "Evaluate downstream impact on pricing, credit/rate sensitivity, and demand durability.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    }
+  ]
+}

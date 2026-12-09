@@ -1,0 +1,170 @@
+{
+  "fetched_at": "2026-11-14T03:19:33.905543+00:00",
+  "source": "download.pdf (Morningstar fact sheet)",
+  "index_name": "Morningstar LSTA US Leveraged Loan TR USD",
+  "index_details": {
+    "launch_date": "Dec-31-2000",
+    "performance_start_date": "Dec-01-1996",
+    "rebalance_frequency": "Weekly",
+    "reconstitution_frequency": "Weekly",
+    "weighing_scheme": "Market Capitalization",
+    "morningstar_id": "F00001EACT",
+    "asset_class": "Fixed Income",
+    "base_currency": "US Dollar",
+    "return_type": "Total Return",
+    "par_amount_mn": 1408918.0,
+    "market_value_mn": 1375252.0,
+    "data_as_of": "October 31, 2026"
+  },
+  "annual_returns_pct": {
+    "index": {
+      "2016": 10.16,
+      "2017": 4.12,
+      "2018": 0.44,
+      "2019": 8.64,
+      "2020": 3.12,
+      "2021": 5.2,
+      "2022": -0.77,
+      "2023": 13.32,
+      "2024": 8.95,
+      "2025": 5.9,
+      "2026": 3.06
+    },
+    "ir_index": {
+      "2016": 5.07,
+      "2017": 4.85,
+      "2018": 5.57,
+      "2019": 6.15,
+      "2020": 4.98,
+      "2021": 4.09,
+      "2022": 5.76,
+      "2023": 9.54,
+      "2024": 9.41,
+      "2025": 8.06,
+      "2026": 6.15
+    },
+    "pr_index": {
+      "2016": 4.84,
+      "2017": -0.69,
+      "2018": -4.86,
+      "2019": 2.35,
+      "2020": -1.77,
+      "2021": 1.07,
+      "2022": -6.17,
+      "2023": 3.46,
+      "2024": -0.42,
+      "2025": -1.99,
+      "2026": -2.91
+    }
+  },
+  "quarterly_returns_pct": {
+    "2021": {
+      "q1": 1.78,
+      "q2": 1.47,
+      "q3": 1.11,
+      "q4": 0.75,
+      "total": 5.2
+    },
+    "2022": {
+      "q1": -0.1,
+      "q2": -4.46,
+      "q3": 1.31,
+      "q4": 2.62,
+      "total": -0.77
+    },
+    "2023": {
+      "q1": 3.23,
+      "q2": 3.15,
+      "q3": 3.46,
+      "q4": 2.87,
+      "total": 13.32
+    },
+    "2024": {
+      "q1": 2.46,
+      "q2": 1.9,
+      "q3": 2.04,
+      "q4": 2.27,
+      "total": 8.95
+    },
+    "2025": {
+      "q1": 0.48,
+      "q2": 2.32,
+      "q3": 1.77,
+      "q4": 1.22,
+      "total": 5.9
+    },
+    "2026": {
+      "q1": -0.55,
+      "q2": 1.88,
+      "q3": 1.95,
+      "q4": null,
+      "total": null
+    }
+  },
+  "trailing_returns_pct": {
+    "1_mo": -0.22,
+    "3_mo": 0.93,
+    "6_mo": 2.32,
+    "1_yr": 4.09,
+    "3_yr_ann": 6.96,
+    "5_yr_ann": 6.09,
+    "10_yr_ann": 5.27,
+    "since_inception_ann": 5.1
+  },
+  "risk": {
+    "std_dev_3y": 1.77,
+    "std_dev_5y": 3.19,
+    "std_dev_10y": 5.3,
+    "sharpe_3y": 1.33,
+    "sharpe_5y": 0.65,
+    "sharpe_10y": 0.52,
+    "max_drawdown_pct": -13.53,
+    "max_drawdown_period": "Feb-01-2020\u2013Mar-31-2020"
+  },
+  "index_stats": {
+    "yield_pct": 9.59,
+    "avg_bid_price": 94.52,
+    "covenant_light_pct": 92.96,
+    "sponsored_pct": 65.05,
+    "first_lien_pct": 99.07,
+    "wtd_avg_spread_bps": 307.0
+  },
+  "portfolio": {
+    "credit_quality_pct": {
+      "BBB": 7.18,
+      "BB": 23.54,
+      "CCC": 4.72,
+      "CC": 0.08,
+      "A": 0.0,
+      "B": 61.85,
+      "C": 0.02,
+      "D": 0.08,
+      "NR": 2.53
+    },
+    "domicile_pct": {
+      "US": 83.85,
+      "GB": 5.76,
+      "CA": 3.04,
+      "NL": 1.31,
+      "IE": 1.11,
+      "DE": 1.07,
+      "FR": 0.97,
+      "CH": 0.67,
+      "ES": 0.52,
+      "LU": 0.33
+    },
+    "sector_pct": {
+      "Consumer Discretionary Distribution & Retail": 3.08,
+      "Health Care Equipment & Services": 8.31,
+      "Commercial & Professional Services": 7.39,
+      "Software & Services": 14.78,
+      "Capital Goods": 12.32,
+      "Consumer Services": 7.86,
+      "Financial Services": 6.87,
+      "Media & Entertainment": 6.27,
+      "Materials": 7.18,
+      "Insurance": 4.09,
+      "Others": 21.85
+    }
+  }
+}

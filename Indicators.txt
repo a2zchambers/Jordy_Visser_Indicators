@@ -1,0 +1,283 @@
+================================================================================
+
+MACRO REGIME & EQUITY FACTOR DASHBOARD — INDICATORS & DATA SOURCES
+
+================================================================================
+
+
+
+--------------------------------------------------------------------------------
+
+1. UNIVERSE & BENCHMARK
+
+--------------------------------------------------------------------------------
+
+[1] S&P 500 Constituents (~500-503 tickers)
+
+    - Logic/Metric : Base equity universe for RSI, breadth, execution candidates,
+
+                     and 200d MA entry checks
+
+    - Data Source  : GitHub datasets/s-and-p-500-companies (constituents.csv) +
+
+                     yfinance / market data API
+
+    - Cadence      : Daily / Constituent changes
+
+
+
+[2] S&P 500 Index / SPY
+
+    - Logic/Metric : Benchmark price, 20d/50d/200d MAs, YoY return, and
+
+                     reference RSI
+
+    - Data Source  : yfinance (^GSPC / SPY) or brokerage / market data feed
+
+    - Cadence      : Daily
+
+
+
+--------------------------------------------------------------------------------
+
+2. GATE 0 — REGIME CHECK
+
+--------------------------------------------------------------------------------
+
+[3] Mag7 + NVDA + AVGO % of S&P Market Cap
+
+    - Logic/Metric : Concentration / leadership share of AAPL, MSFT, GOOGL,
+
+                     AMZN, META, NVDA, TSLA (or Mag7 + NVDA + AVGO) relative
+
+                     to S&P 500 market cap
+
+    - Data Source  : Market cap / shares-outstanding feed (yfinance / SEC
+
+                     filings / index provider)
+
+    - Cadence      : Daily
+
+
+
+[4] Factor V Regime & "Factor V falling from highs" (CP7)
+
+    - Logic/Metric : Custom factor series (Factor V / Visser factor composite
+
+                     & drawdown from highs)
+
+    - Data Source  : Custom Factor V calculation / AQR factor library / internal
+
+                     factor pipeline (bloomberg_data.json or factor script)
+
+    - Cadence      : Daily / Monthly
+
+
+
+[5] Copper / Gold Ratio (Also used in Gate 3)
+
+    - Logic/Metric : Relative growth-vs.-defensive macro ratio; also used in
+
+                     Gate 3 execution sizing
+
+    - Data Source  : yfinance (HG=F Copper futures / GC=F Gold futures, or
+
+                     CPER / GLD ETFs)
+
+    - Cadence      : Daily
+
+
+
+[6] DXY 20-Day MA
+
+    - Logic/Metric : U.S. Dollar Index spot/futures vs. its 20-day moving average
+
+    - Data Source  : yfinance (DX-Y.NYB or UUP proxy) or ICE / macro feed
+
+    - Cadence      : Daily
+
+
+
+--------------------------------------------------------------------------------
+
+3. GATE 1 — VETO (AND LOGIC)
+
+--------------------------------------------------------------------------------
+
+[7] BAA Spread (bps)
+
+    - Logic/Metric : Investment-grade Baa credit spread vs. Treasury yield
+
+                     (threshold: < 600 bps / 6.00%); 3+ consecutive red days
+
+                     triggers Gate 5 Exit 1
+
+    - Data Source  : FRED (BAA10Y — Moody's Seasoned Baa Corporate Bond Yield
+
+                     Relative to 10-Year Treasury) -> baa10y_data.json
+
+    - Cadence      : Daily
+
+
+
+[8] Initial Jobless Claims
+
+    - Logic/Metric : Weekly unemployment claims trend / threshold for Gate 1
+
+                     veto & Gate 5 exit monitoring
+
+    - Data Source  : FRED (ICSA — Initial Claims) or U.S. Department of Labor /
+
+                     macro calendar feed
+
+    - Cadence      : Weekly (Thursdays)
+
+
+
+[9] S&P 500 YoY Return
+
+    - Logic/Metric : Trailing 12-month S&P 500 price/total return
+
+    - Data Source  : Computed from ^GSPC / SPY daily closes over 252 trading
+
+                     days (yfinance)
+
+    - Cadence      : Daily
+
+
+
+[10] S&P 500 Profit Margins
+
+    - Logic/Metric : Aggregate S&P 500 operating/net profit margins
+
+    - Data Source  : S&P Dow Jones Indices / quarterly earnings & fundamental
+
+                     data feed (empsit_data.json / fundamentals feed)
+
+    - Cadence      : Quarterly
+
+
+
+--------------------------------------------------------------------------------
+
+4. GATE 2 — SCORECARD & RSI
+
+--------------------------------------------------------------------------------
+
+[11] S&P 500 Breadth RSI & Advancing %
+
+    - Logic/Metric : Aggregate / breadth RSI (e.g., 49.2), 5d direction,
+
+                     % advancing, days since < 25 (CP6)
+
+    - Data Source  : Computed across S&P 500 constituents via yfinance ->
+
+                     breadth_rsi.json
+
+    - Cadence      : Daily
+
+
+
+[12] Constituent RSI (14d, 20d, 50d, 200d) & SPY Spread
+
+    - Logic/Metric : Per-stock RSI across 14d/20d/50d/200d, vs SPY delta, and
+
+                     Oversold rel. (< -15) breadth counts
+
+    - Data Source  : Individual_Stock_RSI_3.py (14d),
+
+                     Individual_Stock_RSI_20d_3.py (20d),
+
+                     Individual_Stock_RSI_50d_3.py (50d),
+
+                     Individual_Stock_RSI_200d_3.py (200d) / sp500_rsi_pipeline.py
+
+    - Cadence      : Daily
+
+
+
+[13] Inverted Quality (QMJ) [CP5]
+
+    - Logic/Metric : Quality-Minus-Junk factor signal & Z-score (Z > 2 sigma
+
+                     extreme check)
+
+    - Data Source  : AQR Data Library (Quality Minus Junk dataset) or custom
+
+                     quality factor calculation
+
+    - Cadence      : Monthly / Daily proxy
+
+
+
+[14] Leveraged Loan Rally [CP8]
+
+    - Logic/Metric : Senior/leveraged loan price or spread momentum
+
+    - Data Source  : Leveraged loan index / ETF feed (e.g., BKLN / SRLN via
+
+                     yfinance or loan index data)
+
+    - Cadence      : Daily
+
+
+
+[15] VIX Skew (6th Month) [CP9]
+
+    - Logic/Metric : 6th-month VIX futures / 6-month volatility (VIX6M) vs.
+
+                     spot VIX / skew metric
+
+    - Data Source  : Cboe Global Markets (VIX6M / VIX term structure) ->
+
+                     vix6m_data.json
+
+    - Cadence      : Daily
+
+
+
+[16] Momentum RSI (Weekly + Monthly > 70) [CP10]
+
+    - Logic/Metric : Multi-timeframe momentum RSI on weekly and monthly bars
+
+                     exceeding 70
+
+    - Data Source  : Computed from weekly/monthly price series (yfinance with
+
+                     interval="1wk" and "1mo")
+
+    - Cadence      : Weekly / Monthly
+
+
+
+[17] VIX (Spot) (Also used in Gate 5)
+
+    - Logic/Metric : Implied volatility level (e.g., 22.0) & spike check
+
+    - Data Source  : yfinance (^VIX) or Cboe
+
+    - Cadence      : Intraday / Daily
+
+
+
+--------------------------------------------------------------------------------
+
+5. GATES 3, 4 & 5 — EXECUTION, MONITORING & STOPS
+
+--------------------------------------------------------------------------------
+
+[18] Holding Prices, 20d / 50d / 200d MAs & Entry Band (200d MA +/- 2%)
+
+    - Logic/Metric : Entry zone check, 20/50 MA alignment, 200d slope
+
+                     direction, and mechanical stop / exit triggers (EXIT 2 &
+
+                     PARTIAL)
+
+    - Data Source  : yfinance daily OHLCV for active holdings & candidates +
+
+                     position/trade log (daily_log.csv)
+
+    - Cadence      : Daily
+
+================================================================================

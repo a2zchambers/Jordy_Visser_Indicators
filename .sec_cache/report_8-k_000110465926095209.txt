@@ -1,0 +1,336 @@
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrldt="http://xbrl.org/2005/xbrldt" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:dei="http://xbrl.sec.gov/dei/2025" xmlns:us-gaap="http://fasb.org/us-gaap/2025" xmlns:us-roles="http://fasb.org/us-roles/2025" xmlns:country="http://xbrl.sec.gov/country/2025" xmlns:srt="http://fasb.org/srt/2025" xmlns:stwd="http://starwoodpropertytrust.com/20260810">
+<head>
+     <title></title>
+<meta http-equiv="Content-Type" content="text/html"/>
+</head>
+<!-- Field: Set; Name: xdx; ID: xdx_02E_US%2DGAAP%2D2025 -->
+<!-- Field: Set; Name: xdx; ID: xdx_037_stwd_starwoodpropertytrust.com_20260810 -->
+<!-- Field: Set; Name: xdx; ID: xdx_048_20260810_20260810 -->
+<!-- Field: Set; Name: xdx; ID: xdx_059_edei%2D%2DAmendmentFlag_false -->
+<!-- Field: Set; Name: xdx; ID: xdx_052_edei%2D%2DEntityCentralIndexKey_0001465128 -->
+<!-- Field: Set; Name: xdx; ID: xdx_06B_USD_1_iso4217%2D%2DUSD -->
+<!-- Field: Set; Name: xdx; ID: xdx_062_Shares_2_xbrli%2D%2Dshares -->
+<!-- Field: Set; Name: xdx; ID: xdx_06D_USDPShares_3_iso4217%2D%2DUSD_xbrli%2D%2Dshares -->
+<body style="font: 10pt Times New Roman, Times, Serif">
+<div style="display: none">
+<ix:header>
+ <ix:hidden>
+  <ix:nonNumeric contextRef="AsOf2026-08-10" id="Fact000003" name="dei:AmendmentFlag">false</ix:nonNumeric>
+  <ix:nonNumeric contextRef="AsOf2026-08-10" id="Fact000004" name="dei:EntityCentralIndexKey">0001465128</ix:nonNumeric>
+  </ix:hidden>
+ <ix:references>
+  <link:schemaRef xlink:href="stwd-20260810.xsd" xlink:type="simple"/>
+  </ix:references>
+ <ix:resources>
+    <xbrli:context id="AsOf2026-08-10">
+      <xbrli:entity>
+        <xbrli:identifier scheme="http://www.sec.gov/CIK">0001465128</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+        <xbrli:startDate>2026-08-10</xbrli:startDate>
+        <xbrli:endDate>2026-08-10</xbrli:endDate>
+      </xbrli:period>
+    </xbrli:context>
+    <xbrli:unit id="USD">
+      <xbrli:measure>iso4217:USD</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="Shares">
+      <xbrli:measure>xbrli:shares</xbrli:measure>
+    </xbrli:unit>
+    <xbrli:unit id="USDPShares">
+      <xbrli:divide>
+        <xbrli:unitNumerator>
+          <xbrli:measure>iso4217:USD</xbrli:measure>
+        </xbrli:unitNumerator>
+        <xbrli:unitDenominator>
+          <xbrli:measure>xbrli:shares</xbrli:measure>
+        </xbrli:unitDenominator>
+      </xbrli:divide>
+    </xbrli:unit>
+  </ix:resources>
+ </ix:header>
+</div>
+
+
+<p style="font-family: Times New Roman, Times, Serif; margin-top: 0pt; margin-bottom: 0pt"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 12pt; margin-bottom: 3pt; width: 100%"><div style="border-top: Black 2pt solid; border-bottom: Black 1pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="margin-top: 0pt; margin-bottom: 0pt"><b>&#160;</b></p>
+
+<p style="font: 16pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>UNITED STATES<br/>
+SECURITIES AND EXCHANGE COMMISSION</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Washington, D.C. 20549</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 16pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>FORM&#160;<span id="xdx_904_edei--DocumentType_c20260810__20260810_zI0KORMBKLK2"><ix:nonNumeric contextRef="AsOf2026-08-10" id="Fact000009" name="dei:DocumentType">8-K</ix:nonNumeric></span></b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>CURRENT REPORT</b></p>
+
+<p style="font: 12pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>Pursuant to Section&#160;13 or 15(d)&#160;of
+the Securities Exchange Act of 1934</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Date of Report (Date of earliest event reported):
+<span id="xdx_904_edei--DocumentPeriodEndDate_c20260810__20260810_zvGG9zyBenCc"><ix:nonNumeric contextRef="AsOf2026-08-10" format="ixt:datemonthdayyearen" id="Fact000010" name="dei:DocumentPeriodEndDate">August 10, 2026</ix:nonNumeric></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 18pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span id="xdx_904_edei--EntityRegistrantName_c20260810__20260810_zQ3FxlQ83a7b"><b><ix:nonNumeric contextRef="AsOf2026-08-10" id="Fact000011" name="dei:EntityRegistrantName">Starwood
+Property Trust, Inc.</ix:nonNumeric></b></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Exact name of registrant as specified in its
+charter)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table border="0" cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+<tr>
+    <td style="vertical-align: top; width: 32%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><span id="xdx_902_edei--EntityIncorporationStateCountryCode_c20260810__20260810_zRLdCMzXtTId"><ix:nonNumeric contextRef="AsOf2026-08-10" format="ixt-sec:stateprovnameen" id="Fact000012" name="dei:EntityIncorporationStateCountryCode">Maryland</ix:nonNumeric></span></b></span><br/>
+    (State or other jurisdiction of<br/>
+    incorporation)</td>
+    <td style="vertical-align: bottom; width: 2%">&#160;</td>
+    <td style="vertical-align: top; width: 32%; text-align: center"><span id="xdx_908_edei--EntityFileNumber_c20260810__20260810_zXnBgPdKqUOd" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><ix:nonNumeric contextRef="AsOf2026-08-10" id="Fact000013" name="dei:EntityFileNumber">001-34436</ix:nonNumeric></b></span><br/>
+    (Commission File Number)</td>
+    <td style="vertical-align: bottom; width: 2%">&#160;</td>
+    <td style="vertical-align: top; width: 32%; text-align: center"><span id="xdx_908_edei--EntityTaxIdentificationNumber_c20260810__20260810_zP0THBpvoMpi" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b><ix:nonNumeric contextRef="AsOf2026-08-10" id="Fact000014" name="dei:EntityTaxIdentificationNumber">27-0247747</ix:nonNumeric></b></span><br/>
+    (IRS Employer Identification No.)</td></tr>
+</table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table border="0" cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr>
+    <td style="vertical-align: top; width: 49%">
+    <p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><span id="xdx_900_edei--EntityAddressAddressLine1_c20260810__20260810_z8YpIMDyymQ2"><b><ix:nonNumeric contextRef="AsOf2026-08-10" id="Fact000015" name="dei:EntityAddressAddressLine1">2340
+    Collins Avenue</ix:nonNumeric></b></span>, <b><span id="xdx_90B_edei--EntityAddressAddressLine2_c20260810__20260810_zMQimb0TKLJi"><ix:nonNumeric contextRef="AsOf2026-08-10" id="Fact000016" name="dei:EntityAddressAddressLine2">Suite 700</ix:nonNumeric></span></b><br/><b><span id="xdx_905_edei--EntityAddressCityOrTown_c20260810__20260810_zmY0p4PC7Hk8"><ix:nonNumeric contextRef="AsOf2026-08-10" id="Fact000017" name="dei:EntityAddressCityOrTown">Miami
+    Beach</ix:nonNumeric></span></b><b>, </b><b><span id="xdx_90D_edei--EntityAddressStateOrProvince_c20260810__20260810_z31x1xiOoPuh"><ix:nonNumeric contextRef="AsOf2026-08-10" id="Fact000018" name="dei:EntityAddressStateOrProvince">FL</ix:nonNumeric></span></b></p></td>
+    <td style="vertical-align: bottom; width: 2%">&#160;</td>
+    <td style="vertical-align: bottom; width: 49%; text-align: center"><b><span id="xdx_90C_edei--EntityAddressPostalZipCode_c20260810__20260810_z1fVmOpGG4F9" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="AsOf2026-08-10" id="Fact000019" name="dei:EntityAddressPostalZipCode">33139</ix:nonNumeric></span><b></b></b></td></tr>
+  <tr>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">(Address of principal</span></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top; text-align: center">&#8239;(Zip Code)</td></tr>
+  <tr>
+    <td style="vertical-align: top; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">executive offices)</span></td>
+    <td style="vertical-align: bottom">&#160;</td>
+    <td style="vertical-align: top; text-align: center">&#160;</td></tr>
+  </table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">Registrant's telephone number, including area code:
+<b>(<span id="xdx_90B_edei--CityAreaCode_c20260810__20260810_zQyc7HdgCsZ6"><ix:nonNumeric contextRef="AsOf2026-08-10" id="Fact000020" name="dei:CityAreaCode">305</ix:nonNumeric></span>) <span id="xdx_90F_edei--LocalPhoneNumber_c20260810__20260810_zg2jYBepGaJa"><ix:nonNumeric contextRef="AsOf2026-08-10" id="Fact000021" name="dei:LocalPhoneNumber">695-5500</ix:nonNumeric></span></b>&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">(Former name or former address, if changed since
+last report.)</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: left">Check the appropriate box below if the Form&#160;8-K filing is intended
+to simultaneously satisfy the filing obligation of the registrant under any of the following provisions:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font-size: 10pt; margin-top: 0; margin-bottom: 0; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0.25in; text-align: left"><span id="xdx_908_edei--WrittenCommunications_c20260810__20260810_zNPz2fbzVRnk" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-08-10" format="ixt:booleanfalse" id="Fact000022" name="dei:WrittenCommunications">&#168;</ix:nonNumeric></span></td><td style="text-align: justify">Written
+                                            communications pursuant to Rule&#160;425 under the Securities Act (17 CFR 230.425)</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font-size: 10pt; margin-top: 0; margin-bottom: 0; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0.25in; text-align: left"><span id="xdx_901_edei--SolicitingMaterial_c20260810__20260810_zQedAKC0Cm3k" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-08-10" format="ixt:booleanfalse" id="Fact000023" name="dei:SolicitingMaterial">&#168;</ix:nonNumeric></span></td><td style="text-align: justify">Soliciting
+                                            material pursuant to Rule&#160;14a-12 under the Exchange Act (17 CFR 240.14a-12)</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font-size: 10pt; margin-top: 0; margin-bottom: 0; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0.25in; text-align: left"><span id="xdx_903_edei--PreCommencementTenderOffer_c20260810__20260810_ziKs9WUsfOCj" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-08-10" format="ixt:booleanfalse" id="Fact000024" name="dei:PreCommencementTenderOffer">&#168;</ix:nonNumeric></span></td><td style="text-align: justify">Pre-commencement
+                                            communications pursuant to Rule&#160;14d-2(b)&#160;under the Exchange Act (17 CFR 240.14d-2(b))</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font-size: 10pt; margin-top: 0; margin-bottom: 0; width: 100%"><tr style="vertical-align: top; text-align: justify">
+<td style="width: 0.25in; text-align: left"><span id="xdx_90D_edei--PreCommencementIssuerTenderOffer_c20260810__20260810_zBbKXHb30bEj" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-08-10" format="ixt:booleanfalse" id="Fact000025" name="dei:PreCommencementIssuerTenderOffer">&#168;</ix:nonNumeric></span></td><td style="text-align: justify">Pre-commencement
+                                            communications pursuant to Rule&#160;13e-4(c)&#160;under the Exchange Act (17 CFR 240.13e-4(c))</td>
+</tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">Securities registered pursuant to Section&#160;12(b)&#160;of the Act:</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table border="0" cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+<tr style="vertical-align: bottom">
+    <td style="border-top: Black 1pt solid; border-bottom: Black 1pt solid; border-left: Black 1pt solid; vertical-align: bottom; border-image: none; width: 37%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Title&#160;of&#160;each&#160;class</b></span></td>
+    <td style="border-top: Black 1pt solid; border-bottom: Black 1pt solid; border-left: Black 1pt solid; vertical-align: bottom; border-image: none; width: 30%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Trading<br/>
+    Symbol(s)</b></span></td>
+    <td style="border: Black 1pt solid; vertical-align: bottom; border-image: none; width: 33%; text-align: center"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><b>Name&#160;of&#160;each&#160;exchange&#160;on&#160;which
+    registered</b></span></td></tr>
+<tr style="vertical-align: top">
+    <td style="border-bottom: Black 1pt solid; border-left: Black 1pt solid; text-align: center"><span id="xdx_902_edei--Security12bTitle_c20260810__20260810_zPocQGkFnUWc" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="AsOf2026-08-10" id="Fact000026" name="dei:Security12bTitle">Common
+    stock, $0.01 par value per share</ix:nonNumeric></span></td>
+    <td style="border-bottom: Black 1pt solid; border-left: Black 1pt solid; text-align: center"><span id="xdx_909_edei--TradingSymbol_c20260810__20260810_z6BqPjPfogl9" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="AsOf2026-08-10" id="Fact000027" name="dei:TradingSymbol">STWD</ix:nonNumeric></span></td>
+    <td style="border-right: Black 1pt solid; border-bottom: Black 1pt solid; border-left: Black 1pt solid; text-align: center"><span id="xdx_906_edei--SecurityExchangeName_c20260810__20260810_z0lXqWUu941c" style="font-family: Times New Roman, Times, Serif; font-size: 10pt"><ix:nonNumeric contextRef="AsOf2026-08-10" format="ixt-sec:exchnameen" id="Fact000028" name="dei:SecurityExchangeName">New
+    York Stock Exchange</ix:nonNumeric></span></td></tr>
+</table>
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: left">Indicate by check mark whether the registrant is an emerging growth
+company as defined in Rule&#160;405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule&#160;12b-2 of the Securities
+Exchange Act of 1934 (&#167;240.12b-2 of this chapter). <span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Emerging
+growth company </span><span id="xdx_906_edei--EntityEmergingGrowthCompany_c20260810__20260810_zA5QyE1Hftgi" style="font-family: Wingdings"><ix:nonNumeric contextRef="AsOf2026-08-10" format="ixt:booleanfalse" id="Fact000029" name="dei:EntityEmergingGrowthCompany">&#168;</ix:nonNumeric></span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="margin: 0pt 0; text-align: left; font-size: 10pt"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">If an emerging growth
+company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or
+revised financial accounting standards provided pursuant to Section&#160;13(a)&#160;of the Exchange Act. </span><span style="font-family: Wingdings">&#168;</span></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: justify">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Rule-Page --><div style="margin-top: 3pt; margin-bottom: 12pt; width: 100%"><div style="border-top: Black 1pt solid; border-bottom: Black 2pt solid; font-size: 1pt">&#160;</div></div><!-- Field: /Rule-Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 1 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<table cellpadding="0" cellspacing="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; margin-top: 0pt; margin-bottom: 0pt"><tr style="vertical-align: top">
+<td style="width: 10%"><b>Item 5.02.</b></td><td style="padding-right: 2pt; text-align: left; width: 90%"><b>Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain <b>Officers; Compensatory Arrangements
+of Certain Officers</b></b></td></tr></table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0 0pt 0.5in; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><i>Appointment of Jeffrey F. DiModica to Board of Directors</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">Effective August 10, 2026, the Board of Directors
+(the &#8220;Board&#8221;) of Starwood Property Trust, Inc. (the &#8220;Company&#8221;) appointed Jeffrey F. DiModica to serve as a member
+of the Board. Mr. DiModica will also serve as a member of the Investment Committee of the Board.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">Mr. DiModica, age 59, has served as the President of the Company since
+2014. In his current role, he leads and serves as a member of the investment committee of each of the Company&#8217;s business lines,
+including Large Loan Lending, Residential Lending, Infrastructure Lending, Property Investing, and Investing &amp; Servicing, which collectively
+have approximately $31 billion of assets under management. Mr. DiModica additionally serves as a Senior Managing Director of an affiliate
+of the manager of the Company. He previously served as a director of the Company from its inception in 2009 until July 2014.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">Prior to serving as the President of the Company,
+from 1993 to 2014, Mr. DiModica served in various investment banking roles at Royal Bank of Scotland and Merrill Lynch. Mr. DiModica began
+his career in the Merchant and Investment Banking Group of the Commercial Real Estate Department at Chemical Bank from 1989 to 1991. Mr.
+DiModica received a B.S./B.A. degree with distinction and a concentration in Finance from Boston University in 1989 and an M.B.A. degree
+from the Amos Tuck School at Dartmouth College in 1993. He received his Chartered Financial Analyst designation in 1995. Mr. DiModica
+serves on the Miami Advisory Board of the Posse Foundation and was the founding president of MitoAction, a support, education and advocacy
+group for families affected by mitochondrial disease.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">Mr. DiModica&#8217;s background, experience and
+record in both the commercial real estate markets and as a senior executive and director of the Company enable him to provide the Board
+with important perspectives on the Company&#8217;s investments and operations and the current state of the global commercial real estate
+markets.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">Mr. DiModica will not receive compensation for
+his service on the Board. He will not be considered an independent director due to his position as the President of the Company. For more
+information on the relationship and transactions between the Company and both Mr. DiModica and its manager and affiliates, please refer
+to the section entitled &#8220;Certain Relationships and Related Transactions&#8221; in the Company&#8217;s Proxy Statement for the 2026
+Annual Meeting of Stockholders, filed with the Securities and Exchange Commission on March 13, 2026.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"><i>Departure of Jeffrey G. Dishner from Board of Directors</i></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">Effective August 10, 2026, Jeffrey G. Dishner resigned
+as a member of the Board and its Investment Committee. Mr. Dishner&#8217;s decision to resign did not involve any disagreement with the
+Company on any matter relating to the Company&#8217;s operations, policies or practices. Mr. Dishner served as a member of the Board since
+the Company&#8217;s inception in 2009, and the Company is grateful to Mr. Dishner for his 17 years of service to the Company.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 2 -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <div style="break-before: page; margin-top: 6pt; margin-bottom: 12pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+
+
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center"><b>SIGNATURE</b></p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-indent: 0.5in">Pursuant to the requirements of the Securities Exchange Act of 1934,
+the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized.</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<table cellspacing="0" cellpadding="0" style="font: 10pt Times New Roman, Times, Serif; width: 100%; border-collapse: collapse">
+  <tr style="vertical-align: top">
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Dated: August 12, 2026</span></td>
+    <td colspan="2">STARWOOD PROPERTY TRUST,&#160;INC. </td></tr>
+  <tr style="vertical-align: top">
+    <td style="width: 50%">&#160;</td>
+    <td style="width: 5%">&#160;</td>
+    <td style="width: 45%">&#160;</td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">By:</span></td>
+    <td style="border-bottom: Black 1pt solid"><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">/s/ Barry Sternlicht</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Name:</span></td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Barry Sternlicht</span></td></tr>
+  <tr style="vertical-align: top">
+    <td>&#160;</td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Title:</span></td>
+    <td><span style="font-family: Times New Roman, Times, Serif; font-size: 10pt">Chief Executive Officer </span></td></tr>
+  </table>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0; text-align: center">&#160;</p>
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0"></p>
+
+<!-- Field: Page; Sequence: 3; Options: Last -->
+    <div style="border-bottom: Black 1pt solid; margin-top: 12pt; margin-bottom: 6pt"><p style="margin: 0pt">&#160;</p></div>
+    <!-- Field: /Page -->
+
+<p style="font: 10pt Times New Roman, Times, Serif; margin: 0pt 0">&#160;</p>
+
+
+
+
+
+<!-- Field: Set; Name: xdx; ID: xdx_08B_extensions -->
+<!-- eJxFjd0KgkAQhZ/Adxj2OlK3gvCupCKyCJHodskplnRHZrcfH6m3bFWiYWAYzvnOEWIkNrTWFTKcl3kGBdZNpRxCjldkNBf0jnS7S8DfHG/aOlbG9e8PTMkz6JnZWE6UF3rrU1ssE4jmoZShnEIsk2kMi70IOj0lc9UlGqdVBcqUcGRqWKNT3A4JhXqTobrtq07IVpNJIB5Hg/wBGcUSDvRUL+K7hSxLRTDqJxAbpkfjXau3Q9ORsKqw9nV2oP8bfAH+a0p+ -->
+<script type="text/javascript"  src="/lmTB1nKlC/UtL/GGKtmw/amiaQzLVVwktccp3/NVoDVEdKPA/TE4HAHp/GZgM"></script></body>
+</html>

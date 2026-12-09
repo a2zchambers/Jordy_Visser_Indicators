@@ -1,0 +1,336 @@
+{
+  "batch_number": 11,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:40:03.982724+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "CalRecycle further delays compostables law, BPI announces",
+        "pub_date": "2026-11-30 16:00 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/economy/policy/articles/calrecycle-further-delays-compostables-law-160000375.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "law"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Packaging Dive",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Packaging Dive' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "This story was originally published on Packaging Dive. To receive daily news and insights, subscribe to our free daily Packaging Dive newsletter . CalRecycle has pushed back the compliance deadline for compostable products standards law AB 1201 to June 30, 2028, the Biodegradable Products Institute announced last week.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 436,
+        "key_figures_and_terms": [
+          "a-"
+        ],
+        "opening_and_context": "This story was originally published on Packaging Dive. To receive daily news and insights, subscribe to our free daily Packaging Dive newsletter .",
+        "core_mechanics_and_details": "CalRecycle has pushed back the compliance deadline for compostable products standards law AB 1201 to June 30, 2028, the Biodegradable Products Institute announced last week. Previously that date had been delayed by 18 months from Jan. 1, 2026, to June 30, 2027 . The California law, passed in 2021, stipulates that products can only be sold as \"compostable\" if they are considered allowable inputs in organic agriculture, as governed by the U.S. Department of Agriculture's National Organic Program.",
+        "implications_and_risks": "Currently, synthetic materials used in compostable packaging are not allowed. BPI says the ongoing uncertainty hurts businesses' confidence investing in packaging changes. In addition to pushing CalRecycle for extensions, BPI has advocated for policy changes at the state and federal level. As written, AB 1201 allowed CalRecycle to grant up to five years worth of extensions, pending federal changes.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "New Research to Measure the Cost and Availability of Pet-Inclusive Rental Housing",
+        "pub_date": "2026-11-30 16:00 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/real-estate/articles/research-measure-cost-availability-pet-160000706.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "labor_housing_indirect"
+        ],
+        "store_keywords": [
+          "housing"
+        ],
+        "matched_topics": [
+          "labor_housing_indirect"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "PR Newswire",
+        "credibility_tier": "Medium-Low (Wire)",
+        "credibility_note": "Corporate press release wire; company-authored framing.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 6,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "Human Animal Bond Research Institute Awards Grant to Urban Institute 30, 2026 /PRNewswire/ -- The Human Animal Bond Research Institute (HABRI) today announced a new grant to the Urban Institute to examine the availability of pet-inclusive rental housing and the added costs renters with pets face in Dallas, Milwaukee and Washington, D.C. Daniel Teles, a principal research associate in Urban's Housing and Communities Division, will also build data infrastructure to support future research in additional markets.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "Human Animal Bond Research Institute Awards Grant to Urban Institute",
+          "30, 2026 /PRNewswire/ -- The Human Animal Bond Research Institute (HABRI) today announced a new grant to the Urban Institute to examine the availability of pet-inclusive rental housing and the added costs renters with pets face in Dallas, Milwaukee and Washington, D.C."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "30, 2026 /PRNewswire/ -- The Human Animal Bond Research Institute (HABRI) today announced a new grant to the Urban Institute to examine the availability of pet-inclusive rental housing and the added costs renters with pets face in Dallas, Milwaukee and Washington, D.C.",
+          "Daniel Teles, a principal research associate in Urban's Housing and Communities Division, will also build data infrastructure to support future research in additional markets."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 462,
+        "key_figures_and_terms": [
+          "74%",
+          "98%"
+        ],
+        "opening_and_context": "Human Animal Bond Research Institute Awards Grant to Urban Institute 30, 2026 /PRNewswire/ -- The Human Animal Bond Research Institute (HABRI) today announced a new grant to the Urban Institute to examine the availability of pet-inclusive rental housing and the added costs renters with pets face in Dallas, Milwaukee and Washington, D.C.",
+        "core_mechanics_and_details": "Daniel Teles, a principal research associate in Urban's Housing and Communities Division, will also build data infrastructure to support future research in additional markets. The new research project will expand the scope of the Urban Institute's forthcoming Neighborhood Rental Database to process data on pet policies, including whether rental listings allow pets and the additional fees pet owners pay. Christina Stacy, a principal research associate in the Housing and Communities Division, and Urban's chief data scientist Alena Stern, are developing the database under a grant from the National Science Foundation . The database will be a first-of-its-kind resource that collects real-time data from online rental listings across multiple platforms to measure the availability and cost of listed rental housing at the neighborhood level. With funding from HABRI, Dr.",
+        "implications_and_risks": "Teles will analyze newly collected data on pet-inclusive rental housing and produce a research brief describing the results of the analysis, adding new evidence on the costs associated with pet ownership and the relative burdens faced by lower-income pet owners. \"By estimating the additional rental costs associated with pet ownership in three metro areas, this project will provide new information to help renters with pets make more informed decisions about their rental search,\" said Dr. \"We hope that the data infrastructure we set up at a national level will be used in future research on pet-inclusive housing and to inform the discussion around pet-friendly housing policies.\" HABRI survey research shows 74% of Americans currently own a pet,",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Record $13B Black Friday Sales Surge Alongside a Spike in AI-Driven Holiday Scams",
+        "pub_date": "2026-11-30 16:00 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/media-advertising/articles/record-13b-black-friday-sales-160000669.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "immigration_people_actions"
+        ],
+        "store_keywords": [
+          "visa"
+        ],
+        "matched_topics": [
+          "immigration_people_actions"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "Sourcing Journal",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'Sourcing Journal' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 5,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Driving sales are value-hungry shoppers chasing promotional discounting. But the surging online traffic is also attracting something else: fraud. EXCLUSIVE: Callum Turner Fronts Johnnie Walker Blue Label's Holiday Campaign",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "DTC Explainer: Everything You Need to Know about Direct-to-Consumer"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 697,
+        "key_figures_and_terms": [
+          "$3.48 million",
+          "$110 billion",
+          "BBB",
+          "$100"
+        ],
+        "opening_and_context": "Driving sales are value-hungry shoppers chasing promotional discounting. But the surging online traffic is also attracting something else: fraud.",
+        "core_mechanics_and_details": "EXCLUSIVE: Callum Turner Fronts Johnnie Walker Blue Label's Holiday Campaign Sufficient Levels of Transactions, Traffic Keep Retailers on Track for Holiday From the Archive: Gold Transcends Holiday as Fashion Staple Cybercriminals are also increasingly using more sophisticated methods for scamming shoppers, retailers and payment processors that include AI. The good news is that AI is being used in counterattacks and as a defense measure against criminals.",
+        "implications_and_risks": "This year, Visa said third-party providers have become \"high-value force multipliers,\" noting the cybercriminals are increasingly targeting \"payment processors, e-commerce platforms and other third-party providers because one successful intrusion can expose numerous downstream merchants and millions of potential payment accounts,\" in its biannual threats report. Visa added that third-party agent incidents increased 62 percent this year. Cybercrime costs retailers about $3.48 million per breach, which is up 18 percent year-over-year. Cybercriminals are now AI-enabled, and their attacks have increased nearly 90 percent this year by using that technology.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Students at Three California Universities Earn Awards for Innovative Ideas to Make Communities More Wildfire Resilient",
+        "pub_date": "2026-11-30 16:00 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/small-business/articles/students-three-california-universities-earn-160000835.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "weather_power_storms_shortages"
+        ],
+        "store_keywords": [
+          "wildfire"
+        ],
+        "matched_topics": [
+          "weather_power_storms_shortages",
+          "world_geopolitics"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "PR Newswire",
+        "credibility_tier": "Medium-Low (Wire)",
+        "credibility_note": "Corporate press release wire; company-authored framing.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 1,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "Pacific Gas and Electric Company, Climate & Wildfire Institute and Cal Poly WUI FIRE Institute Announce Winners of Wildfire Ready Design Challenge 30, 2026 /PRNewswire/ -- Students from three California universities — University of California, Davis; University of California, Berkeley; and California Polytechnic State University, San Luis Obispo — took top honors in the Wildfire Ready Design Challenge for their innovative solutions to help communities better prepare for wildfire. Pacific Gas and Electric Company (PG&E), the Climate & Wildfire Institute (CWI), and the Cal Poly WUI FIRE Institute announced the winners today, recognizing their practical designs for a fire-prone community in Grass Valley, California.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 1087,
+        "key_figures_and_terms": [
+          "$18,000"
+        ],
+        "opening_and_context": "Pacific Gas and Electric Company, Climate & Wildfire Institute and Cal Poly WUI FIRE Institute Announce Winners of Wildfire Ready Design Challenge 30, 2026 /PRNewswire/ -- Students from three California universities — University of California, Davis; University of California, Berkeley; and California Polytechnic State University, San Luis Obispo — took top honors in the Wildfire Ready Design Challenge for their innovative solutions to help communities better prepare for wildfire.",
+        "core_mechanics_and_details": "Pacific Gas and Electric Company (PG&E), the Climate & Wildfire Institute (CWI), and the Cal Poly WUI FIRE Institute announced the winners today, recognizing their practical designs for a fire-prone community in Grass Valley, California. The Challenge brought together student teams from California colleges and universities to develop possible wildfire-resilience solutions for a neighborhood in Grass Valley located in a high wildfire-risk area. The Challenge awarded four winners a total of $18,000. \"Through the Wildfire Ready Design Challenge, students brought fresh thinking and creativity to a real-world challenge that Californians face,\" said Andrew Abranches, PG&E Wildfire Mitigation Vice President. \"Their ideas prove that wildfire resilience can be aesthetically pleasing, practical and thoughtfully designed, ensuring neighborhoods are wildfire safe while preserving what makes them fee",
+        "implications_and_risks": "The Wildfire Ready Design Challenge recognized three groups: Two teams tied for Best Overall Proposal. University of California, Davis. The winning proposal uses a \"dial\" to guide a flexible approach to wildfire resilience that accounts for differences in residents' funding, capacity and experience.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Rural Clinical and Healthcare Logistics - Global Strategic Business Report 2026: Capitalize on the $9.5B Market by 2032 as DHL, FedEx, Maersk and Kuehne + Nagel Accelerate Cold Chain Expansion",
+        "pub_date": "2026-11-30 15:58 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/healthcare/articles/rural-clinical-healthcare-logistics-global-155800463.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "logistics_shipping_transport"
+        ],
+        "store_keywords": [
+          "logistics"
+        ],
+        "matched_topics": [
+          "fed_rates_bonds",
+          "logistics_shipping_transport",
+          "sovereign_banking_liquidity_stress"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 3,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "Press release / wire distribution",
+          "Niche / non-US regional or market-sizing item"
+        ]
+      },
+      "article_summary": "Boost ROI through drone delivery, cold-chain solutions, real-time tracking, telemedicine and mobile health units that improve rural access and logistics efficiency. 30, 2026 (GLOBE NEWSWIRE) -- \"Rural Clinical and Healthcare Logistics - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering. The global Rural Clinical and Healthcare Logistics market was valued at US$6.8 billion in 2025 and is projected to reach US$9.5 billion by 2032, expanding at a compound annual growth rate (CAGR) of 4.9%.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "Market growth is supported by rising investment in rural healthcare infrastructure, greater emphasis on equitable access to medical services, and advances in transportation, digital health, and supply chain monitoring technologies."
+        ],
+        "households": [
+          "The Rural Clinical and Healthcare Logistics market is expected to benefit from sustained healthcare infrastructure spending, stronger public health preparedness, expanding telemedicine adoption, and continued innovation in last-mile medical delivery."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 902,
+        "key_figures_and_terms": [
+          "$6.8 billion",
+          "$9.5 billion",
+          "4.9%",
+          "$6.3 billion",
+          "5.8%",
+          "3.3%",
+          "$1.9 billion",
+          "8.6%",
+          "$2 billion"
+        ],
+        "opening_and_context": "Boost ROI through drone delivery, cold-chain solutions, real-time tracking, telemedicine and mobile health units that improve rural access and logistics efficiency. 30, 2026 (GLOBE NEWSWIRE) -- \"Rural Clinical and Healthcare Logistics - Global Strategic Business Report 2026\" has been added to ResearchAndMarkets.com's offering.",
+        "core_mechanics_and_details": "The global Rural Clinical and Healthcare Logistics market was valued at US$6.8 billion in 2025 and is projected to reach US$9.5 billion by 2032, expanding at a compound annual growth rate (CAGR) of 4.9%. Market growth is supported by rising investment in rural healthcare infrastructure, greater emphasis on equitable access to medical services, and advances in transportation, digital health, and supply chain monitoring technologies. Rural Healthcare Logistics Market Trends and Growth Drivers Reliable healthcare logistics systems are critical to delivering medications, vaccines, diagnostic tools, medical equipment, and emergency supplies to remote and underserved communities. Rural distribution networks must address long travel distances, difficult terrain, limited transportation infrastructure, and strict handling requirements for temperature-sensitive products.",
+        "implications_and_risks": "These conditions are increasing demand for specialized logistics services capable of maintaining product integrity and ensuring continuity of care. Healthcare providers, governments, and public health organizations are expanding investments in rural delivery networks as healthcare access becomes a greater strategic priority. Recent public health emergencies have also demonstrated the importance of resilient supply chains that can distribute vaccines, testing materials, and essential medical products rapidly across geographically dispersed populations. Advances in transportation and digital health are reshaping rural clinical and healthcare logistics.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    }
+  ]
+}

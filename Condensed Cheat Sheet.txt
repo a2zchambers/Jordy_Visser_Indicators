@@ -1,0 +1,352 @@
+Trading-Firm Interview Prep Notes
+
+- The vix is how investors feel about the market for the next 30 days based on the snp500 options prices, more specifically the volatility, and the vix6m is the same except looking at 6 months out
+    - VIX6M > 30 = elevated forward-looking stress over the next 6 months; < 20 = calm 6-month volatility pricing
+
+- Volume is number of contracts or shares being traded in a single day
+
+- Momentum is how forcefully and consistently a stock goes in either direction based on events short squeezes, sector rotation, quiet institutional accumulation
+    Momentum is the amount of buying and selling power
+    Short squeezes - short sellers are forced to buy back shares
+    Sector rotation - money shifting from one sector into another
+    Quiet institutional accumulation: Large institutions buying consistenctly over several weeks on dips in order not to spike the price
+
+
+- RSI is a ratio between an asset's recent upside and downside days
+    - Less than 25 is oversold or greater than 85 is overbought (also < 30 / > 70 watched as common overbought/oversold levels depending on timeframe)[cite: 3, 4]
+    - RSI Timeframe Windows:
+        - 14d RSI (~3 trading weeks): Fast tactical swing gauge
+        - 20d RSI (~1 trading month): Smooths single-week news spikes for multi-week follow-through
+        - 50d RSI (~1 quarter): Intermediate trend gauge
+        - 200d RSI (~10 months): Long-term baseline (> 52 constructive, 48-52 neutral/transitional, < 48 weaker)
+    - RSI Crossovers & Spreads: Comparing a faster RSI to a slower RSI (or tracking RSI 50d - RSI 200d spread and how many consecutive days RSI 50d stays above/below RSI 200d) shows whether short-term momentum is accelerating above or cooling below the longer-term baseline
+
+    - Common RSI Signal Patterns:
+        - Full Bullish Stack: 14d > 20d > 50d > 200d, with 50d and 200d > 50
+        - Pullback in Uptrend: 14d < 35 while 50d > 50 and 200d > 50
+        - Counter-Trend Bounce: 14d > 65 while 50d < 48 and 200d < 48
+        - Compression / Coil: All 4 RSI windows within <= 4.0 points (coiled momentum ahead of a breakout)
+        - Full Bearish Stack: 14d < 20d < 50d < 200d, with 50d and 200d < 50
+
+    - Crossovers, Streaks & Noise
+        - 50d vs. 200d Spread & Streaks: Gap between 50d and 200d (and streak length) 
+            - Shows whether medium-term momentum is pulling ahead or losing ground
+            - How medium trend momentum is tracking relative to longer term baseline
+
+        - Multi-Day Streaks vs. 48-Hour Flips: 
+            - Steady multi-day streaks = persistence; 3+ flips in 48 hours = choppy/rapid regime shift
+            - Tracking whether signal stays steady over multiple days or flips back and forth rapidly
+
+        - Noise Filter: Chop near 47.5-52.5 or a bounce against a steeply falling 200d baseline is often noise/a dead-cat move rather than a clean trend shift
+            - Situations where momentum and trend signal is unclear
+
+Different way to think of RSI
+- Camera lense
+    14d 
+        Quick bursts of buying or selling over 3 weeks of trading
+        Spotting oversold/overbought positions, but whips wildly on quick news
+    20d 
+        Multi-week gauge
+        Shows the overall short term momentum of an asset
+    50d
+        Intermediate gauge
+        Shows the momentum of an asset over the past quarter
+    200d
+        Long term gauge over 10 months
+        Big picture movement of an asset
+
+
+- Moving average is the Trend
+
+- Market Breadth & Breadth RSI: Breadth measures how widely a move is shared across a broader group of stocks; Breadth RSI tracks momentum across that broader group (< 25 = oversold/washout zone, > 85 = overheated/stretched)
+    Both metrics can look at the broad market or a specific group
+    Market breadth tracks how many stocks are participating (counts/percentages)
+    Breadth RSI tracks RSI momentum across the group
+    Participation is the % of stocks that meet a particular condition
+
+- Correlation: how together assets move
+    - Correlation is how two things move relative to each other (together, opposite, or unrelated)
+    - Diversification is spreading your bets across things that don't all move in lockstep
+        - Correlation is how two things move relative to each other like cars and tires 
+        - Diversification is buying a variety of assets to lower one's risk
+
+
+- The baa10y is the moody's benchmark minus the treasury yield
+- BAA is the rating
+
+
+- LSTA Leveraged Loans: 
+    - Declining = stress building 
+    - Increasing = investors comfortable taking risk
+
+- Nominal is the stated interest rate 
+
+- Real interest rate is adjusted for purchasing power
+
+- Bond market tries to predict FED rate
+
+- Hawkish FED 
+    - Hawkish is the fED hiking interest rates for everyone
+    - FED does this by hiking the federal funds rate 
+    - That affects the other banks and pushes rates higher for everyone else
+
+- FED can be hawkish and deflation can coexist
+    - FED inflates prices for too hard and too long or focused on a different threat
+    - Can happen due to a policy lag, defending financial stability
+    - Comes from a rapid technological or a production improvement boom
+
+- Liquidity: spare cash/funding
+
+
+- Financial conditions show how easy it is to borrow, raise money, and take risks
+
+- Financial conditions:
+    - Combine borrowing costs
+    - Credit spreads
+    - Currencies
+    - Volatility 
+
+- Credit spreads is the extra interest investors are paid due to higher risk
+
+
+- Jobless Claims: track whether layoffs are spreading or labor demand is softening
+
+- Corporate Profit Margins: Profit / Revenue
+    - How much profit companies keep relative to sales; rising input, wage, or financing costs can squeeze that cushion
+        - Profit margin = Profit after expenses are subtracted 
+            - Expenses could be gross, operating, or net profit
+
+- Liquidity
+    - Cash available to cover short term bills
+
+- Copper/Gold: Divides the price of copper (growth)/gold (safety)
+    - Rising = industrial demand / risk appetite
+    - Falling = caution / defensive positioning
+        - Gold used as a hedge against inflation, currency stress, or global shocks
+        - Copper is associated with growth: manufacturing
+
+
+- DXY v. 20d MA:
+    DXY - US Dollar Index
+        - Compares how much the US dollar is worth compared to the EURO, YEN, British Pound, Canadian Dollar, Swedish Krona, Swiss Franc
+
+    20d MA
+        - Movement of a particular asset
+
+    US dollar index to 20d MA
+    - Above / rising = tightening liquidity / headwind for stocks
+        - Debt and funding get heavier
+        - Foreign earnings shrink on translation
+        - Commodities and risk appetite feel pressure 
+
+    - Below / falling = Easing dollar pressure / tailwind for stocks
+        - Funding and credit conditions loosen
+        - Overseas revenue translates higher
+        - Risk appetite gets breathing room
+
+
+- Factor V & AQR Factors:
+    - Compares high quality stocks against low quality (QMJ: Quality Minus Junk)
+    - Also tracks BAB (low-beta/defensive vs. higher risk) and VME (value vs. momentum)
+    - Factor V compares 36 month cumulative returns of defensive/fundamental styles (average of QMJ, BAB, and VME) against momentum x 100
+
+- Multi-Day Streaks vs. 48-Hour Flips: Persistent multi-day streaks matter more than a one-day wiggle, while 48-hour flips (3+ signal flips within 48 hours) flag rapid shifts or deterioration
+
+- Signal Quality & Noise Filtering: Seperates high convinction moves from noise
+    High-conviction moves (such as 50d RSI crossing above 200d RSI on a rising 200d baseline with a widening spread)
+    Noise (such as tight chop around the 47.5-52.5 zone, a "dead-cat" cross while the 200d baseline is falling steeply, or a brief single-shock dip)
+
+
+- Yield Curve & Treasury Yields (e.g., 2s10s):
+    - Compares short-term rates (like the 2-year Treasury, tightly tied to Fed policy expectations) against longer-term rates (like the 10-year Treasury, driven by growth, inflation, and term premia)
+    - Inversion (short rates > long rates) vs. Steepening (gap widening: bear steepener = long rates rising faster; bull steepener = short rates falling faster)
+    - Connects bond-market Fed expectations and real vs. nominal rates to recession risk and bank/financial conditions
+
+- Liquidity & Plumbing (Market/Funding Stress vs. Spare Cash):
+    - Extends liquidity beyond "spare cash/funding" and "cash available to cover short-term bills" to how smoothly money and collateral move across the system
+    - Tighter funding or shrinking liquidity buffers can force de-risking across equities, credit, and commodities even before headlines look obviously broken
+
+- Market Microstructure (Bid-Ask Spread, Order Book & Slippage):
+    - Bid = highest buyer price; Ask = lowest seller price; Spread = ask minus bid (cost/friction to cross the spread)
+    - Slippage = difference between expected execution price and actual fill price, especially in fast/thin markets or around news and volume spikes
+    - Crucial when pairing Volume and 48-Hour Flips with actual trade execution
+
+- Position Sizing, Drawdown & Risk/Reward:
+    - Drawdown = peak-to-trough drop before a new high
+    - Position sizing = scaling size to volatility/conviction so one bad trade or regime flip doesn't blow up risk
+    - Risk/reward = potential upside relative to downside risk; turns signal quality (high-conviction moves vs. noise) into disciplined execution
+
+- Cross-Asset Regime Alignment:
+    - Risk-On / Loosening backdrop: falling DXY vs. 20d MA, rising Copper/Gold, tightening credit spreads (e.g., BAA10Y), rising LSTA leveraged loans, wide breadth
+    - Risk-Off / Tightening backdrop: rising DXY vs. 20d MA, falling Copper/Gold, widening credit spreads, falling LSTA leveraged loans, defensive tilt (Factor V / QMJ / BAB)
+
+- VIX & VIX6M Derivation and Interpretation:
+    - Derived from a strip of out-of-the-money (OTM) S&P 500 call and put option prices across strikes (30-day window for VIX; 6-month window for VIX6M) to extract market-implied volatility
+    - Measures expected price swing size (annualized return dispersion / hedging demand), NOT a hard price/strike ceiling-floor or directional forecast (up vs. down)
+    - A big volatility jump can accompany either a sharp sell-off or a violent rally/short squeeze
+
+
+
+
+Notes
+================================================================================
+TRADING-FIRM INTERVIEW PREP & MARKET PLAYBOOK (CONSOLIDATED NOTES)
+================================================================================
+
+--------------------------------------------------------------------------------
+1. SUMMARY OF EXISTING NOTES
+--------------------------------------------------------------------------------
+- Volatility (VIX & VIX6M):
+  - VIX: 30-day implied volatility from S&P 500 options prices.
+  - VIX6M: 6-month implied volatility from S&P 500 options prices (> 30 = elevated
+    forward stress; < 20 = calm 6-month volatility pricing).
+
+- Volume & Momentum:
+  - Volume: Number of contracts or shares traded in a single day.
+  - Momentum: Force and consistency of directional movement (buying/selling
+    power), driven by short squeezes, sector rotation, or quiet institutional
+    accumulation (steady accumulation on dips over weeks to avoid spiking price).
+
+- RSI (Relative Strength Index) & Timeframe Windows:
+  - Ratio comparing recent upside vs. downside movement/days; extreme readings
+    often flagged around < 25 (oversold) and > 85 (overbought), alongside
+    classic < 30 / > 70 levels.
+  - Camera-lens timeframes:
+    - 14d (~3 trading weeks): Fast tactical swing gauge; whips on quick news.
+    - 20d (~1 trading month): Short-term momentum smoothing single-week spikes.
+    - 50d (~1 quarter): Intermediate trend gauge.
+    - 200d (~10 months): Long-term baseline (> 52 constructive, 48-52 neutral/
+      transitional, < 48 weaker).
+  - Key patterns: Full bullish/bearish stacks, pullbacks in uptrends,
+    counter-trend bounces, and compression/coils (e.g., all 4 windows within
+    <= 4.0 points ahead of a breakout).
+
+- Trend, Breadth & Correlation vs. Diversification:
+  - Moving Average (MA): Trend / average price path over a lookback window.
+  - Market Breadth & Breadth RSI: Breadth measures how widely a move is shared
+    across a basket (% or count meeting a condition); Breadth RSI tracks RSI
+    momentum across that group (< 25 washout/oversold, > 85 stretched).
+  - Correlation vs. Diversification: Correlation measures how two things move
+    relative to each other (together, opposite, or independent--e.g., cars and
+    tires moving together). Diversification spreads risk across assets/drivers
+    that don't move in lockstep.
+
+- Rates, Fed & Financial Conditions:
+  - Nominal vs. Real Rates: Nominal is the stated rate; real is adjusted for
+    purchasing power/inflation.
+  - Fed & Bond Market: The bond market tries to anticipate Fed policy; a hawkish
+    Fed hikes/tightens rates (via federal funds rate), pushing broader rates
+    higher. Hawkish policy and deflation can coexist (e.g., policy lags,
+    financial-stability focus, or rapid productivity/tech booms).
+  - Financial Conditions: How easy or hard it is to borrow, raise money, and take
+    risk across borrowing costs, credit spreads, currencies, and volatility.
+  - Liquidity: Cash/funding available to cover short-term bills and obligations.
+
+- Credit Spreads & Leveraged Loans:
+  - Credit Spreads (e.g., BAA10Y = Moody's BAA minus Treasury yield): Extra
+    yield investors demand for taking on credit/default risk. Wider spreads =
+    more stress/tighter funding; tighter spreads = calmer credit.
+  - LSTA Leveraged Loans: Rising = investors comfortable taking risk; falling =
+    credit/risk stress building.
+
+- Profit Margins, Commodities, DXY & Factors:
+  - Corporate Profit Margins (Profit / Revenue): Cushion left over from sales
+    after costs are subtracted (gross, operating, or net profit). Rising input,
+    wage, or financing costs can squeeze that cushion.
+  - Copper vs. Gold (and Copper/Gold ratio): Copper tracks industrial/growth
+    demand; gold tracks monetary/safe-haven demand. Rising Copper/Gold = growth/
+    risk appetite; falling = caution/defensive positioning.
+  - DXY vs. 20d MA: DXY measures USD value against a fixed basket of six
+    currencies (57.6% EUR, 13.6% JPY, 11.9% GBP, 9.1% CAD, 4.2% SEK, 3.6% CHF)
+    vs. a 1973 baseline of 100. Above/rising vs. 20d MA = tightening liquidity /
+    headwind for stocks; below/falling vs. 20d MA = easing dollar pressure /
+    tailwind for stocks.
+  - Factor V & AQR Factors: Tracks QMJ (Quality Minus Junk), BAB (Betting
+    Against Beta / defensive vs. higher risk), and VME (Value vs. Momentum).
+    Factor V compares 36-month cumulative returns of defensive/fundamental
+    styles (average of QMJ, BAB, VME) against momentum x 100.
+  - Streaks vs. Flips & Noise Filtering: Multi-day streaks show persistence;
+    3+ signal flips in 48 hours flag choppy/rapid shifts. Chop near 47.5-52.5,
+    a bounce against a steeply falling 200d baseline, or a single-shock dip is
+    often noise rather than a clean trend shift.
+
+--------------------------------------------------------------------------------
+2. NEW ADDITIONS (EXECUTION, CURVE, LIQUIDITY, RISK & VIX MECHANICS)
+--------------------------------------------------------------------------------
+- Yield Curve & Treasury Yields (e.g., 2s10s):
+  - Compares short-term yields (like the 2Y Treasury, closely tied to Fed rate
+    expectations) against longer-term yields (like the 10Y Treasury, driven by
+    growth, inflation, and term premia).
+  - Inversion (short above long) vs. steepening (gap widening): a "bear
+    steepener" happens when long yields rise faster; a "bull steepener" happens
+    when short yields fall faster (often as rate cuts are priced in).
+
+- Market / Funding Liquidity Nuance:
+  - Extends basic "spare cash / short-term bills" liquidity to market and
+    funding conditions: liquidity can dry up when dealers pull back, balance
+    sheets tighten, or cash buffers shrink, forcing cross-asset de-risking
+    even before headlines look alarming.
+
+- Market Microstructure (Bid-Ask Spread, Order Book & Slippage):
+  - Bid: Highest price a buyer is willing to pay; Ask: Lowest price a seller
+    will accept; Bid-Ask Spread: Ask minus bid (transaction cost / liquidity
+    gauge).
+  - Order Book: Live depth of resting buy (bid) and sell (ask) orders at
+    different price levels.
+  - Slippage: Gap between expected execution price and actual fill price,
+    especially during fast moves, thin liquidity, volume spikes, or 48-hour
+    signal flips.
+
+- Position Sizing, Drawdown & Risk/Reward:
+  - Drawdown: Peak-to-trough percentage or dollar drop before a new high is
+    reached.
+  - Position Sizing: Scaling exposure to volatility, liquidity, and signal
+    conviction so a single bad trade or sudden regime flip cannot deal fatal
+    damage.
+  - Risk/Reward: Comparing potential upside gain against potential downside
+    loss before entering a trade.
+
+- Cross-Playbook Regime Alignment (Quick Synthesis):
+  - Risk-On / Easing Backdrop: DXY below/falling vs. 20d MA, rising Copper/Gold,
+    tightening credit spreads, rising LSTA loans, broad participation/RSI
+    strength.
+  - Risk-Off / Tightening Backdrop: DXY above/rising vs. 20d MA, falling
+    Copper/Gold, widening credit spreads, falling LSTA loans, defensive tilt
+    in Factor V / AQR factors.
+
+- VIX & VIX6M Derivation & What They Measure:
+  - Derived from a weighted strip of out-of-the-money (OTM) S&P 500 call and
+    put option prices across strikes (adjusting for rates) to extract implied
+    volatility over 30 days (VIX) or 6 months (VIX6M).
+  - Measures expected price swing magnitude (annualized volatility / dispersion
+    of returns), NOT a hard strike price range/ceiling-floor and NOT
+    directional expected return (a big move can be up or down, and option
+    prices also reflect hedging demand / variance risk premium).
+================================================================================
+
+
+
+
+
+
+Questions
+
+- How are VIX and VIX6M derived from S&P 500 option prices, and why do they measure expected price swing size (volatility) rather than option strike ranges or directional expected return?
+
+
+
+
+AI
+Yields spiking means that AI/semiconductor stocks have to pay back more money and shrinks future earnings
+Mostly earn money overseas and the DXY spiking means less US dollars
+
+
+Copper v. gold is gerowth v. safety
+    New lows = manufacturing slowing
+    People looking for safety - gold as a hedge
+
+DXY rising = tightening liquidity
+
+BAA10Y credit widening = corporate bonds are more risky
+
+Factor V rising signals a more defensive approach to investing

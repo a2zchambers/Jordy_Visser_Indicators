@@ -1,0 +1,373 @@
+{
+  "batch_number": 8,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:39:52.421828+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "Billionaire John Armitage’s Egerton Held 4.08 Million Visa Shares, 14.9% of Its Portfolio",
+        "pub_date": "2026-11-30 16:08 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-john-armitage-egerton-held-160825950.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "immigration_people_actions"
+        ],
+        "store_keywords": [
+          "visa"
+        ],
+        "matched_topics": [
+          "immigration_people_actions",
+          "logistics_shipping_transport",
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "24/7 Wall St.",
+        "credibility_tier": "Medium",
+        "credibility_note": "Retail finance/explainer coverage; verify tax/rule specifics directly.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 10,
+        "matched_signal_buckets": 3,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Billionaire John Armitage's Egerton still ranks Visa (V) as its largest holding at about 15% of its portfolio, despite trimming its share count 4%. Visa posted record fiscal 2026 revenue of $46 billion, up 15%, its strongest growth in over 15 years excluding the post-pandemic recovery and acquisitions. A 15% single-stock weight suits a professional fund with research and hedging tools, but individual retirement portfolios lack those protections, making concentration riskier for them.",
+      "signal_evidence": {
+        "macro": [
+          "Visa posted record fiscal 2026 revenue of $46 billion, up 15%, its strongest growth in over 15 years excluding the post-pandemic recovery and acquisitions.",
+          "Visa's fiscal 2026 ended Sept."
+        ],
+        "market": [
+          "Visa trades at 35 times trailing earnings and 27 times forward earnings.",
+          "A beta of 0.786 points to lower volatility than the broad market."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "A 15% single-stock weight suits a professional fund with research and hedging tools, but individual retirement portfolios lack those protections, making concentration riskier for them.",
+          "This problem is what The Definitive Guide to Retirement Income helps with, and it is free today."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 913,
+        "key_figures_and_terms": [
+          "15%",
+          "4%",
+          "$46 billion",
+          "$1.47 billion",
+          "14.93%",
+          "$13.27",
+          "17.18%",
+          "$23.5 billion",
+          "$3.48 b",
+          "$3.441",
+          "13.19%",
+          "$12.139 billion",
+          "10%",
+          "$20.5 billion",
+          "16%",
+          "$0.780",
+          "$24.4 billion",
+          "$2.4 billion",
+          "$429.56",
+          "23.44%"
+        ],
+        "opening_and_context": "Billionaire John Armitage's Egerton still ranks Visa (V) as its largest holding at about 15% of its portfolio, despite trimming its share count 4%. Visa posted record fiscal 2026 revenue of $46 billion, up 15%, its strongest growth in over 15 years excluding the post-pandemic recovery and acquisitions.",
+        "core_mechanics_and_details": "A 15% single-stock weight suits a professional fund with research and hedging tools, but individual retirement portfolios lack those protections, making concentration riskier for them. Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and it is free today. Billionaire John Armitage's Egerton Capital reported 4.08 million shares of Visa ( NYSE:V ) in its 13F for the quarter ended Sept. The stake was worth $1.47 billion and made up 14.93% of the fund's reported portfolio.",
+        "implications_and_risks": "That made Visa the largest of Egerton's 23 stock positions, even after the fund cut its share count by 4% during the quarter. Egerton is a London-based long/short equity hedge fund founded by Armitage. It is known for concentrated positions in large-cap quality compounders. For retirement investors who follow smart money, the filing shows two things: how to read concentration, and how to tell a trim from an exit.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Canadian Investment Regulatory Organization Trading Halt - ANRG",
+        "pub_date": "2026-11-30 16:07 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-investment-regulatory-organization-trading-160700556.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "regulatory"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": 0,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "VANCOUVER, British Columbia, Nov. 30, 2026 (GLOBE NEWSWIRE) -- The following issues have been halted by CIRO : CIRO can make a decision to impose a temporary suspension (halt) of trading in a security of a publicly-listed company.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 148,
+        "key_figures_and_terms": [],
+        "opening_and_context": "VANCOUVER, British Columbia, Nov. 30, 2026 (GLOBE NEWSWIRE) -- The following issues have been halted by CIRO :",
+        "core_mechanics_and_details": "CIRO can make a decision to impose a temporary suspension (halt) of trading in a security of a publicly-listed company. Trading halts are implemented to ensure a fair and orderly market. CIRO is the national self-regulatory organization which oversees all investment dealers and trading activity on debt and equity marketplaces in Canada. For further information about CIRO's trading halt policy, please see Trading Halts & Timely Disclosure at www.ciro.ca under the Markets tab. Please note that CIRO staff cannot provide any information about a specific halt beyond what is contained in this halt notice.",
+        "implications_and_risks": "For general information about CIRO, contact CIRO's Complaints & Inquiries team by submitting a Secure Form located on our contact page at www.ciro.ca or dialing 1-877-442-4322 (Option 1). For company-related enquiries, please contact the company directly.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "A $5.9 Billion Bank Failed on Black Friday, the Biggest U.S. Bank Failure Since 2024",
+        "pub_date": "2026-11-30 16:07 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-9-billion-bank-failed-160722856.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "sovereign_banking_liquidity_stress"
+        ],
+        "store_keywords": [
+          "bank failure"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes",
+          "sovereign_banking_liquidity_stress"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "24/7 Wall St.",
+        "credibility_tier": "Medium",
+        "credibility_note": "Retail finance/explainer coverage; verify tax/rule specifics directly.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 8,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "First Citizens (FCNCA) bought failed United Fidelity's $6 billion in assets at a $3 billion discount, while the FDIC absorbs a $2 billion loss. The deal is small against First Citizens' $237 billion balance sheet, and the bank also bought Silicon Valley Bank after its 2023 failure. bank failure of 2026 is the biggest since Republic First in 2024, yet KRE slipped just 2% in November.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "First Citizens BancShares ( NASDAQ:FCNCA ) announced a \"whole bank purchase\" won in competitive bidding at 7:40 p.m.",
+          "The bank's holding company \"was not involved in this transaction,\" and First Citizens reported no impact on earnings or capital."
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "This problem is what The Definitive Guide to Retirement Income helps with, and it is free today.",
+          "That is exactly what The Definitive Guide to Retirement Income helps answer."
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 947,
+        "key_figures_and_terms": [
+          "$6 billion",
+          "$3 billion",
+          "$2 billion",
+          "$237 billion",
+          "2%",
+          "$5.9 billion",
+          "$2,173.50",
+          "0.91%",
+          "$3.1 billion",
+          "$5.4 billion",
+          "$4.5 billion",
+          "$2.6 billion",
+          "$1.83 billion",
+          "31%",
+          "$236.84 billion",
+          "$21.86 billion",
+          "$70.35",
+          "2.3%",
+          "7.6%",
+          "$2,352.64"
+        ],
+        "opening_and_context": "First Citizens (FCNCA) bought failed United Fidelity's $6 billion in assets at a $3 billion discount, while the FDIC absorbs a $2 billion loss. The deal is small against First Citizens' $237 billion balance sheet, and the bank also bought Silicon Valley Bank after its 2023 failure.",
+        "core_mechanics_and_details": "bank failure of 2026 is the biggest since Republic First in 2024, yet KRE slipped just 2% in November. Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and it is free today. Regulators closed a bank with $5.9 billion in assets on the evening of Friday, November 27, 2026. By the next morning, its branches carried the name of the company that bought Silicon Valley Bank.",
+        "implications_and_risks": "The Office of the Comptroller of the Currency closed United Fidelity Bank, fsb, of Evansville, Indiana, and appointed the FDIC as receiver. First Citizens BancShares ( NASDAQ:FCNCA ) announced a \"whole bank purchase\" won in competitive bidding at 7:40 p.m. Its stock had already closed the half-day session at $2,173.50, up 0.91%, before the closure. That makes Monday, November 30, the first session in which the market can price the deal.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Global Unmanned Surface Vehicles Market Forecast to 2031 | Market to Reach USD 1.92 Billion as AI Autonomy and Maritime Security Fuel 14.3% CAGR",
+        "pub_date": "2026-11-30 16:06 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/technology/ai/articles/global-unmanned-surface-vehicles-market-160600328.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "logistics_shipping_transport"
+        ],
+        "store_keywords": [
+          "maritime"
+        ],
+        "matched_topics": [
+          "logistics_shipping_transport",
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 5,
+        "matched_signal_buckets": 3,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "Press release / wire distribution",
+          "Niche / non-US regional or market-sizing item"
+        ]
+      },
+      "article_summary": "USV-as-a-service, modular payloads and AI-enabled autonomy create ROI opportunities in defense, offshore inspection and persistent maritime monitoring. 30, 2026 (GLOBE NEWSWIRE) -- \"Unmanned Surface Vehicles Market: Global Forecast to 2031\" has been added to ResearchAndMarkets.com's offering. The unmanned surface vehicles market is projected to grow from USD 0.98 billion in 2026 to USD 1.92 billion by 2031, registering a CAGR of 14.3%.",
+      "signal_evidence": {
+        "macro": [
+          "Key Topics Covered: 1 INTRODUCTION 1.1 STUDY OBJECTIVES 1.2 MARKET DEFINITION 1.3 STUDY SCOPE 1.3.1 MARKET SEGMENTATION 1.3.2 REGIONAL SNAPSHOT 1.3.3 INCLUSIONS AND EXCLUSIONS 1.3.4 YEARS CONSIDERED 1.4 CURRENCY CONSIDERED 1.5 STAKEHOLDERS 1.6 SUMMARY OF CHANGES 2 EXECUTIVE SUMMARY 2.1 KEY INSIGHTS "
+        ],
+        "market": [
+          "Key Topics Covered: 1 INTRODUCTION 1.1 STUDY OBJECTIVES 1.2 MARKET DEFINITION 1.3 STUDY SCOPE 1.3.1 MARKET SEGMENTATION 1.3.2 REGIONAL SNAPSHOT 1.3.3 INCLUSIONS AND EXCLUSIONS 1.3.4 YEARS CONSIDERED 1.4 CURRENCY CONSIDERED 1.5 STAKEHOLDERS 1.6 SUMMARY OF CHANGES 2 EXECUTIVE SUMMARY 2.1 KEY INSIGHTS "
+        ],
+        "economy": [
+          "Investments in autonomous navigation, sensor technologies, communication systems, and local manufacturing are enabling defense organizations to strengthen maritime awareness and conduct extended operations in challenging environments.",
+          "The report evaluates company profiles, product portfolios, business strategies, recent developments, market positioning, and manufacturing capabilities."
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 3837,
+        "key_figures_and_terms": [
+          "a-",
+          "14.3%",
+          "45%",
+          "35%",
+          "20%",
+          "25%",
+          "50%",
+          "52%",
+          "14%",
+          "9%"
+        ],
+        "opening_and_context": "USV-as-a-service, modular payloads and AI-enabled autonomy create ROI opportunities in defense, offshore inspection and persistent maritime monitoring. 30, 2026 (GLOBE NEWSWIRE) -- \"Unmanned Surface Vehicles Market: Global Forecast to 2031\" has been added to ResearchAndMarkets.com's offering.",
+        "core_mechanics_and_details": "The unmanned surface vehicles market is projected to grow from USD 0.98 billion in 2026 to USD 1.92 billion by 2031, registering a CAGR of 14.3%. By volume, new deliveries are expected to increase from 2,318 units in 2026 to 4,615 units by 2031. Market growth is being driven by expanding maritime security, surveillance, and monitoring requirements. Governments, defense organizations, and commercial operators are deploying unmanned surface vehicles (USVs) for coastal surveillance, border protection, anti-piracy operations, critical infrastructure monitoring, hydrographic surveys, and offshore asset inspection. Demand is also supported by the need for persistent, cost-effective, and low-risk missions in remote or hazardous maritime environments.",
+        "implications_and_risks": "Advances in AI-enabled autonomy, sensor integration, collision avoidance, onboard decision-making, and over-the-horizon communications are improving mission performance. These capabilities enable longer operating durations, reduce crew exposure, and support increasingly complex defense, security, scientific, and commercial applications. Autonomous Surface Vehicles Segment to Record the Highest CAGR By type, the autonomous surface vehicles (ASV) segment is expected to register the highest CAGR during the forecast period.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Mid-America Apartment Communities Facing Tough Headwinds With Large Debt, Higher Interest Rates, BofA Securities Says",
+        "pub_date": "2026-11-30 16:06 UTC",
+        "live_age_days": 0.15,
+        "url": "https://finance.yahoo.com/real-estate/articles/mid-america-apartment-communities-facing-160611557.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "fed_rates_bonds"
+        ],
+        "store_keywords": [
+          "interest rates"
+        ],
+        "matched_topics": [
+          "fed_rates_bonds"
+        ],
+        "fetch_status": "short_or_blocked"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "MT Newswires",
+        "credibility_tier": "Medium",
+        "credibility_note": "Financial wire headlines/briefs; verify primary filings or releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": -2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Full article body not fetched or too short",
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "Full article text not fetched (short_or_blocked). Headline only: Mid-America Apartment Communities Facing Tough Headwinds With Large Debt, Higher Interest Rates, BofA Securities Says",
+      "signal_evidence": {
+        "macro": [
+          "Insufficient full text fetched"
+        ],
+        "market": [
+          "Insufficient full text fetched"
+        ],
+        "economy": [
+          "Insufficient full text fetched"
+        ],
+        "households": [
+          "Insufficient full text fetched"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 15,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Body text unavailable; headline context only: Mid-America Apartment Communities Facing Tough Headwinds With Large Debt, Higher Interest Rates, BofA Securities Says",
+        "core_mechanics_and_details": "No additional body paragraphs extracted.",
+        "implications_and_risks": "Evaluate downstream impact on pricing, credit/rate sensitivity, and demand durability.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "batch_number": 14,
+  "total_batches": 20,
+  "generated_at_utc": "2026-11-30T19:40:15.663290+00:00",
+  "article_count": 5,
+  "articles": [
+    {
+      "high_level_info": {
+        "title": "Supply Chain Growth Index: Top-Quartile Yields 4x More Pipeline per GTM Dollar Than Bottom Quartile",
+        "pub_date": "2026-11-30 15:45 UTC",
+        "live_age_days": 0.16,
+        "url": "https://finance.yahoo.com/small-business/articles/supply-chain-growth-index-top-154500099.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "fed_rates_bonds",
+          "logistics_shipping_transport",
+          "oil_mines_commodities_copper",
+          "us_currency_fx"
+        ],
+        "store_keywords": [
+          "dollar",
+          "pipeline",
+          "supply chain",
+          "yields"
+        ],
+        "matched_topics": [
+          "fed_rates_bonds",
+          "logistics_shipping_transport",
+          "oil_mines_commodities_copper",
+          "us_currency_fx"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "GlobeNewswire",
+        "credibility_tier": "Low-Medium (Wire)",
+        "credibility_note": "Press release wire; mix of real filings and promotional releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "High Signal",
+        "signal_priority_score": 5,
+        "matched_signal_buckets": 2,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "LeadCoverage Index shows one in four companies are producing more than $25.20 in pipeline per GTM dollar, with LSPs and brokers still well ahead of freight tech 30, 2026 (GLOBE NEWSWIRE) -- LeadCoverage , the leading go-to-market (GTM) agency for supply chain, logistics, and freight technology companies, has released the Q3 2026 Supply Chain Growth Index (SCGI) . The median Logistics Growth Efficiency Ratio (LGER) rose to $12.20 of verified pipeline for every $1 of GTM spend, up 21% from $10.10 for the same data set in Q2.",
+      "signal_evidence": {
+        "macro": [
+          "LeadCoverage Index shows one in four companies are producing more than $25.20 in pipeline per GTM dollar, with LSPs and brokers still well ahead of freight tech",
+          "One in four companies produced $5.50 or less in pipeline per GTM dollar in Q3, while one in four produced more than $25.20."
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "30, 2026 (GLOBE NEWSWIRE) -- LeadCoverage , the leading go-to-market (GTM) agency for supply chain, logistics, and freight technology companies, has released the Q3 2026 Supply Chain Growth Index (SCGI) .",
+          "Key findings from the Q3 2026 Supply Chain Growth Index include:"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 579,
+        "key_figures_and_terms": [
+          "$25.20",
+          "$12.20",
+          "21%",
+          "$10.10",
+          "$5.50",
+          "$16.50",
+          "94%"
+        ],
+        "opening_and_context": "LeadCoverage Index shows one in four companies are producing more than $25.20 in pipeline per GTM dollar, with LSPs and brokers still well ahead of freight tech 30, 2026 (GLOBE NEWSWIRE) -- LeadCoverage , the leading go-to-market (GTM) agency for supply chain, logistics, and freight technology companies, has released the Q3 2026 Supply Chain Growth Index (SCGI) .",
+        "core_mechanics_and_details": "The median Logistics Growth Efficiency Ratio (LGER) rose to $12.20 of verified pipeline for every $1 of GTM spend, up 21% from $10.10 for the same data set in Q2. LGER measures verified CRM pipeline created relative to total GTM investment, including agency fees, staff, media, events, and martech. First launched in November 2025, the index earned the Transportation Marketing and Sales Association's 2026 TMSA Trailblazer Award. \"A benchmark tells you what good looks like in your segment, but only if the pipeline behind it holds up,\" said Kara Brown , CEO and co-founder of LeadCoverage . \"If your LGER sits well below the median, adjust what the investments are supporting.",
+        "implications_and_risks": "Conversion rates, margins, and sales capacity are where the math either works or it doesn't.\" Key findings from the Q3 2026 Supply Chain Growth Index include: The median company in the index turned each $1 of GTM spend into $12.20 of verified pipeline, up 21% from $10.10 for the same companies in Q2. One in four companies produced $5.50 or less in pipeline per GTM dollar in Q3, while one in four produced more than $25.20.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+        "pub_date": "2026-11-30 15:45 UTC",
+        "live_age_days": 0.16,
+        "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-gigabyte-says-nvidia-server-154519810.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "world_geopolitics"
+        ],
+        "store_keywords": [
+          "china"
+        ],
+        "matched_topics": [
+          "logistics_shipping_transport",
+          "sovereign_banking_liquidity_stress",
+          "world_geopolitics"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "TechCrunch",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'TechCrunch' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 4,
+        "matched_signal_buckets": 1,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "Gigabyte , a Taiwanese AI server maker using Nvidia chips, said on Monday it traced shipping records showing AI servers with advanced Nvidia-powered equipment, reportedly found in Shanghai, were initially delivered to a buyer in Malaysia in late 2025. Gigabyte has not named its Malaysian customer and said it does not know how the equipment reached China. At the press conference on Monday , Gigabyte said it obtained the necessary export permits before shipping a sample Nvidia GB300 server to a Malaysian customer in late 2025.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "At the press conference on Monday , Gigabyte said it obtained the necessary export permits before shipping a sample Nvidia GB300 server to a Malaysian customer in late 2025.",
+          "Meanwhile, Malaysia's trade ministry said on November 13 that it was working with customs authorities to determine whether AI chips brought into Malaysia and potentially re-exported were in compliance with local laws."
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 344,
+        "key_figures_and_terms": [
+          "25%"
+        ],
+        "opening_and_context": "Gigabyte , a Taiwanese AI server maker using Nvidia chips, said on Monday it traced shipping records showing AI servers with advanced Nvidia-powered equipment, reportedly found in Shanghai, were initially delivered to a buyer in Malaysia in late 2025. Gigabyte has not named its Malaysian customer and said it does not know how the equipment reached China.",
+        "core_mechanics_and_details": "At the press conference on Monday , Gigabyte said it obtained the necessary export permits before shipping a sample Nvidia GB300 server to a Malaysian customer in late 2025. The company also said it considers itself a victim in the situation. Gigabyte, which contacted the customer for clarification, will halt further supplies if a contractual violation is confirmed. The Taiwanese company's announcement came on November 30, three days after Bloomberg reported advanced Nvidia Blackwell chips were found at a data center in Shanghai. Two Chinese companies based in Shanghai, Shanghai Shuoyao and Shanghai Kezhan, listed advanced Nvidia-powered computing systems in financing documents reviewed by Bloomberg .",
+        "implications_and_risks": "The equipment included the GB 300 and the GB 200 server at the same data center, both built around Nvidia's Blackwell architecture. Gigabyte has not disclosed the identity of its Malaysian customer or confirmed whether it has any connection to Singapore-based Megaspeed, which has denied wrongdoing. Meanwhile, Malaysia's trade ministry said on November 13 that it was working with customs authorities to determine whether AI chips brought into Malaysia and potentially re-exported were in compliance with local laws. The ministry also said Speedmatrix is the Malaysian affiliate of Singapore's Megaspeed, though there is no confirmed link between Speedmatrix and Gigabyte's unnamed Malaysian customer.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Dallas Fed November Manufacturing Index Declines More Than Expected",
+        "pub_date": "2026-11-30 15:40 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/economy/articles/dallas-fed-november-manufacturing-index-154052654.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "economic_pci_construction_shipments"
+        ],
+        "store_keywords": [
+          "manufacturing"
+        ],
+        "matched_topics": [
+          "economic_pci_construction_shipments",
+          "fed_rates_bonds"
+        ],
+        "fetch_status": "short_or_blocked"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "MT Newswires",
+        "credibility_tier": "Medium",
+        "credibility_note": "Financial wire headlines/briefs; verify primary filings or releases.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Low Signal / Wire Noise",
+        "signal_priority_score": -2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Full article body not fetched or too short",
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "Full article text not fetched (short_or_blocked). Headline only: Dallas Fed November Manufacturing Index Declines More Than Expected",
+      "signal_evidence": {
+        "macro": [
+          "Insufficient full text fetched"
+        ],
+        "market": [
+          "Insufficient full text fetched"
+        ],
+        "economy": [
+          "Insufficient full text fetched"
+        ],
+        "households": [
+          "Insufficient full text fetched"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 18,
+        "key_figures_and_terms": [],
+        "opening_and_context": "Body text unavailable; headline context only: Dallas Fed November Manufacturing Index Declines More Than Expected",
+        "core_mechanics_and_details": "No additional body paragraphs extracted.",
+        "implications_and_risks": "Evaluate downstream impact on pricing, credit/rate sensitivity, and demand durability.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Roof Repair Vs Replacement Explained in HelloNation Article Featuring Roofing Expert Jason Rule",
+        "pub_date": "2026-11-30 15:40 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/real-estate/articles/roof-repair-vs-replacement-explained-154000456.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "politics_policy_taxes"
+        ],
+        "store_keywords": [
+          "rule"
+        ],
+        "matched_topics": [
+          "politics_policy_taxes"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "PR Newswire",
+        "credibility_tier": "Medium-Low (Wire)",
+        "credibility_note": "Corporate press release wire; company-authored framing.",
+        "is_press_release": true
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 1,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": true,
+        "noise_reasons": [
+          "Press release / wire distribution"
+        ]
+      },
+      "article_summary": "The article outlines how homeowners can assess a roof's age, condition, and damage to inform roofing decisions. 30, 2026 /PRNewswire/ -- What should homeowners do first when deciding between roof repair and full roof replacement? HelloNation has published the piece and included the answer in an article featuring roofing expert Jason Rule of Jasmor Properties, LLC.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 675,
+        "key_figures_and_terms": [],
+        "opening_and_context": "The article outlines how homeowners can assess a roof's age, condition, and damage to inform roofing decisions. 30, 2026 /PRNewswire/ -- What should homeowners do first when deciding between roof repair and full roof replacement?",
+        "core_mechanics_and_details": "HelloNation has published the piece and included the answer in an article featuring roofing expert Jason Rule of Jasmor Properties, LLC. The HelloNation article explains how homeowners in Concord can approach roof repair and roof replacement by evaluating several key factors. It highlights how regional weather patterns in New Hampshire, including snow loads, ice dams, and freeze-thaw cycles, can accelerate wear and contribute to common signs of roof damage. Given these conditions, scheduling a roof inspection in New Hampshire is a critical first step. The article notes that minor issues can often be resolved through roof repair.",
+        "implications_and_risks": "Problems such as small roof leaks, missing shingles, or minor gaps in flashing are typically isolated and manageable. Addressing these concerns early can extend the lifespan of asphalt shingles and prevent the need for more extensive work later. In these situations, roof repair is often the most practical and cost-effective solution. However, the article also explains that not all roofing problems are limited in scope.",
+        "what_to_verify": "Press release wire item: verify claims and terms directly against the primary issuer or rating agency release."
+      }
+    },
+    {
+      "high_level_info": {
+        "title": "Vertex sinks on kidney drug delay; Bayer strikes $3.1B ADC deal",
+        "pub_date": "2026-11-30 15:40 UTC",
+        "live_age_days": 0.17,
+        "url": "https://finance.yahoo.com/healthcare/articles/vertex-sinks-kidney-drug-delay-154000384.html",
+        "source_files": [
+          "yahoo_topic_news_store.json"
+        ],
+        "store_topics": [
+          "weather_power_storms_shortages"
+        ],
+        "store_keywords": [
+          "strikes"
+        ],
+        "matched_topics": [
+          "weather_power_storms_shortages"
+        ],
+        "fetch_status": "ok"
+      },
+      "source_and_credibility": {
+        "author": "Not listed",
+        "news_source": "BioPharma Dive",
+        "credibility_tier": "Unrated",
+        "credibility_note": "'BioPharma Dive' is not yet in the credibility map; verify primary sources.",
+        "is_press_release": false
+      },
+      "signal_relevance": {
+        "signal_tier": "Moderate Signal",
+        "signal_priority_score": 2,
+        "matched_signal_buckets": 0,
+        "is_low_signal_noise": false,
+        "noise_reasons": [
+          "None flagged"
+        ]
+      },
+      "article_summary": "This story was originally published on BioPharma Dive. To receive daily news and insights, subscribe to our free daily BioPharma Dive newsletter . Today, a brief rundown of news involving Vertex Pharmaceuticals and Bayer, as well as updates from Johnson & Johnson, Ideaya Biosciences and EQT Healthcare Growth that you may have missed.",
+      "signal_evidence": {
+        "macro": [
+          "None identified"
+        ],
+        "market": [
+          "None identified"
+        ],
+        "economy": [
+          "None identified"
+        ],
+        "households": [
+          "None identified"
+        ]
+      },
+      "deep_dive": {
+        "full_text_word_count": 581,
+        "key_figures_and_terms": [
+          "5%",
+          "$150 million",
+          "$3.1 billion",
+          "75%",
+          "$850 million"
+        ],
+        "opening_and_context": "This story was originally published on BioPharma Dive. To receive daily news and insights, subscribe to our free daily BioPharma Dive newsletter .",
+        "core_mechanics_and_details": "Today, a brief rundown of news involving Vertex Pharmaceuticals and Bayer, as well as updates from Johnson & Johnson, Ideaya Biosciences and EQT Healthcare Growth that you may have missed. The Food and Drug Administration has delayed an approval decision on a kidney drug important to the future of Vertex Pharmaceuticals . According to Vertex, the FDA requested new information on povetacicept , a treatment the company has been developing for IgA nephropathy and that was set for a regulatory verdict by Nov. The data Vertex provided was classified as a \"major amendment\" to the company's application and will take additional time to evaluate. The FDA has set a new deadline of Feb.",
+        "implications_and_risks": "Vertex didn't provide additional details, but analysts at Leerink Partners speculated the delay was related to a citizen's petition that was filed in late October and called on the FDA to require regular monitoring of treatment recipients as a safety precaution. Rival drugs from Otsuka and Vera Therapeutics don't have such safeguards. Vertex shares fell more than 5% on the news. Bayer will pay Shanghai-based Hansoh Pharma $150 million up front, and possibly $3.1 billion more, for most ownership rights to an experimental cancer drug.",
+        "what_to_verify": "Verify exact figures, contract/debt terms, or tax/rating rules against primary filings, issuer releases, or official data."
+      }
+    }
+  ]
+}

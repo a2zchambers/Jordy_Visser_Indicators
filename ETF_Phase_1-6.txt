@@ -1,0 +1,161 @@
+================================================================================
+ETF TOP-10 TO VALUATION ROADMAP (JORDY VISSER FRAMEWORK)
+================================================================================
+
+SYSTEM ARCHITECTURE & WORKFLOW
+--------------------------------------------------------------------------------
+1. ETF Top-10 Discovery (etf_top10.py) -> Pulls top 10 holdings for each ETF
+   (using a lean ticker, name, sector catalog across Broad Market, Energy,
+   Financials, Technology, Real Estate, Health Care, Consumer Discretionary,
+   Consumer Staples, Communication Services, Industrials, Materials, and
+   Utilities), writes plain-English inclusion reasons, deduplicates
+   unique_tickers, and saves Parsed_Data/etf_top10.json.
+2. Macro Context & Top-10 Ticker Filter (macro_context.py) -> Extracts active
+   regime/gate state alongside quarterly S&P 500 profit margins and S&P 500
+   Breadth RSI (14d, 20d, 50d, 200d), attaches numerical readings and
+   plain-English interpretations, and filters/restricts evaluation strictly to
+   the tickers coming out of etf_top10.py.
+3. Industry & Sector Overlay (sector_context.py) -> Evaluates sector/industry
+   tailwinds/headwinds, rate/credit/margin sensitivity, and sector ETF momentum
+   for the filtered top-10 universe.
+4. Company Fundamentals & Momentum (company_fundamentals.py) -> Pulls
+   company-level margin durability, balance-sheet/cash-flow health, growth, and
+   price/RSI trend for those exact deduplicated tickers, cached to
+   Parsed_Data/etf_top10_fundamentals.json.
+5. Valuation Engine (valuation.py) -> Combines ETF rationale + macro/margin/
+   breadth context + sector backdrop + company fundamentals to classify each
+   holding (Cheap, Fair, Expensive, Value Trap Watch, or Insufficient Data) with
+   a clear numerical rationale.
+6. Streamlit Integration (app.py / Code_Modules/UI/etf_screener.py) -> Wires
+   the modules cleanly into app.py behind @st.cache_data and a dedicated refresh
+   action so interactive filters and CSV exports stay fast.
+
+
+REALISTIC TIMELINE (~10-16 HOURS TOTAL)
+--------------------------------------------------------------------------------
+  * 2-hour evening/weekend sessions: ~1 to 2 weeks (5-8 sessions, including
+    testing and edge-case fixes).
+  * Weekend sprint: ~2 to 3 days.
+
+Key watch-outs:
+  1. yfinance field consistency and rate/throttle pacing across ~60 ETFs and
+     their top holdings.
+  2. Keeping Parsed_Data/ JSON schemas consistent and making sure
+     sp500_margin vs. empsit / jobless_claims stay cleanly separated.
+  3. Preventing slow network fetches on normal Streamlit reruns by caching via
+     @st.cache_data and JSON snapshots.
+
+
+DETAILED 6-PHASE ROADMAP
+--------------------------------------------------------------------------------
+
+PHASE 1: ETF Top-10 Universe & Inclusion Rationale (~2-3 hours)
+  * Target File: Code_Modules/Data/etf_top10.py (runnable via python3 from
+    root or Code_Modules/Data/)
+  * Output Artifact: Parsed_Data/etf_top10.json
+  * What It Does:
+      - Maintains a lean ETF catalog (ticker, name, sector) across Broad
+        Market, Energy, Financials, Technology, Real Estate, Health Care,
+        Consumer Discretionary, Consumer Staples, Communication Services,
+        Industrials, Materials, and Utilities, deduplicating repeated tickers
+        cleanly.
+      - Fetches top N (10) holdings per ETF via yfinance, normalizes weights to
+        0-100%, and builds an inclusion reason combining ETF role/sector and
+        holding size/sector.
+      - Deduplicates constituent symbols into unique_tickers and saves as_of,
+        etf_summaries, unique_tickers, warnings, and rows to
+        Parsed_Data/etf_top10.json.
+  * Done Criteria: Running python3 Code_Modules/Data/etf_top10.py completes
+    without crashing on missing fields/tickers and produces a valid
+    Parsed_Data/etf_top10.json.
+
+PHASE 2: Macro Context, Numeric Signals & Top-10 Ticker Filtering (~1.5-2 hours)
+  * Target File: Code_Modules/Logic/macro_context.py
+  * Output Artifact: Normalized macro_context dict + etf_top10-filtered
+    ticker/row set with numeric readings and text interpretations
+  * What It Does:
+      - Normalizes active regime (risk_on, cautious, elevated, high_stress),
+        Gate 1 veto status (CP1 BAA10Y spread, CP2 jobless claims), and Gate
+        0/2 indicators.
+      - Extracts quarterly S&P 500 profit margins (latest value, prior value,
+        QoQ delta, direction) and S&P 500 Breadth RSI across 14d, 20d, 50d,
+        and 200d (per-horizon values, average RSI, and breadth posture).
+      - Filters and scopes candidate stocks strictly to the etf_top10 holdings
+        (rows / unique_tickers), attaches the macro numbers, and generates
+        plain-English interpretations of what those values mean for the
+        holdings.
+  * Done Criteria: Calling build_macro_context(...) and the etf_top10
+    filter/interpreter works with live or partial data without None/key errors
+    and restricts output to etf_top10 tickers.
+
+PHASE 3: Industry & Sector Conditions Overlay (~2-2.5 hours)
+  * Target File: Code_Modules/Logic/sector_context.py
+  * Output Artifact: Sector/industry assessment mapping keyed by sector /
+    industry
+  * What It Does:
+      - Maps each holding's sector/industry to rate/credit sensitivity,
+        margin/input-cost drivers, and benchmark sector ETF trend/momentum
+        (e.g., XLK, XLF, XLV, XLE, XLI, XLY, XLP, SOXX).
+      - Blends macro_context (regime, profit margin direction,
+        multi-timeframe breadth RSI) with sector trend to assign a
+        sector_stance (Tailwind, Neutral, Headwind) and concise
+        industry_note.
+  * Done Criteria: Returns a sector_stance and industry_note for every sector
+    present in the filtered etf_top10 universe quickly and deterministically.
+
+PHASE 4: Company Fundamentals & Momentum Snapshot (~2.5-3 hours)
+  * Target File: Code_Modules/Data/company_fundamentals.py
+  * Output Artifact: Parsed_Data/etf_top10_fundamentals.json
+  * What It Does:
+      - Fetches fundamental, balance-sheet, cash-flow, growth, and
+        technical/momentum metrics per unique ticker from the etf_top10
+        universe (grossMargins, operatingMargins, profitMargins,
+        returnOnEquity, debtToEquity, currentRatio, freeCashflow,
+        revenueGrowth, earningsGrowth, moving-average/RSI context) with
+        per-ticker error isolation.
+      - Computes a clear company quality score/label and flags margin pressure
+        or leverage risks.
+      - Caches results with a timestamp in
+        Parsed_Data/etf_top10_fundamentals.json.
+  * Done Criteria: Generates a clean DataFrame/JSON across unique_tickers with
+    None fallbacks on missing fields and zero division/key crashes.
+
+PHASE 5: Valuation Engine - "Cheap vs. Expensive" (~2-3 hours)
+  * Target File: Code_Modules/Logic/valuation.py
+  * Output Artifact: Enriched table with valuation_label (Cheap, Fair,
+    Expensive, Value Trap Watch, Insufficient Data), valuation_score, and
+    valuation_why
+  * What It Does:
+      - Evaluates multiples (trailingPE, forwardPE,
+        priceToSalesTrailing12Months, enterpriseToEbitda, pegRatio /
+        growth-adjusted multiple, and FCF yield) relative to sector peers,
+        company quality/growth, and macro_context (multiple haircut/bias from
+        regime, profit margins, and breadth RSI).
+      - Separates true valuation bargains (Cheap) from deteriorating businesses
+        (Value Trap Watch) and stretched valuations (Expensive), backing every
+        verdict with specific figures in valuation_why.
+  * Done Criteria: Every ticker in the filtered etf_top10 table receives a
+    label and a concrete, numbers-backed explanation (or an explicit note when
+    a multiple is missing).
+
+PHASE 6: Streamlit Integration in app.py (~2-3 hours)
+  * Target Files: app.py and optional UI module Code_Modules/UI/etf_screener.py
+  * Output Artifact: Interactive ETF Top-10, Macro Filter & Valuation view in
+    app.py + CSV download
+  * What It Does:
+      - Loads Phases 1-5 via _load_optional_module(...) with safe fallbacks
+        and caches runs with @st.cache_data + a dedicated refresh action so
+        standard UI interactions remain snappy.
+      - Adds a tab in app.py with ETF/sector/valuation filters, summary
+        metrics, the main holdings/valuation table, a 4-layer ticker
+        drill-down (ETF Inclusion -> Macro/Margin/Breadth -> Sector &
+        Company -> Valuation Verdict), and CSV export.
+  * Done Criteria: streamlit run app.py runs cleanly with working filters,
+    drill-down details, and CSV export.
+
+
+
+
+================================================================================
+Phase 1 is done under etf_top10.py
+phase 2 is under macro_context.py
